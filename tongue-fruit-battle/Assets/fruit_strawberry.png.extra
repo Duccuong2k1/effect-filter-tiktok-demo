@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "49c5c5b5-eb97-875e-090c-ea4e341741be",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "fruit_strawberry",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false,
+      "creationSource": "ask_ai_image"
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "references": []
+  }
+]

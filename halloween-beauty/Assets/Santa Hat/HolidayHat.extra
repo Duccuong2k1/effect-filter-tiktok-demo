@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "f9eb328c-2b05-7349-428f-1450fb64dcd5",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "HolidayHat",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

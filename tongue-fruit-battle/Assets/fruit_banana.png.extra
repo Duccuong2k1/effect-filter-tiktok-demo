@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "0086e005-0b24-ff9d-a031-be1a09b400b2",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "fruit_banana",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false,
+      "creationSource": "ask_ai_image"
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "references": []
+  }
+]

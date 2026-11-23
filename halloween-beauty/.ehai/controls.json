@@ -1,0 +1,78 @@
+{
+  "schema": "ehai.controls/v2",
+  "projectId": "7ac3d8d3-7362-19b2-7ef9-569660a65f41",
+  "updatedBy": "agent",
+  "controls": [
+    {
+      "id": "grade",
+      "label": "Mood grade",
+      "intent": "How strong the purple Halloween colour grade over the frame is",
+      "widget": {
+        "type": "slider",
+        "min": 0,
+        "max": 1,
+        "step": 0.01
+      },
+      "binding": {
+        "object": "s11",
+        "objectPath": [
+          "Dark Contrast"
+        ],
+        "component": {
+          "type": "Filter",
+          "index": 0
+        },
+        "property": "intensity"
+      },
+      "default": 1
+    },
+    {
+      "id": "eyes",
+      "label": "Eye makeup",
+      "intent": "How strong the winged liner and smoky eye shadow are",
+      "widget": {
+        "type": "slider",
+        "min": 0,
+        "max": 1,
+        "step": 0.01
+      },
+      "binding": {
+        "object": "s6",
+        "objectPath": [
+          "Devilish",
+          "Eye Effect"
+        ],
+        "component": {
+          "type": "FaceMakeup",
+          "index": 0
+        },
+        "property": "intensity"
+      },
+      "default": 1
+    },
+    {
+      "id": "lips",
+      "label": "Lip colour",
+      "intent": "How strong the deep burgundy lip colour is",
+      "widget": {
+        "type": "slider",
+        "min": 0,
+        "max": 1,
+        "step": 0.01
+      },
+      "binding": {
+        "object": "s9",
+        "objectPath": [
+          "Devilish",
+          "Lip Effect"
+        ],
+        "component": {
+          "type": "FaceMakeup",
+          "index": 0
+        },
+        "property": "intensity"
+      },
+      "default": 1
+    }
+  ]
+}

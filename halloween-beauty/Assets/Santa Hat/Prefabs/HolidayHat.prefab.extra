@@ -1,0 +1,293 @@
+[
+  {
+    "guid": {
+      "a": "c007f63a-8dd5-4752-4110-b7809b876eba",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "HolidayHat",
+    "version": "1.0.4",
+    "rttiType": "Prefab",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "relatedResourceGuids": [
+      "00000000-0000-0000-0000-00000000001e",
+      "00000000-0000-0000-0000-000000000071",
+      "00393e69-07ea-b54a-a19f-d3772338e40c",
+      "00000000-0000-0000-0000-1C0000000000",
+      "62b4b3df-5e80-a2b0-2d15-683dd6898106",
+      "fc5c69f0-dec0-ab5e-30c0-fa73e2f4e64d"
+    ],
+    "relatedPrefabResourceGuids": [],
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance918290213\\EHpackage\\7571627997313138704\\Prefabs\\HolidayHat.prefab",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-00000000001e",
+        "propertyName": "0"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000071",
+        "propertyName": "1"
+      },
+      {
+        "guid": "00393e69-07ea-b54a-a19f-d3772338e40c",
+        "propertyName": "2"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-1C0000000000",
+        "propertyName": "3"
+      },
+      {
+        "guid": "62b4b3df-5e80-a2b0-2d15-683dd6898106",
+        "propertyName": "4"
+      },
+      {
+        "guid": "fc5c69f0-dec0-ab5e-30c0-fa73e2f4e64d",
+        "propertyName": "5"
+      }
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "2357c87a-f88e-07d3-f611-d4dc21f6c8f3",
+          "b": ""
+        },
+        "objGuid": "Guid(5081551105011956845, 2040644886928503198)",
+        "extraType": "Entity",
+        "name": "HolidayHat",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_utility",
+        "disableSelection": false
+      },
+      {
+        "guid": {
+          "a": "18dd6ce7-8907-4557-26df-2632bd7d0a5b",
+          "b": ""
+        },
+        "objGuid": "Guid(5557502213405633047, 8563634138445099449)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Transform",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0",
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "16eea4cb-17e6-925f-e866-f47107bfc9d9",
+          "b": ""
+        },
+        "objGuid": "Guid(5403623156234260247, 8471442954263935149)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Transform",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0",
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "b9d7832a-ba32-ca39-8eba-c25d36b5be79",
+          "b": ""
+        },
+        "objGuid": "Guid(5153348801154780380, 16538039305381938616)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Transform",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.1.0",
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "55d3076d-c967-b9c1-3118-8546a9f1bdd7",
+          "b": ""
+        },
+        "objGuid": "Guid(5047131174525554978, 13826310811303066755)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "Transform",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.1.0",
+        "eulerAngle": [
+          -92,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "a1bab127-e9f6-7ac9-7cd7-a57f642ef5c9",
+          "b": ""
+        },
+        "objGuid": "Guid(5041671747727464372, 11983637772452637858)",
+        "extraType": "FaceBindingV2JS",
+        "name": "Face Binding",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "FaceBinding",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.1.0",
+        "anchorIdx": 0,
+        "enableCustomInputTexture": false,
+        "inputTexture": "00000000-0000-0000-0000-00000000001e"
+      },
+      {
+        "guid": {
+          "a": "11cb1049-96a6-4560-8502-7639566c1621",
+          "b": ""
+        },
+        "objGuid": "Guid(5707769479666554292, 13317753701160732548)",
+        "extraType": "Entity",
+        "name": "3D Head Binding Mesh",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_utility",
+        "disableSelection": false
+      },
+      {
+        "guid": {
+          "a": "16a8810a-eb72-26d9-0561-6edba6bf3e32",
+          "b": ""
+        },
+        "objGuid": "Guid(4766460150833443502, 7282058513945285034)",
+        "extraType": "MeshRenderer",
+        "name": "Mesh Renderer",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "MeshRenderer",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.0.0",
+        "visualization": true,
+        "shadowMode": 0,
+        "mesh": "00393e69-07ea-b54a-a19f-d3772338e40c"
+      },
+      {
+        "guid": {
+          "a": "1122b041-d5fb-0ada-e8a2-787f8a58c2bb",
+          "b": ""
+        },
+        "objGuid": "Guid(5658116349999130921, 16124345136867303860)",
+        "extraType": "Entity",
+        "name": "SantaHat_Offset",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "effect_node_utility",
+        "disableSelection": false
+      },
+      {
+        "guid": {
+          "a": "c91697eb-c0e8-c54d-0764-e3fd5ebae921",
+          "b": ""
+        },
+        "objGuid": "Guid(4772720454245316960, 15095419879571043456)",
+        "extraType": "PinToMesh",
+        "name": "Pin to Mesh",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "PinToMesh",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.1.0"
+      },
+      {
+        "guid": {
+          "a": "3f6029e6-68d1-33ef-171b-1ef2560b4859",
+          "b": ""
+        },
+        "objGuid": "Guid(5684996166821563582, 5242748473468514191)",
+        "extraType": "Entity",
+        "name": "SantaHat_002",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "SceneObject",
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "",
+        "disableSelection": false
+      },
+      {
+        "guid": {
+          "a": "4be1eb21-9af8-353b-d593-e5508cc2054d",
+          "b": ""
+        },
+        "objGuid": "Guid(5160411455677233146, 17375438075896876683)",
+        "extraType": "GSplatRenderer",
+        "name": "3D Gaussian Splatting",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "rttiType": "GSplatRenderer",
+        "expanded": true,
+        "editable": true,
+        "_lazyUpgrateVersion": "0.1.0"
+      }
+    ],
+    "effectNodeType": 5,
+    "dependencyData": []
+  }
+]

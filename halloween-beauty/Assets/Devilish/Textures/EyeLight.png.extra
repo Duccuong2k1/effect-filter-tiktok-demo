@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "adc48572-da73-ebf9-9731-bc96285dda2d",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "EyeLight",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 1,
+    "wrapModeT": 1,
+    "wrapModeR": 1,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "assetPackageID": "7426578704400121872",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance918290213\\EHpackage\\7426578704400121872\\Textures\\EyeLight.png",
+    "references": []
+  }
+]

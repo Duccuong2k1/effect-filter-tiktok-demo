@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "c66c0c46-bdc5-a78f-4f28-2bc386e58a9e",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "Lip ",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 1,
+    "wrapModeT": 1,
+    "wrapModeR": 1,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "assetPackageID": "7426578704400121872",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance918290213\\EHpackage\\7426578704400121872\\Textures\\Lip .png",
+    "references": []
+  }
+]

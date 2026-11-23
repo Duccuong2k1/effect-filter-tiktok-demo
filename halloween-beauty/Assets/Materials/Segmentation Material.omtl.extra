@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "5cf92b6d-af7c-f445-6ecc-ae656166f21e",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "Segmentation Material",
+    "version": "0.6.0",
+    "rttiType": "Material",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\admin\\.ehai\\engines\\44180c4467b8\\dist\\Plugins\\SegmentationTexture@1.0.24-postmr-a93913b84e4d55bc9609355eaa366ccd4a4058f4\\resources\\materials\\Default_Segmentation_Material.omtl",
+    "references": [
+      {
+        "propertyName": "_MainTex",
+        "guid": "00000000-0000-0000-0000-000000001544"
+      },
+      {
+        "propertyName": "_SegTex",
+        "guid": "c7167f9d-8884-a104-12d7-ca36d11e7af4"
+      }
+    ],
+    "skinObjGuid": "Guid(4973805286322006233, 12369227352283316415)",
+    "currAuslVersion": "1.0.0"
+  }
+]

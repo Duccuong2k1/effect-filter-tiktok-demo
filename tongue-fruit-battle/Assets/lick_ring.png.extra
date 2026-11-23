@@ -1,0 +1,32 @@
+[
+  {
+    "guid": {
+      "a": "10bdf4e8-cda1-93d0-62d5-1e1eafdea28f",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "lick_ring",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\Temp\\lick_ring.png",
+    "references": []
+  }
+]

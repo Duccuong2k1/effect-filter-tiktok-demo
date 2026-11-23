@@ -1,0 +1,158 @@
+%YAML 1.1
+--- !Prefab &1
+name: !<str> ""
+guid: {a: 5299737877705857232, b: 11922308056665297847}
+entities:
+  - __class: Entity
+    name: !<str> HolidayHat
+    guid: {a: 5081551105011956845, b: 2040644886928503198}
+    selfvisible: true
+    components:
+      - {localId: 26}
+      - __class: DynamicComponent
+        name: !<str> FaceBinding
+        guid: {a: 5041671747727464372, b: 11983637772452637858}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4678456485894164787, b: 10630753832637157504}
+          properties:
+            __class: Map
+            algorithmNode: !<str> facefitting_3d_0
+            algorithmType: 10
+            anchorType: 0
+            customAnchorPoint: {x: 0, y: 0, z: 0}
+            customBindingInput: {localId: 1, path: 00000000-0000-0000-0000-00000000001e--00000000-0000-0000-0000-00000000001e.png}
+            enableCustomBindingInput: false
+            extraType: !<str> FaceBindingV2JS
+            faceFittingFOV: 0
+            faceIndex: 0
+            graphName: !<str> AlSubGraph_Fri07Nov2025223120GMT828wvbq
+        enabled: true
+        className: !<str> FaceBinding
+    layer: 0
+  - __class: Entity
+    name: !<str> 3D Head Binding Mesh
+    guid: {a: 5707769479666554292, b: 13317753701160732548}
+    selfvisible: true
+    components:
+      - {localId: 27}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4766460150833443502, b: 7282058513945285034}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000071--00000000-0000-0000-0000-000000000071.material}
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> SantaHat_Offset
+    guid: {a: 5658116349999130921, b: 16124345136867303860}
+    selfvisible: true
+    components:
+      - {localId: 28}
+      - __class: PinToMesh
+        name: !<str> ""
+        guid: {a: 4772720454245316960, b: 15095419879571043456}
+        enabled: true
+        target: {localId: 27}
+        uv: {x: 0.500001, y: 0.6098962}
+        offsetPosition: {x: 0, y: 0, z: 0}
+        offsetRotation: {x: 0, y: 0, z: 0}
+        modelScale: {x: 1, y: 1, z: 1}
+        orientation:
+          __class: PinOrientation
+          value: POSITION
+        useVertexNormal: false
+        version: 3
+    layer: 0
+  - __class: Entity
+    name: !<str> SantaHat_002
+    guid: {a: 5684996166821563582, b: 5242748473468514191}
+    selfvisible: true
+    components:
+      - {localId: 29}
+      - __class: GSplatRenderer
+        name: !<str> ""
+        guid: {a: 5160411455677233146, b: 17375438075896876683}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 62b4b3df-5e80-a2b0-2d15-683dd6898106--62b4b3df-5e80-a2b0-2d15-683dd6898106.material}
+        sortingOrder: 1
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        GSplat: {localId: 1, path: fc5c69f0-dec0-ab5e-30c0-fa73e2f4e64d--fc5c69f0-dec0-ab5e-30c0-fa73e2f4e64d.gsplat}
+        RenderMode:
+          __class: GSplatRenderMode
+          value: Splat
+        MaxSHOrder: 2
+        RenderSHOnly: false
+        DisableSort: false
+        PointSize: 8
+        PreprocessMaterial: {localId: 1, path: 00000000-0000-0000-0000-1C0000000000--00000000-0000-0000-0000-1C0000000000.material}
+        SortPassIndex: 0
+        IsLegacy: 0
+    layer: 0
+standaloneResources:
+  __class: Map
+--- !Transform &26
+name: !<str> ""
+guid: {a: 5557502213405633047, b: 8563634138445099449}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 27}
+  - {localId: 28}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &27
+name: !<str> ""
+guid: {a: 5403623156234260247, b: 8471442954263935149}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 26}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &28
+name: !<str> ""
+guid: {a: 5153348801154780380, b: 16538039305381938616}
+enabled: true
+localPosition: {x: 4.715207e-05, y: 5.100183, z: 5.361117}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 26}
+children:
+  - {localId: 29}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &29
+name: !<str> ""
+guid: {a: 5047131174525554978, b: 13826310811303066755}
+enabled: true
+localPosition: {x: 0.5, y: 3.5, z: -10}
+localScale: {x: 0.39, y: 0.41, z: 0.36}
+localOrientation: {w: 0.6946584, x: -0.7193398, y: 0, z: 0}
+parent: {localId: 28}
+mobility:
+  __class: Mobility
+  value: Dynamic

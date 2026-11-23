@@ -1,0 +1,30 @@
+[
+  {
+    "guid": {
+      "a": "c7167f9d-8884-a104-12d7-ca36d11e7af4",
+      "b": ""
+    },
+    "extraType": "ResItemSegmentationTexture",
+    "name": "Portrait Segmentation Texture",
+    "version": "0.1.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\admin\\.ehai\\engines\\44180c4467b8\\dist\\Plugins\\SegmentationTexture@1.0.24-postmr-a93913b84e4d55bc9609355eaa366ccd4a4058f4\\resources\\builtinAssets\\default.segTex",
+    "references": [
+      {
+        "guid": "00000000-0000-0000-0000-00000000153F",
+        "propertyName": "00000000-0000-0000-0000-00000000153F"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-00000000153E",
+        "propertyName": "00000000-0000-0000-0000-00000000153E"
+      }
+    ]
+  }
+]

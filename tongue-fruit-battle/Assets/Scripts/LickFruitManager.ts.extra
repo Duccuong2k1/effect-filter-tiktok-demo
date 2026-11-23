@@ -1,0 +1,23 @@
+[
+  {
+    "guid": {
+      "a": "10cec32b-095e-c2ab-e248-aaf6e4571aaf",
+      "b": ""
+    },
+    "extraType": "ResItemJSScript",
+    "name": "LickFruitManager",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\Temp\\eh-source-LWqRWw\\LickFruitManager.ts",
+    "references": [],
+    "scriptAnnotation": [],
+    "needCompile": true,
+    "isUserScript": true
+  }
+]

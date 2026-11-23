@@ -1,0 +1,24 @@
+[
+  {
+    "guid": {
+      "a": "62b4b3df-5e80-a2b0-2d15-683dd6898106",
+      "b": ""
+    },
+    "extraType": "ResItemMaterialOmtl",
+    "name": "3D Gaussian Splatting",
+    "version": "0.6.0",
+    "rttiType": "Material",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "assetPackageID": "7571627997313138704",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance918290213\\EHpackage\\7571627997313138704\\HolidayHat\\Materials\\3D Gaussian Splatting.omtl",
+    "references": [],
+    "skinObjGuid": "Guid(4882863975964622016, 4114451374030398128)",
+    "currAuslVersion": "1.0.0"
+  }
+]

@@ -1,0 +1,2638 @@
+{
+  "version": 1,
+  "annotations": {
+    "0086e005-0b24-ff9d-a031-be1a09b400b2": {
+      "source": "aigc",
+      "description": "a yellow banana, glossy cute cartoon game icon, bold dark outline, bright saturated colours, subtle highlight, single object centred, thick white sticker border",
+      "visualConfirmed": true,
+      "stale": false,
+      "updated": "2026-11-23T07:42:17.761Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "8c76b74e047c81a3e40763886378eca1",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.1979,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1444,
+            "y": 0.2083,
+            "w": 0.7111,
+            "h": 0.5417
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1444,
+            "right": 0.1444,
+            "top": 0.2083,
+            "bottom": 0.25
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.4792
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.4792
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.4792
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Generated glossy cartoon sticker of banana with bold outline on transparent background."
+    },
+    "bdf78a24-e868-5ddd-35c0-8981b7df7587": {
+      "source": "aigc",
+      "description": "a juicy orange with a green leaf, glossy cute cartoon game icon, bold dark outline, bright saturated colours, subtle highlight, single object centred, thick white sticker border",
+      "visualConfirmed": true,
+      "stale": false,
+      "updated": "2026-11-23T07:42:18.016Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "405224e9a76fd8dc7667a0a4dd82d7aa",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.4429,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1389,
+            "y": 0.0889,
+            "w": 0.725,
+            "h": 0.8222
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1389,
+            "right": 0.1361,
+            "top": 0.0889,
+            "bottom": 0.0889
+          },
+          "contentCenterNorm": {
+            "x": 0.5014,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5014,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.5014,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Generated glossy cartoon sticker of orange with bold outline on transparent background."
+    },
+    "cf459ff8-39b9-3e5b-4851-b1144513fd68": {
+      "source": "aigc",
+      "description": "a watermelon slice with green rind, red flesh and black seeds, glossy cute cartoon game icon, bold dark outline, bright saturated colours, subtle highlight, single object centred, thick white sticker border",
+      "visualConfirmed": true,
+      "stale": false,
+      "updated": "2026-11-23T07:42:18.325Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "7a19e4b75d617ed7c58e3b23cfec90b3",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.3182,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1139,
+            "y": 0.2167,
+            "w": 0.7694,
+            "h": 0.5611
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1139,
+            "right": 0.1167,
+            "top": 0.2167,
+            "bottom": 0.2222
+          },
+          "contentCenterNorm": {
+            "x": 0.4986,
+            "y": 0.4972
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.4986,
+            "y": 0.4972
+          },
+          "tapCenterNorm": {
+            "x": 0.4986,
+            "y": 0.4972
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Generated glossy cartoon sticker of watermelon with bold outline on transparent background."
+    },
+    "8f81f98f-13e5-29cd-0fb3-ce61a2604da6": {
+      "source": "aigc",
+      "description": "a shiny red apple with a green leaf, glossy cute cartoon game icon, bold dark outline, bright saturated colours, subtle highlight, single object centred, thick white sticker border",
+      "visualConfirmed": true,
+      "stale": false,
+      "updated": "2026-11-23T07:42:18.529Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "1f9bfd1cae5353f4d72df09867409b71",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.3602,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1611,
+            "y": 0.1556,
+            "w": 0.6778,
+            "h": 0.6833
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1611,
+            "right": 0.1611,
+            "top": 0.1556,
+            "bottom": 0.1611
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.4972
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.4972
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.4972
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Generated glossy cartoon sticker of apple with bold outline on transparent background."
+    },
+    "08d9968e-df78-32d9-435d-06f96106809d": {
+      "source": "aigc",
+      "description": "a red hot chili pepper with a green stem, glossy cute cartoon game icon, bold dark outline, bright saturated colours, subtle highlight, single object centred, thick white sticker border",
+      "visualConfirmed": true,
+      "stale": false,
+      "updated": "2026-11-23T07:42:18.873Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "adb07b8ae981f9d6dbd5f132b20bf032",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.2063,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1528,
+            "y": 0.0972,
+            "w": 0.6972,
+            "h": 0.7861
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1528,
+            "right": 0.15,
+            "top": 0.0972,
+            "bottom": 0.1167
+          },
+          "contentCenterNorm": {
+            "x": 0.5014,
+            "y": 0.4903
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5014,
+            "y": 0.4903
+          },
+          "tapCenterNorm": {
+            "x": 0.5014,
+            "y": 0.4903
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Generated glossy cartoon sticker of pepper with bold outline on transparent background."
+    },
+    "49c5c5b5-eb97-875e-090c-ea4e341741be": {
+      "source": "aigc",
+      "description": "a ripe red strawberry with green leaves, glossy cute cartoon game icon, bold dark outline, bright saturated colours, subtle highlight, single object centred, thick white sticker border",
+      "visualConfirmed": true,
+      "stale": false,
+      "updated": "2026-11-23T07:42:19.100Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "da0aabfde976f4a3a7483f1e0381941c",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.2866,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.2111,
+            "y": 0.1333,
+            "w": 0.5778,
+            "h": 0.7
+          },
+          "transparentPaddingNorm": {
+            "left": 0.2111,
+            "right": 0.2111,
+            "top": 0.1333,
+            "bottom": 0.1667
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.4833
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.4833
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.4833
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Generated glossy cartoon sticker of strawberry with bold outline on transparent background."
+    },
+    "10bdf4e8-cda1-93d0-62d5-1e1eafdea28f": {
+      "description": "White soft-edged ring with faint glow on transparent background, tinted pink at runtime; marks the lick zone around the mouth.",
+      "userDescription": "White soft-edged ring with faint glow on transparent background, tinted pink at runtime; marks the lick zone around the mouth.",
+      "source": "user",
+      "visualConfirmed": true,
+      "stale": false,
+      "updated": "2026-11-23T07:42:43.547Z"
+    }
+  },
+  "lastAiWriteAt": "2026-11-23T08:05:12.950Z",
+  "shortIdMap": {
+    "mappings": [
+      {
+        "guid": "602a125f-adef-400a-1092-0fec2f5a3f83",
+        "shortId": "r1",
+        "type": "resource"
+      },
+      {
+        "guid": "9baa39a1-99dd-68c7-f365-ef9fb4e1cf1c",
+        "shortId": "s1",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "131eee15-64bf-4bea-a12e-b1016d0e5d2a",
+        "shortId": "c1",
+        "type": "component"
+      },
+      {
+        "guid": "8f8f8437-a9a9-74f5-a884-8d54dcd4d0d9",
+        "shortId": "c2",
+        "type": "component"
+      },
+      {
+        "guid": "0086e005-0b24-ff9d-a031-be1a09b400b2",
+        "shortId": "r2",
+        "type": "resource"
+      },
+      {
+        "guid": "bdf78a24-e868-5ddd-35c0-8981b7df7587",
+        "shortId": "r3",
+        "type": "resource"
+      },
+      {
+        "guid": "cf459ff8-39b9-3e5b-4851-b1144513fd68",
+        "shortId": "r4",
+        "type": "resource"
+      },
+      {
+        "guid": "8f81f98f-13e5-29cd-0fb3-ce61a2604da6",
+        "shortId": "r5",
+        "type": "resource"
+      },
+      {
+        "guid": "08d9968e-df78-32d9-435d-06f96106809d",
+        "shortId": "r6",
+        "type": "resource"
+      },
+      {
+        "guid": "49c5c5b5-eb97-875e-090c-ea4e341741be",
+        "shortId": "r7",
+        "type": "resource"
+      },
+      {
+        "guid": "10bdf4e8-cda1-93d0-62d5-1e1eafdea28f",
+        "shortId": "r8",
+        "type": "resource"
+      },
+      {
+        "guid": "edb658e7-018a-ca5c-c139-0b898b8700f2",
+        "shortId": "s2",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "9ac84b9e-5564-4f99-6a35-960ec232c1b1",
+        "shortId": "c3",
+        "type": "component"
+      },
+      {
+        "guid": "3821b295-dfdb-6739-685c-f988152fbe5e",
+        "shortId": "c4",
+        "type": "component"
+      },
+      {
+        "guid": "7b34e6c9-049b-1408-c4fc-4d5484d170b7",
+        "shortId": "s3",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "aea7c96a-8f7b-a6a1-844d-5fb25a32622a",
+        "shortId": "c5",
+        "type": "component"
+      },
+      {
+        "guid": "f1ddac42-39a8-85af-55a6-a497e6dfb8fd",
+        "shortId": "s4",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "6161d015-bf4c-f893-6c3f-c2f51996085b",
+        "shortId": "c6",
+        "type": "component"
+      },
+      {
+        "guid": "09af94ca-9eb9-a68a-0682-55d53919d938",
+        "shortId": "s5",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "4adb707d-3ec3-c84d-fb02-5925ddf7d07c",
+        "shortId": "c7",
+        "type": "component"
+      },
+      {
+        "guid": "a69a778b-2870-b377-ed85-58b488007cc6",
+        "shortId": "c8",
+        "type": "component"
+      },
+      {
+        "guid": "85fc564c-3233-8934-8df0-c57bccd32ba3",
+        "shortId": "s6",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "e5f125e7-0df6-569e-653d-108766f0a0e6",
+        "shortId": "c9",
+        "type": "component"
+      },
+      {
+        "guid": "2a6b3d40-72ae-be8e-1681-22ddd23eea75",
+        "shortId": "c10",
+        "type": "component"
+      },
+      {
+        "guid": "54db9d43-7960-d4a8-2393-f446ec632a49",
+        "shortId": "s7",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "a02c6234-dd0c-c834-87c8-4acd68ab90c3",
+        "shortId": "c11",
+        "type": "component"
+      },
+      {
+        "guid": "c20a201c-0a57-f722-ce79-f48e1d20129b",
+        "shortId": "s8",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "747e467d-06e2-ffeb-18d4-e33c33cb8ddb",
+        "shortId": "c12",
+        "type": "component"
+      },
+      {
+        "guid": "98a41cd3-bb68-b237-d280-fa441e4c1c7f",
+        "shortId": "c13",
+        "type": "component"
+      },
+      {
+        "guid": "18fe3a6f-6404-355f-5c50-28bf458eb9a9",
+        "shortId": "s9",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "d286185c-b13d-953f-3454-2593fdb864d2",
+        "shortId": "c14",
+        "type": "component"
+      },
+      {
+        "guid": "3df2c44f-9cd1-fc71-858f-41cab8128849",
+        "shortId": "c15",
+        "type": "component"
+      },
+      {
+        "guid": "a9173ea1-aeb1-ca84-de4c-ed856288e8cf",
+        "shortId": "s10",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "f7e55617-3051-c950-6b16-75fe3a5643f9",
+        "shortId": "c16",
+        "type": "component"
+      },
+      {
+        "guid": "0a09af5e-9191-cc53-9a66-0f8cfac0a57b",
+        "shortId": "c17",
+        "type": "component"
+      },
+      {
+        "guid": "d197321b-7af4-4769-03e2-90cafb8c80e2",
+        "shortId": "s11",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "44656a29-c82b-25d9-992d-770b75c7cbfa",
+        "shortId": "c18",
+        "type": "component"
+      },
+      {
+        "guid": "c0fb0b85-781b-8784-fa48-02b1a4b5ac68",
+        "shortId": "s12",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "8dcfee10-d258-a91a-c775-703d77ea83a0",
+        "shortId": "c19",
+        "type": "component"
+      },
+      {
+        "guid": "37a815d3-f67c-8e2d-c0c0-7134ff8a44bc",
+        "shortId": "c20",
+        "type": "component"
+      },
+      {
+        "guid": "d472f326-4dec-05b5-68b7-4fc203af54c5",
+        "shortId": "s13",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "15c5f12c-533a-92e5-1da9-e82ce342e69e",
+        "shortId": "c21",
+        "type": "component"
+      },
+      {
+        "guid": "35ecda1e-13b3-2080-471a-5eedd3b54e0f",
+        "shortId": "c22",
+        "type": "component"
+      },
+      {
+        "guid": "7a15eae6-86fb-c187-8a37-dab4632782df",
+        "shortId": "s14",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "e2bdd889-e71b-2ff8-f92c-1bd9e04deda1",
+        "shortId": "c23",
+        "type": "component"
+      },
+      {
+        "guid": "59bad248-8b33-8aeb-ee27-667d1e20ce02",
+        "shortId": "c24",
+        "type": "component"
+      },
+      {
+        "guid": "99515495-8566-9d23-164d-bf7e05b2440b",
+        "shortId": "s15",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "91c3bbd7-e090-1158-0637-177a8954bc70",
+        "shortId": "c25",
+        "type": "component"
+      },
+      {
+        "guid": "d81f78c8-e538-8abf-ccf6-1eb934287d8a",
+        "shortId": "c26",
+        "type": "component"
+      },
+      {
+        "guid": "f32a7892-bd88-ae9b-1214-d273397e1517",
+        "shortId": "s16",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "4fe8afd2-ccbd-95b8-e17a-9f89e9b659e3",
+        "shortId": "c27",
+        "type": "component"
+      },
+      {
+        "guid": "8ff34414-ba50-7dcc-66b6-509ce31b980b",
+        "shortId": "c28",
+        "type": "component"
+      },
+      {
+        "guid": "a70f091d-6b44-89b8-cafa-63eb61a6b0bb",
+        "shortId": "s17",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "87a9fb06-43a0-5cee-fe06-9d650f06c1bb",
+        "shortId": "c29",
+        "type": "component"
+      },
+      {
+        "guid": "39462852-0db0-a8e2-adf6-d117fb0b067f",
+        "shortId": "c30",
+        "type": "component"
+      },
+      {
+        "guid": "9705c05f-2414-1597-e54a-ee2169c014c7",
+        "shortId": "s18",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "d8409780-5542-ccd5-1e40-eafad9104feb",
+        "shortId": "c31",
+        "type": "component"
+      },
+      {
+        "guid": "d3734939-9270-baf5-43b5-bd6192780498",
+        "shortId": "c32",
+        "type": "component"
+      },
+      {
+        "guid": "79aea4bd-dbd2-b190-4808-e6e02b844cc8",
+        "shortId": "s19",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "c5e92e5c-02bd-c130-9ea0-c63a1dff13fe",
+        "shortId": "c33",
+        "type": "component"
+      },
+      {
+        "guid": "2c1c8a76-beb2-a82e-44c8-00fa67f24be0",
+        "shortId": "s20",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "a080afc4-3b74-c0a6-c8c9-4d9e17d94eef",
+        "shortId": "c34",
+        "type": "component"
+      },
+      {
+        "guid": "4c6c202b-dcc4-15a7-59bd-4276d80a18f1",
+        "shortId": "c35",
+        "type": "component"
+      },
+      {
+        "guid": "3fe2eb61-0be2-3a0a-d132-bc5253d9c7ab",
+        "shortId": "s21",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "3f19f23f-2b4c-d6b4-4031-1651e6e1be60",
+        "shortId": "c36",
+        "type": "component"
+      },
+      {
+        "guid": "78c44a88-9267-b4f6-3182-c427b1ff716a",
+        "shortId": "c37",
+        "type": "component"
+      },
+      {
+        "guid": "02c5d2ed-4b98-c71f-465b-e272d9f60595",
+        "shortId": "s22",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "d81afa6f-3e1c-17bf-70dd-d2a40051ac58",
+        "shortId": "c38",
+        "type": "component"
+      },
+      {
+        "guid": "64713dc2-0751-d919-8e01-9371c6ca9889",
+        "shortId": "c39",
+        "type": "component"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000c0",
+        "shortId": "r9",
+        "type": "resource"
+      },
+      {
+        "guid": "ebbd9ae5-97a9-4101-7c0c-b9682a44aee2",
+        "shortId": "r10",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000008000",
+        "shortId": "r11",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-00000000001c",
+        "shortId": "r12",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-00000000001d",
+        "shortId": "r13",
+        "type": "resource"
+      },
+      {
+        "guid": "10cec32b-095e-c2ab-e248-aaf6e4571aaf",
+        "shortId": "r14",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000009",
+        "shortId": "r15",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000802",
+        "shortId": "r16",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000132",
+        "shortId": "r17",
+        "type": "resource"
+      },
+      {
+        "guid": "6646beae-923c-a241-7962-335095d6a870",
+        "shortId": "s23",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "666a1fe9-d577-f824-6fd0-0d9a0feb4031",
+        "shortId": "c40",
+        "type": "component"
+      },
+      {
+        "guid": "f1a74f4d-0a1c-1629-8f34-04bbbeac7b3e",
+        "shortId": "c41",
+        "type": "component"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-00000000006b",
+        "shortId": "r18",
+        "type": "resource"
+      }
+    ],
+    "counters": {
+      "sceneObject": 23,
+      "component": 41,
+      "resource": 18
+    }
+  },
+  "searchedAssets": {
+    "7445155365320212496": {
+      "title": "Metallic Strawberry",
+      "description": "A static 3D sticker of a strawberry with a hyper-realistic, liquid metal texture. The object has a sleek, polished chrome surface that reflects silver, blue, and gold light, creating a cool and futuristic aesthetic.",
+      "tags": [
+        "metallic",
+        "strawberry",
+        "fruit",
+        "food",
+        "berry",
+        "silver",
+        "chrome",
+        "metal",
+        "shiny",
+        "glossy",
+        "reflective",
+        "liquidmetal",
+        "3d",
+        "threedimensional",
+        "rendered",
+        "cgi",
+        "static",
+        "still",
+        "cool",
+        "sleek",
+        "modern",
+        "futuristic",
+        "surreal",
+        "stylish",
+        "y2k",
+        "gray",
+        "blue",
+        "gold"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:14.775Z",
+      "lastQuery": "strawberry"
+    },
+    "7445155177377628161": {
+      "title": "Strawberry icon",
+      "description": "A static 3D sticker icon of a stylized strawberry. The fruit has a glossy, shiny pink surface and a light green stem, rendered in a cute, cartoonish style that resembles smooth plastic or clay. The overall aesthetic is sweet, playful, and simple.",
+      "tags": [
+        "strawberry",
+        "icon",
+        "fruit",
+        "berry",
+        "food",
+        "dessert",
+        "sweet",
+        "pink",
+        "green",
+        "lightgreen",
+        "white",
+        "pastel",
+        "3d",
+        "threedimensional",
+        "glossy",
+        "shiny",
+        "plastic",
+        "rendered",
+        "stylized",
+        "smooth",
+        "cute",
+        "kawaii",
+        "playful",
+        "summer",
+        "fresh",
+        "healthy",
+        "nature",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:14.775Z",
+      "lastQuery": "strawberry"
+    },
+    "7445155270411550721": {
+      "title": "3D Strawberry icon",
+      "description": "A static 3D icon of a stylized strawberry with a smooth, matte finish. The strawberry is rendered in a soft, cartoon style, featuring a pinkish-red body, light green leaves, and tiny yellow seeds. This cute and sweet fruit sticker is perfect for food vlogs or summer-themed content.",
+      "tags": [
+        "3d",
+        "strawberry",
+        "icon",
+        "fruit",
+        "food",
+        "berry",
+        "object",
+        "dessert",
+        "sweet",
+        "nature",
+        "summer",
+        "fresh",
+        "healthy",
+        "red",
+        "pink",
+        "green",
+        "lightgreen",
+        "yellow",
+        "cute",
+        "kawaii",
+        "cartoon",
+        "stylized",
+        "simple",
+        "soft",
+        "rendered",
+        "threedimensional",
+        "matte",
+        "smooth",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:14.775Z",
+      "lastQuery": "strawberry"
+    },
+    "7445155365362302977": {
+      "title": "Strawberry Wreath Background",
+      "description": "A cute 3D sticker of a strawberry wreath, designed as a circular frame. The wreath is made of alternating red strawberry slices and dollops of white whipped cream, topped with a sweet pink bow. This static sticker has a glossy, rendered appearance, perfect as a decorative border for sweet, dessert, or food-themed content.",
+      "tags": [
+        "strawberry",
+        "wreath",
+        "background",
+        "frame",
+        "border",
+        "circle",
+        "fruit",
+        "berry",
+        "cream",
+        "whippedcream",
+        "icing",
+        "frosting",
+        "dessert",
+        "sweet",
+        "food",
+        "cake",
+        "pastry",
+        "bow",
+        "ribbon",
+        "red",
+        "white",
+        "pink",
+        "3d",
+        "threedimensional",
+        "rendered",
+        "glossy",
+        "cute",
+        "kawaii",
+        "girly",
+        "adorable",
+        "yummy",
+        "decorative",
+        "birthday",
+        "summer",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:14.775Z",
+      "lastQuery": "strawberry"
+    },
+    "7445154716486680577": {
+      "title": "Strawberry Cream Cake",
+      "description": "A cute and delicious-looking 3D rendered sticker of a whole strawberry cream cake. This static object features glossy pink frosting, white whipped cream swirls, and cartoon strawberries on top, perfect for celebrating a birthday or party.",
+      "tags": [
+        "strawberry",
+        "cream",
+        "cake",
+        "food",
+        "dessert",
+        "pastry",
+        "bakery",
+        "sweet",
+        "treat",
+        "confection",
+        "pink",
+        "white",
+        "red",
+        "green",
+        "pastel",
+        "icing",
+        "frosting",
+        "whippedcream",
+        "fruit",
+        "berry",
+        "birthday",
+        "party",
+        "celebration",
+        "festive",
+        "3d",
+        "threedimensional",
+        "cartoon",
+        "illustrated",
+        "rendered",
+        "glossy",
+        "shiny",
+        "smooth",
+        "cute",
+        "kawaii",
+        "yummy",
+        "delicious",
+        "appetizing",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:14.775Z",
+      "lastQuery": "strawberry"
+    },
+    "7540439586787541008": {
+      "title": "Apple",
+      "description": "An animated sticker of a red felt apple with a cute pink worm wiggling out of it. This charming sticker features a handmade, stitched fabric aesthetic, with the apple and worm bouncing and jiggling in a playful loop. It's perfect for back-to-school or autumn themes.",
+      "tags": [
+        "apple",
+        "felt",
+        "worm",
+        "caterpillar",
+        "fruit",
+        "food",
+        "red",
+        "pink",
+        "green",
+        "brown",
+        "stitched",
+        "fabric",
+        "textile",
+        "handmade",
+        "craft",
+        "diy",
+        "sewn",
+        "cute",
+        "kawaii",
+        "playful",
+        "cartoon",
+        "character",
+        "animal",
+        "insect",
+        "animated",
+        "moving",
+        "wiggle",
+        "jiggle",
+        "bounce",
+        "loop",
+        "backtoschool",
+        "teacher",
+        "school",
+        "autumn",
+        "fall"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:16.157Z",
+      "lastQuery": "apple"
+    },
+    "7445155308340592656": {
+      "title": "Halloween Apple",
+      "description": "A static cartoon sticker of a spooky Halloween poison apple. The bright red apple is carved to look like a skull with black empty sockets, and it sits in a puddle of vibrant green goo. This illustrated sticker has a creepy yet fun aesthetic, perfect for Halloween, fairytale, or witch-themed content.",
+      "tags": [
+        "halloween",
+        "apple",
+        "skull",
+        "poison",
+        "poisonapple",
+        "poisonous",
+        "spooky",
+        "creepy",
+        "scary",
+        "red",
+        "green",
+        "lime",
+        "black",
+        "slime",
+        "goo",
+        "ooze",
+        "fruit",
+        "cartoon",
+        "illustrated",
+        "holiday",
+        "celebration",
+        "autumn",
+        "fall",
+        "evil",
+        "fairytale",
+        "snowwhite",
+        "witch",
+        "shiny",
+        "static",
+        "still",
+        "bold",
+        "handdrawn"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:39:16.157Z",
+      "lastQuery": "apple"
+    },
+    "7445154809826721809": {
+      "title": "Red Apple Icon",
+      "description": "A static sticker of a red apple in a cute, hand-drawn style. The illustration features a sketchy, textured brown outline like a crayon drawing, a single green leaf, and a small white highlight giving it a simple and shiny appearance.",
+      "tags": [
+        "red",
+        "apple",
+        "icon",
+        "fruit",
+        "food",
+        "nature",
+        "healthy",
+        "school",
+        "teacher",
+        "autumn",
+        "fall",
+        "handdrawn",
+        "doodle",
+        "sketchy",
+        "illustrated",
+        "cartoon",
+        "crayon",
+        "textured",
+        "cute",
+        "simple",
+        "wholesome",
+        "green",
+        "brown",
+        "white",
+        "shiny",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:16.157Z",
+      "lastQuery": "apple"
+    },
+    "7445155402247028752": {
+      "title": "Spooky Halloween Apple",
+      "description": "A static cartoon-style sticker of a spooky Halloween apple. The bright red apple is carved to look like a creepy skull, with vibrant green goo dripping from its eyes and mouth, creating a fun and eerie poison apple aesthetic perfect for the holiday.",
+      "tags": [
+        "spooky",
+        "halloween",
+        "apple",
+        "celebration",
+        "holiday",
+        "fruit",
+        "red",
+        "green",
+        "black",
+        "skull",
+        "face",
+        "jackolantern",
+        "creepy",
+        "scary",
+        "eerie",
+        "poison",
+        "toxic",
+        "poisonapple",
+        "goo",
+        "slime",
+        "ooze",
+        "dripping",
+        "monster",
+        "zombie",
+        "cartoon",
+        "illustrated",
+        "graphic",
+        "autumn",
+        "fall",
+        "trickortreat",
+        "party",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:39:16.157Z",
+      "lastQuery": "apple"
+    },
+    "7445155251897843713": {
+      "title": "Apple Pixel Art",
+      "description": "A static sticker of an apple rendered with a unique fluffy and fuzzy 3D texture, despite its 'Pixel Art' title. The body of the apple features a vibrant color gradient from red and pink to orange and yellow, while the green leaf on top also has a soft, furry appearance, giving the fruit a cute and playful tactile look.",
+      "tags": [
+        "apple",
+        "pixel",
+        "art",
+        "fruit",
+        "food",
+        "object",
+        "fluffy",
+        "fuzzy",
+        "furry",
+        "soft",
+        "textured",
+        "3d",
+        "threedimensional",
+        "gradient",
+        "red",
+        "pink",
+        "orange",
+        "yellow",
+        "green",
+        "colorful",
+        "vibrant",
+        "cute",
+        "playful",
+        "static",
+        "still",
+        "leaf",
+        "healthy"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:16.157Z",
+      "lastQuery": "apple"
+    },
+    "7445155196386328592": {
+      "title": "Bent Banana Pixel Art",
+      "description": "A static sticker of a bent, half-peeled banana rendered in a distinctive pixel art style. The image features a grainy, textured look in classic banana colors of yellow, cream, and brown, giving it a retro, 8-bit digital aesthetic.",
+      "tags": [
+        "bent",
+        "banana",
+        "pixel",
+        "art",
+        "pixelart",
+        "object",
+        "food",
+        "fruit",
+        "snack",
+        "peeled",
+        "yellow",
+        "white",
+        "cream",
+        "brown",
+        "retro",
+        "8bit",
+        "digital",
+        "gaming",
+        "nostalgic",
+        "textured",
+        "grainy",
+        "stylized",
+        "quirky",
+        "healthy",
+        "summer",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:17.563Z",
+      "lastQuery": "banana"
+    },
+    "7445155440368861185": {
+      "title": "Embroidery Pattern_153",
+      "description": "A static sticker of a partially peeled banana designed with a realistic and detailed embroidered patch style. The visible thread and stitching create a textured, handmade craft aesthetic with bold yellow, white, and black colors.",
+      "tags": [
+        "embroidery",
+        "pattern",
+        "banana",
+        "fruit",
+        "food",
+        "object",
+        "patch",
+        "stitched",
+        "sewn",
+        "fabric",
+        "textile",
+        "thread",
+        "craft",
+        "handmade",
+        "diy",
+        "textured",
+        "yellow",
+        "white",
+        "black",
+        "peeledbanana",
+        "snack",
+        "healthy",
+        "playful",
+        "fun",
+        "cute",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:17.563Z",
+      "lastQuery": "banana"
+    },
+    "7445155532601589776": {
+      "title": "Scrapbook Pattern_17",
+      "description": "A static, hand-drawn sticker of a yellow banana in a scrapbook style. The illustration has a paper cutout aesthetic with sketchy, textured brown outlines, giving it a simple, cute, and crafty feel.",
+      "tags": [
+        "scrapbook",
+        "pattern",
+        "banana",
+        "fruit",
+        "food",
+        "object",
+        "yellow",
+        "brown",
+        "handdrawn",
+        "doodle",
+        "sketch",
+        "illustrated",
+        "cartoon",
+        "papercutout",
+        "cutout",
+        "craft",
+        "paper",
+        "textured",
+        "cute",
+        "playful",
+        "simple",
+        "healthy",
+        "eat",
+        "snack",
+        "tropical",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:17.563Z",
+      "lastQuery": "banana"
+    },
+    "7445154920040284161": {
+      "title": "Fruit Theme Pin Badges",
+      "description": "A collection of four static, fruit-themed pin badges with a retro graphic design. The set includes a 'fresh tomato' label, a triangular patch with a banana, a pink apple-shaped badge, and a blue emblem with a palm tree, all in a colorful vintage palette.",
+      "tags": [
+        "fruit",
+        "theme",
+        "pin",
+        "badges",
+        "object",
+        "sticker",
+        "patch",
+        "label",
+        "emblem",
+        "button",
+        "tomato",
+        "banana",
+        "apple",
+        "palmtree",
+        "food",
+        "foodie",
+        "text",
+        "retro",
+        "vintage",
+        "nostalgic",
+        "graphic",
+        "illustrated",
+        "flat",
+        "colorful",
+        "multicolor",
+        "red",
+        "green",
+        "blue",
+        "yellow",
+        "pink",
+        "orange",
+        "market",
+        "grocery",
+        "summer",
+        "tropical",
+        "decorative",
+        "collection",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:17.563Z",
+      "lastQuery": "banana"
+    },
+    "7445155121362780177": {
+      "title": "Bananas Illustration",
+      "description": "A static graphic illustration of a bunch of bananas with a unique, artistic twist. While most bananas have a yellow-to-white gradient, one is solid black with a cute, kawaii-style face and white speckles, creating a quirky and surreal contrast. The design is minimalist with clean line art.",
+      "tags": [
+        "bananas",
+        "illustration",
+        "banana",
+        "fruit",
+        "food",
+        "bunch",
+        "yellow",
+        "black",
+        "white",
+        "character",
+        "cute",
+        "kawaii",
+        "face",
+        "cartoon",
+        "graphic",
+        "vector",
+        "minimalist",
+        "lineart",
+        "gradient",
+        "abstract",
+        "surreal",
+        "quirky",
+        "playful",
+        "artistic",
+        "drawing",
+        "contrast",
+        "static",
+        "still",
+        "snack",
+        "tropical"
+      ],
+      "subCategory": [
+        "illustration"
+      ],
+      "searchedAt": "2026-11-23T07:39:17.563Z",
+      "lastQuery": "banana"
+    },
+    "7445155345804312592": {
+      "title": "Watermelon Fruit Image",
+      "description": "A static, highly detailed sticker of a whole, ripe watermelon. This photorealistic image features the distinct dark and light green striped pattern of the rind and a small, curly brown stem, giving it a fresh and natural look perfect for summer or healthy food-themed content.",
+      "tags": [
+        "watermelon",
+        "fruit",
+        "image",
+        "melon",
+        "food",
+        "healthy",
+        "fresh",
+        "summer",
+        "picnic",
+        "sweet",
+        "ripe",
+        "green",
+        "darkgreen",
+        "lightgreen",
+        "brown",
+        "realistic",
+        "photorealistic",
+        "3d",
+        "rendered",
+        "detailed",
+        "natural",
+        "static",
+        "still",
+        "object"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:18.656Z",
+      "lastQuery": "watermelon"
+    },
+    "7445155289407668240": {
+      "title": "Watermelon Illustration",
+      "description": "A static digital illustration of a whole watermelon with a striped green rind and a juicy red slice next to it. The sticker has a cute, cartoonish style, highlighting the fresh red flesh and black seeds, evoking feelings of summer, sweetness, and refreshment.",
+      "tags": [
+        "watermelon",
+        "illustration",
+        "fruit",
+        "food",
+        "object",
+        "slice",
+        "red",
+        "green",
+        "black",
+        "pink",
+        "seeds",
+        "vine",
+        "illustrated",
+        "cartoon",
+        "drawing",
+        "digitalart",
+        "art",
+        "graphic",
+        "smooth",
+        "cute",
+        "fresh",
+        "yummy",
+        "delicious",
+        "sweet",
+        "juicy",
+        "refreshing",
+        "summer",
+        "picnic",
+        "healthy",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:18.656Z",
+      "lastQuery": "watermelon"
+    },
+    "7445155251847495681": {
+      "title": "Watermelon Slice Toy",
+      "description": "A static sticker of a watermelon and a watermelon slice designed to look like a fluffy, fuzzy toy. The sticker has a distinct plush or felt texture in characteristic pink and green colors, giving it a soft, cute, and playful appearance.",
+      "tags": [
+        "watermelon",
+        "slice",
+        "toy",
+        "fruit",
+        "food",
+        "fluffy",
+        "fuzzy",
+        "plush",
+        "stuffed",
+        "felt",
+        "fabric",
+        "textured",
+        "cute",
+        "playful",
+        "soft",
+        "summer",
+        "sweet",
+        "green",
+        "pink",
+        "red",
+        "white",
+        "lightgreen",
+        "darkgreen",
+        "3d",
+        "static",
+        "still",
+        "cozy"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:18.656Z",
+      "lastQuery": "watermelon"
+    },
+    "7445154771268534273": {
+      "title": "Watermelon Slices Pixel Art",
+      "description": "A static sticker of two watermelon slices. Although titled 'Pixel Art', the visual style is a minimalist hand-drawn sketch with simple white and gray lines on a dark background for a clean, monochrome look.",
+      "tags": [
+        "watermelon",
+        "slices",
+        "pixel",
+        "art",
+        "pixelart",
+        "fruit",
+        "food",
+        "melon",
+        "summer",
+        "snack",
+        "dessert",
+        "doodle",
+        "sketch",
+        "handdrawn",
+        "lineart",
+        "drawing",
+        "illustrated",
+        "monochrome",
+        "black",
+        "white",
+        "gray",
+        "grey",
+        "minimalist",
+        "simple",
+        "cute",
+        "static",
+        "still",
+        "8bit",
+        "retro"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:18.656Z",
+      "lastQuery": "watermelon"
+    },
+    "7445154974977523728": {
+      "title": "Summer Watermelon Bowl with Hearts",
+      "description": "A 3D rendered sticker of a bowl that looks like a watermelon rind, filled with a glossy pink dessert and topped with colorful pastel hearts. A spoon is submerged in the sweet treat, creating a playful, delicious, and love-themed summer aesthetic.",
+      "tags": [
+        "summer",
+        "watermelon",
+        "bowl",
+        "hearts",
+        "heart",
+        "love",
+        "food",
+        "dessert",
+        "sweet",
+        "fruit",
+        "fruitsalad",
+        "jelly",
+        "pudding",
+        "spoon",
+        "3d",
+        "rendered",
+        "glossy",
+        "shiny",
+        "cute",
+        "kawaii",
+        "romantic",
+        "valentine",
+        "green",
+        "pink",
+        "red",
+        "white",
+        "blue",
+        "pastel",
+        "colorful",
+        "yummy",
+        "delicious",
+        "snack",
+        "treat",
+        "static",
+        "still",
+        "summery"
+      ],
+      "subCategory": [
+        "love"
+      ],
+      "searchedAt": "2026-11-23T07:39:18.656Z",
+      "lastQuery": "watermelon"
+    },
+    "7559314547128008705": {
+      "title": "Orange Candy",
+      "description": "A static, hand-drawn sticker of a piece of wrapped hard candy. The illustration has a fun, grainy texture with vibrant, wavy stripes of lime green and reddish-orange on the body and bright orange twisted ends.",
+      "tags": [
+        "orange",
+        "candy",
+        "sweet",
+        "treat",
+        "food",
+        "confectionery",
+        "hardcandy",
+        "wrappedcandy",
+        "green",
+        "red",
+        "limegreen",
+        "colorful",
+        "vibrant",
+        "striped",
+        "illustrated",
+        "handdrawn",
+        "cartoon",
+        "doodle",
+        "textured",
+        "grainy",
+        "playful",
+        "fun",
+        "cute",
+        "halloween",
+        "christmas",
+        "party",
+        "holiday",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:20.018Z",
+      "lastQuery": "orange"
+    },
+    "7445154734396358672": {
+      "title": "Orange Poppy Elegance",
+      "description": "A static, photorealistic sticker of a single elegant orange poppy flower. The delicate petals are a soft coral-pink and orange color with a yellow center, attached to a slender, curving green stem, creating a graceful and natural look.",
+      "tags": [
+        "orange",
+        "poppy",
+        "elegance",
+        "flower",
+        "nature",
+        "plant",
+        "floral",
+        "bloom",
+        "blossom",
+        "botanical",
+        "pink",
+        "coral",
+        "peach",
+        "yellow",
+        "green",
+        "photorealistic",
+        "realistic",
+        "detailed",
+        "delicate",
+        "elegant",
+        "graceful",
+        "beautiful",
+        "soft",
+        "gentle",
+        "spring",
+        "summer",
+        "garden",
+        "wildflower",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "nature"
+      ],
+      "searchedAt": "2026-11-23T07:39:20.018Z",
+      "lastQuery": "orange"
+    },
+    "7450034653970546689": {
+      "title": "Orange Ring Toy",
+      "description": "A static sticker of a cute orange ring toy. Shaped like a puffy doughnut, this object resembles a stylized orange fruit with a small green leaf on top. It has a soft, plush, and felt-like texture, giving it an adorable and tactile 3D appearance.",
+      "tags": [
+        "orange",
+        "ring",
+        "toy",
+        "static",
+        "still",
+        "object",
+        "cute",
+        "kawaii",
+        "soft",
+        "plush",
+        "felt",
+        "fabric",
+        "textile",
+        "textured",
+        "fluffy",
+        "fuzzy",
+        "fruit",
+        "citrus",
+        "leaf",
+        "green",
+        "circle",
+        "round",
+        "donut",
+        "doughnut",
+        "puffy",
+        "chubby",
+        "3d",
+        "adorable",
+        "playful",
+        "baby",
+        "child",
+        "teether"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:20.018Z",
+      "lastQuery": "orange"
+    },
+    "7445155158402613265": {
+      "title": "Orange Sunglasses Icon",
+      "description": "A static sticker of stylish orange sunglasses. These glasses feature a large, retro-futuristic visor design with orange gradient lenses and a cream-colored frame. It's a cool fashion accessory icon with a clean, flat illustrated style, perfect for summer, beach, or party themes.",
+      "tags": [
+        "orange",
+        "sunglasses",
+        "icon",
+        "glasses",
+        "shades",
+        "eyewear",
+        "visor",
+        "accessory",
+        "fashion",
+        "style",
+        "stylish",
+        "cool",
+        "trendy",
+        "summer",
+        "sun",
+        "beach",
+        "party",
+        "vacation",
+        "gradient",
+        "beige",
+        "cream",
+        "white",
+        "retro",
+        "80s",
+        "y2k",
+        "futuristic",
+        "illustrated",
+        "graphic",
+        "flat",
+        "vector",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:20.018Z",
+      "lastQuery": "orange"
+    },
+    "7445154576442933264": {
+      "title": "Orange Seafood Roll",
+      "description": "A static 3D sticker of a quirky food character, designed as an orange seafood roll or pastry with a glossy finish. This cartoonish creature has a mouth filled with sharp white teeth, giving it a playful yet spooky monster-like appearance. The main colors are orange, brown, and white.",
+      "tags": [
+        "orange",
+        "seafood",
+        "roll",
+        "character",
+        "creature",
+        "monster",
+        "food",
+        "pastry",
+        "croissant",
+        "shell",
+        "clam",
+        "mouth",
+        "teeth",
+        "fangs",
+        "3d",
+        "threedimensional",
+        "glossy",
+        "shiny",
+        "cartoon",
+        "stylized",
+        "rendered",
+        "brown",
+        "tan",
+        "white",
+        "cute",
+        "quirky",
+        "spooky",
+        "halloween",
+        "anthropomorphic",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "character"
+      ],
+      "searchedAt": "2026-11-23T07:39:20.018Z",
+      "lastQuery": "orange"
+    },
+    "7445155048897708049": {
+      "title": "Cherry with Stem Icon",
+      "description": "A static sticker of a single cherry with a stem, created in a hand-drawn, sketchy style. The illustration features a reddish-pink fruit with a rough black crayon-like outline and stem, giving it a simple and artistic doodle aesthetic.",
+      "tags": [
+        "cherry",
+        "stem",
+        "icon",
+        "fruit",
+        "food",
+        "berry",
+        "red",
+        "pink",
+        "coral",
+        "black",
+        "handdrawn",
+        "doodle",
+        "sketch",
+        "sketchy",
+        "crayon",
+        "painted",
+        "artistic",
+        "illustration",
+        "rough",
+        "textured",
+        "cute",
+        "simple",
+        "minimalist",
+        "aesthetic",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:21.535Z",
+      "lastQuery": "cherry"
+    },
+    "7445154716486631425": {
+      "title": "Colorful Cupcake with Cherry",
+      "description": "A static 3D illustrated sticker of a colorful cupcake with swirled purple, pink, and white frosting in a yellow paper liner, topped with a glossy red cherry. The style is rendered and shiny, giving the sweet dessert a delicious and appetizing look, perfect for birthdays and celebrations.",
+      "tags": [
+        "colorful",
+        "cupcake",
+        "cherry",
+        "object",
+        "food",
+        "dessert",
+        "sweet",
+        "treat",
+        "cake",
+        "pastry",
+        "bakery",
+        "yummy",
+        "delicious",
+        "appetizing",
+        "purple",
+        "pink",
+        "white",
+        "red",
+        "yellow",
+        "green",
+        "pastel",
+        "multicolor",
+        "3d",
+        "rendered",
+        "illustrated",
+        "cartoon",
+        "glossy",
+        "shiny",
+        "birthday",
+        "party",
+        "celebration",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:21.535Z",
+      "lastQuery": "cherry"
+    },
+    "7445154752356220929": {
+      "title": "Cherry Heart Art",
+      "description": "A static sticker of two artistic, hand-painted hearts, one pastel pink and one pastel blue, each adorned with a simple cherry illustration. The design features a charming, textured look with visible, thick brushstrokes, evoking an oil or acrylic painting style.",
+      "tags": [
+        "cherry",
+        "heart",
+        "art",
+        "love",
+        "romantic",
+        "valentine",
+        "cute",
+        "kawaii",
+        "sweet",
+        "painted",
+        "handpainted",
+        "brushstroke",
+        "textured",
+        "illustration",
+        "artistic",
+        "doodle",
+        "pink",
+        "blue",
+        "pastel",
+        "red",
+        "green",
+        "fruit",
+        "aesthetic",
+        "korean",
+        "charming",
+        "soft",
+        "acrylic",
+        "oilpainting",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "love"
+      ],
+      "searchedAt": "2026-11-23T07:39:21.535Z",
+      "lastQuery": "cherry"
+    },
+    "7445155012361191441": {
+      "title": "Iced Cream Cone With Cherry",
+      "description": "A cute, hand-drawn sticker of a pink ice cream scoop in a waffle cone, topped with a bright red cherry. This static sticker is illustrated in a soft, artistic watercolor style, perfect for a sweet and summery feel.",
+      "tags": [
+        "iced",
+        "cream",
+        "cone",
+        "cherry",
+        "icecream",
+        "food",
+        "dessert",
+        "sweet",
+        "treat",
+        "snack",
+        "gelato",
+        "wafflecone",
+        "watercolor",
+        "handdrawn",
+        "painted",
+        "illustration",
+        "doodle",
+        "artistic",
+        "soft",
+        "pink",
+        "red",
+        "brown",
+        "beige",
+        "green",
+        "lightpink",
+        "cute",
+        "kawaii",
+        "yummy",
+        "delicious",
+        "summer",
+        "refreshing",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:21.535Z",
+      "lastQuery": "cherry"
+    },
+    "7445155289407651856": {
+      "title": "Ice Cream Cone Cherry Topping",
+      "description": "A static sticker of an ice cream cone with a scoop of pink ice cream and a red cherry topping. The illustration features a charming, soft hand-drawn watercolor style, creating a cute and sweet summer dessert aesthetic.",
+      "tags": [
+        "ice",
+        "cream",
+        "cone",
+        "cherry",
+        "topping",
+        "icecream",
+        "wafflecone",
+        "food",
+        "dessert",
+        "sweet",
+        "treat",
+        "snack",
+        "summer",
+        "fruit",
+        "pink",
+        "red",
+        "green",
+        "beige",
+        "tan",
+        "pastel",
+        "watercolor",
+        "painted",
+        "handdrawn",
+        "illustrated",
+        "doodle",
+        "sketch",
+        "cute",
+        "soft",
+        "yummy",
+        "delicious",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:21.535Z",
+      "lastQuery": "cherry"
+    },
+    "7445154993906139137": {
+      "title": "Pineapple Illustration",
+      "description": "A static, hand-drawn illustration of a pineapple. This cute and playful sticker features a yellow and orange body with a green leafy crown, rendered in a simple cartoon style with a painted texture. It's perfect for adding a fun, tropical, or summer food theme to content.",
+      "tags": [
+        "pineapple",
+        "illustration",
+        "fruit",
+        "food",
+        "tropical",
+        "summer",
+        "ananas",
+        "yellow",
+        "green",
+        "orange",
+        "handdrawn",
+        "doodle",
+        "sketchy",
+        "cartoon",
+        "artistic",
+        "painted",
+        "textured",
+        "cute",
+        "playful",
+        "simple",
+        "fresh",
+        "vibrant",
+        "static",
+        "still",
+        "healthy",
+        "vacation",
+        "hawaiian"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:22.820Z",
+      "lastQuery": "pineapple"
+    },
+    "7445155289407635472": {
+      "title": "Pineapple doodle",
+      "description": "A static sticker of a pineapple illustrated in a simple, cute hand-drawn doodle style. The fruit is yellow and orange with a green leafy crown, evoking a fresh, sweet, and tropical summer vibe.",
+      "tags": [
+        "pineapple",
+        "doodle",
+        "fruit",
+        "food",
+        "tropical",
+        "summer",
+        "handdrawn",
+        "sketch",
+        "drawing",
+        "illustrated",
+        "cartoon",
+        "simple",
+        "yellow",
+        "green",
+        "orange",
+        "cute",
+        "playful",
+        "fresh",
+        "sweet",
+        "healthy",
+        "vacation",
+        "static",
+        "still",
+        "ananas",
+        "exoticfruit"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:22.820Z",
+      "lastQuery": "pineapple"
+    },
+    "7445154734396211216": {
+      "title": "Simple Pineapple Outline",
+      "description": "A static sticker of a pineapple rendered in a simple, minimalist outline style. The clean white hand-drawn line art creates a modern and chic illustration of the tropical fruit.",
+      "tags": [
+        "simple",
+        "pineapple",
+        "outline",
+        "fruit",
+        "food",
+        "tropical",
+        "plant",
+        "lineart",
+        "drawing",
+        "sketch",
+        "doodle",
+        "handdrawn",
+        "minimalist",
+        "clean",
+        "modern",
+        "white",
+        "monochrome",
+        "blackandwhite",
+        "static",
+        "still",
+        "illustration",
+        "summer",
+        "vacation",
+        "beach",
+        "foodie",
+        "ananas",
+        "healthy"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:22.820Z",
+      "lastQuery": "pineapple"
+    },
+    "7450034653970432001": {
+      "title": "Pineapple Vector Icon",
+      "description": "A static vector icon sticker of a stylized pineapple. It features a bright yellow body with a textured pattern and green leaves on top. A large circular cutout in the center allows it to be used as a fun, tropical-themed frame for photos or videos.",
+      "tags": [
+        "pineapple",
+        "vector",
+        "icon",
+        "fruit",
+        "tropical",
+        "summer",
+        "food",
+        "yellow",
+        "green",
+        "frame",
+        "border",
+        "circle",
+        "cutout",
+        "ring",
+        "photocircle",
+        "object",
+        "static",
+        "still",
+        "illustrated",
+        "cartoon",
+        "flat",
+        "stylized",
+        "3d",
+        "cute",
+        "fun",
+        "playful",
+        "bright",
+        "vibrant",
+        "vacation",
+        "healthy",
+        "ananas"
+      ],
+      "subCategory": [
+        "frame"
+      ],
+      "searchedAt": "2026-11-23T07:39:22.820Z",
+      "lastQuery": "pineapple"
+    },
+    "7450034653970481153": {
+      "title": "Pineapple Baby Toy",
+      "description": "A cute static 3D sticker of a pineapple-like baby toy character. This plushie has a soft, fluffy green fabric texture, a smiling face with pink cheeks, and a hole in the middle, resembling a teether or rattle. Its aesthetic is adorable, gentle, and perfect for content about babies or playtime.",
+      "tags": [
+        "pineapple",
+        "baby",
+        "toy",
+        "character",
+        "fruit",
+        "plush",
+        "plushie",
+        "stuffedanimal",
+        "green",
+        "lightgreen",
+        "lime",
+        "pink",
+        "cute",
+        "kawaii",
+        "adorable",
+        "soft",
+        "fluffy",
+        "fuzzy",
+        "fabric",
+        "textile",
+        "3d",
+        "rendered",
+        "teether",
+        "rattle",
+        "childlike",
+        "playful",
+        "face",
+        "smile",
+        "static",
+        "still",
+        "textured"
+      ],
+      "subCategory": [
+        "character"
+      ],
+      "searchedAt": "2026-11-23T07:39:22.820Z",
+      "lastQuery": "pineapple"
+    },
+    "7445155440398499841": {
+      "title": "Embroidery Pattern_01",
+      "description": "A static sticker of a red chili pepper designed in a detailed embroidery patch style. The pepper features vibrant red and green thread texture with a thick black stitched border, giving it a crafty, handmade, and textured appearance.",
+      "tags": [
+        "embroidery",
+        "pattern",
+        "chili",
+        "pepper",
+        "chilipepper",
+        "red",
+        "green",
+        "black",
+        "stitched",
+        "embroidered",
+        "patch",
+        "sewn",
+        "fabric",
+        "textile",
+        "thread",
+        "craft",
+        "handmade",
+        "textured",
+        "food",
+        "vegetable",
+        "spicy",
+        "hot",
+        "cooking",
+        "cuisine",
+        "mexican",
+        "static",
+        "still",
+        "cute",
+        "bold",
+        "graphic",
+        "frame"
+      ],
+      "subCategory": [
+        "frame"
+      ],
+      "searchedAt": "2026-11-23T07:39:23.877Z",
+      "lastQuery": "chili pepper"
+    },
+    "7445154828298338321": {
+      "title": "Green Bell Pepper",
+      "description": "A static sticker of a realistic green bell pepper. It features a photorealistic, 3D rendered appearance with a glossy surface and smooth highlights, giving it a fresh and healthy look.",
+      "tags": [
+        "green",
+        "bell",
+        "pepper",
+        "bellpepper",
+        "capsicum",
+        "vegetable",
+        "veggie",
+        "food",
+        "ingredient",
+        "cooking",
+        "kitchen",
+        "healthy",
+        "fresh",
+        "produce",
+        "garden",
+        "nature",
+        "realistic",
+        "3d",
+        "photorealistic",
+        "detailed",
+        "glossy",
+        "shiny",
+        "smooth",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:23.877Z",
+      "lastQuery": "chili pepper"
+    },
+    "7445155587643424785": {
+      "title": "Vector Pattern 113",
+      "description": "A static, flat vector illustration of a bowl of food. The bright yellow bowl is filled with rice, a sunny-side-up fried egg, green broccoli, and a red sausage or pepper, creating a cute and appetizing image of a colorful meal.",
+      "tags": [
+        "vector",
+        "pattern",
+        "food",
+        "bowl",
+        "rice",
+        "ricebowl",
+        "egg",
+        "friedegg",
+        "broccoli",
+        "vegetable",
+        "sausage",
+        "meal",
+        "lunch",
+        "dinner",
+        "breakfast",
+        "yellow",
+        "green",
+        "red",
+        "white",
+        "orange",
+        "brown",
+        "colorful",
+        "illustrated",
+        "flat",
+        "cartoon",
+        "simple",
+        "graphic",
+        "cute",
+        "appetizing",
+        "delicious",
+        "yummy",
+        "foodie",
+        "healthy",
+        "static",
+        "still",
+        "asianfood",
+        "cuisine"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:23.877Z",
+      "lastQuery": "chili pepper"
+    },
+    "7445138480658661392": {
+      "title": "Peppermint Candy Pixel Art",
+      "description": "A static pixel art style illustration of a classic peppermint candy. The candy features a red and white swirl pattern and is wrapped in a bright pink wrapper, all defined by bold black outlines, giving it a cute and fun cartoon look.",
+      "tags": [
+        "peppermint",
+        "candy",
+        "pixel",
+        "art",
+        "pixelart",
+        "sweet",
+        "food",
+        "treat",
+        "dessert",
+        "confectionery",
+        "sugar",
+        "snack",
+        "swirl",
+        "pinwheel",
+        "spiral",
+        "pink",
+        "red",
+        "white",
+        "coral",
+        "black",
+        "colorful",
+        "cute",
+        "kawaii",
+        "playful",
+        "fun",
+        "christmas",
+        "holiday",
+        "festive",
+        "static",
+        "still",
+        "flat",
+        "illustrated",
+        "cartoon",
+        "graphic",
+        "lineart",
+        "2d",
+        "retro"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:23.877Z",
+      "lastQuery": "chili pepper"
+    },
+    "7445138480658759696": {
+      "title": "Peppermint Candy Cane Bunch",
+      "description": "A static cartoon illustration of a festive bow with a peppermint candy cane striped pattern. The decorative ribbon features cheerful coral red and white stripes with a bold black outline, perfect for Christmas, holidays, or decorating digital gifts.",
+      "tags": [
+        "peppermint",
+        "candy",
+        "cane",
+        "bunch",
+        "bow",
+        "ribbon",
+        "decoration",
+        "christmas",
+        "holiday",
+        "xmas",
+        "festive",
+        "winter",
+        "red",
+        "white",
+        "coral",
+        "pink",
+        "black",
+        "striped",
+        "stripe",
+        "sweet",
+        "cartoon",
+        "illustrated",
+        "flat",
+        "cute",
+        "playful",
+        "cheerful",
+        "gift",
+        "present",
+        "wrapping",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:23.877Z",
+      "lastQuery": "chili pepper"
+    },
+    "7445154752356253697": {
+      "title": "Fruit Illustration",
+      "description": "A static, hand-drawn illustration of an orange and a pear in a painterly, textured style with visible brushstrokes. Each fruit has its name ('Orange' and 'Pear') written on it in a whimsical, handwritten font, making it both cute and educational.",
+      "tags": [
+        "fruit",
+        "illustration",
+        "orange",
+        "pear",
+        "food",
+        "healthy",
+        "painted",
+        "painterly",
+        "digitalpainting",
+        "handdrawn",
+        "artistic",
+        "whimsical",
+        "sketch",
+        "static",
+        "still",
+        "red",
+        "yellow",
+        "green",
+        "pink",
+        "purple",
+        "colorful",
+        "text",
+        "wordart",
+        "handwriting",
+        "cute",
+        "educational",
+        "produce",
+        "stilllife",
+        "brushstroke",
+        "textured"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:25.145Z",
+      "lastQuery": "fruit"
+    },
+    "7445154809826689041": {
+      "title": "Strawberry Fruit Icon",
+      "description": "A static sticker of a cute strawberry fruit icon, rendered in a hand-drawn doodle style with a soft, watercolor texture. The strawberry is pinkish-red with green leaves and a dark brown outline, accompanied by small, shiny yellow sparkles for a sweet and playful feel.",
+      "tags": [
+        "strawberry",
+        "fruit",
+        "icon",
+        "red",
+        "pink",
+        "green",
+        "yellow",
+        "brown",
+        "food",
+        "berry",
+        "dessert",
+        "sweet",
+        "nature",
+        "handdrawn",
+        "doodle",
+        "sketch",
+        "watercolor",
+        "crayon",
+        "illustrated",
+        "cute",
+        "kawaii",
+        "simple",
+        "playful",
+        "sparkle",
+        "shiny",
+        "static",
+        "still",
+        "summer",
+        "spring",
+        "healthy"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:25.145Z",
+      "lastQuery": "fruit"
+    },
+    "7445155383015948304": {
+      "title": "Pink Heart Fruit Icon",
+      "description": "A static 3D sticker of a pink heart-shaped fruit, resembling a glossy peach with a green stem and leaf. The icon has a puffy, shiny, and smooth surface, giving it a cute and sweet appearance perfect for expressing love.",
+      "tags": [
+        "pink",
+        "heart",
+        "fruit",
+        "icon",
+        "peach",
+        "love",
+        "3d",
+        "glossy",
+        "shiny",
+        "green",
+        "puffy",
+        "inflated",
+        "cute",
+        "kawaii",
+        "sweet",
+        "romantic",
+        "valentine",
+        "threedimensional",
+        "rendered",
+        "smooth",
+        "plastic",
+        "jelly",
+        "stem",
+        "leaf",
+        "food",
+        "summer",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "love"
+      ],
+      "searchedAt": "2026-11-23T07:39:25.145Z",
+      "lastQuery": "fruit"
+    },
+    "7445155196386263056": {
+      "title": "Cherry Blossom Textured Fruit",
+      "description": "A static 3D sticker of two red cherries with green stems, rendered with a unique fluffy and felt-like texture. The soft, tactile appearance of this fruit creates a cute, cozy, and handmade craft aesthetic.",
+      "tags": [
+        "cherry",
+        "blossom",
+        "textured",
+        "fruit",
+        "cherries",
+        "red",
+        "green",
+        "nature",
+        "food",
+        "sweet",
+        "felt",
+        "fabric",
+        "fluffy",
+        "fuzzy",
+        "soft",
+        "plush",
+        "3d",
+        "threedimensional",
+        "rendered",
+        "craft",
+        "handmade",
+        "textile",
+        "static",
+        "still",
+        "cute",
+        "playful",
+        "cozy",
+        "botanical",
+        "summer",
+        "spring",
+        "sakura"
+      ],
+      "subCategory": [
+        "nature"
+      ],
+      "searchedAt": "2026-11-23T07:39:25.145Z",
+      "lastQuery": "fruit"
+    },
+    "7445155012348608528": {
+      "title": "Mystical Fruit with Aura",
+      "description": "A static 3D sticker of a mystical fruit with a surrounding aura. The object, shaped somewhat like a strawberry, has a highly reflective, glossy chrome finish in a sleek silver color. A planetary ring encircles the fruit, catching iridescent hints of pink and purple, giving it a futuristic and cosmic feel.",
+      "tags": [
+        "mystical",
+        "fruit",
+        "aura",
+        "object",
+        "3d",
+        "threedimensional",
+        "cgi",
+        "rendered",
+        "silver",
+        "chrome",
+        "metallic",
+        "glossy",
+        "shiny",
+        "reflective",
+        "strawberry",
+        "ring",
+        "planetary",
+        "planet",
+        "saturn",
+        "cosmic",
+        "space",
+        "futuristic",
+        "scifi",
+        "cool",
+        "sleek",
+        "magical",
+        "iridescent",
+        "pink",
+        "purple",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "object"
+      ],
+      "searchedAt": "2026-11-23T07:39:25.145Z",
+      "lastQuery": "fruit"
+    }
+  },
+  "uiOwnership": {},
+  "uiOwnershipBaseline": {
+    "takenAt": "2026-11-23T07:42:17.744Z",
+    "count": 0
+  }
+}

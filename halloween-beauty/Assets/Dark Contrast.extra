@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "80b3f677-40a5-3d48-815d-627aef47b6f0",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Dark Contrast",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "3e31686b-c300-76dd-93a5-05aa51c0cf80",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "Dark Contrast",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "assetPackageID": "7470742375099449360",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance918290213\\EHpackage\\7470742375099449360\\Source\\Dark Contrast.png",
+    "references": []
+  }
+]

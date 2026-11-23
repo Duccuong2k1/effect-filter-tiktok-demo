@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "00393e69-07ea-b54a-a19f-d3772338e40c",
+      "b": ""
+    },
+    "extraType": "JSAssetHeadfitting",
+    "name": "3D Head Binding Mesh",
+    "fillEyes": true,
+    "fillMouth": true,
+    "faceIndex": 0,
+    "fillEar": true,
+    "supportEar": true,
+    "uuid": "4ac3f76a-903e-0835-3498-d80e6dd6f09a",
+    "version": "0.1.0",
+    "rttiType": "Mesh",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "assetPackageID": "7571627997313138704",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance918290213\\EHpackage\\7571627997313138704\\HolidayHat\\Meshes\\3D Head Binding Mesh.headJSA",
+    "references": [
+      {
+        "guid": "358b11ff-ee69-d5c2-67ed-46ccb6e7a695",
+        "propertyName": "JSAssetBaseReference_0"
+      }
+    ]
+  }
+]

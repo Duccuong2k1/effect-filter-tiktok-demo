@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "cbfb15f1-c2f2-e789-c65e-b9308509cd37",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Christmas Tree",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

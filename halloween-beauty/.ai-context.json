@@ -1,0 +1,4352 @@
+{
+  "version": 1,
+  "annotations": {
+    "60a5b2f0-87a1-1786-32ee-5fdd0ab8c643": {
+      "source": "library",
+      "description": "A devilish full makeup effect creating a bold villain look with intense, sharp black winged eyeliner and dramatic spidery lashes. The deep burgundy matte lipstick adds a vampy touch, making it ideal for Halloween or costume events.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7426578704400121872",
+        "title": "Devilish",
+        "tags": [
+          "devilish",
+          "fullmakeup",
+          "halloween",
+          "costume",
+          "theatrical",
+          "villain",
+          "evil",
+          "goth",
+          "gothic",
+          "vampy",
+          "dramatic",
+          "bold",
+          "intense",
+          "sharp",
+          "edgy",
+          "supernatural",
+          "witchy",
+          "spooky",
+          "black",
+          "burgundy",
+          "plum",
+          "darkred",
+          "wine",
+          "cool",
+          "matte",
+          "satin",
+          "eyeliner",
+          "wingedliner",
+          "cateye",
+          "sharpwing",
+          "lashes",
+          "mascara",
+          "spiderylashes",
+          "twiggy",
+          "dolllashes",
+          "lipstick",
+          "darklip",
+          "vampylip",
+          "eye",
+          "eyes",
+          "lip",
+          "lips",
+          "brighteyes",
+          "party"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-23T07:26:05.826Z",
+        "lastQuery": "halloween"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:28:43.093Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "a64825ba717c03b7fc9245f8197b771a",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 1,
+          "opaque": true,
+          "opaqueBBoxNorm": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "transparentPaddingNorm": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Grey soft-light contour texture: shaded cheeks and nose bridge on a face map."
+    },
+    "87017301-672a-9f2a-7e5c-8f20bc20978f": {
+      "source": "library",
+      "description": "A devilish full makeup effect creating a bold villain look with intense, sharp black winged eyeliner and dramatic spidery lashes. The deep burgundy matte lipstick adds a vampy touch, making it ideal for Halloween or costume events.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7426578704400121872",
+        "title": "Devilish",
+        "tags": [
+          "devilish",
+          "fullmakeup",
+          "halloween",
+          "costume",
+          "theatrical",
+          "villain",
+          "evil",
+          "goth",
+          "gothic",
+          "vampy",
+          "dramatic",
+          "bold",
+          "intense",
+          "sharp",
+          "edgy",
+          "supernatural",
+          "witchy",
+          "spooky",
+          "black",
+          "burgundy",
+          "plum",
+          "darkred",
+          "wine",
+          "cool",
+          "matte",
+          "satin",
+          "eyeliner",
+          "wingedliner",
+          "cateye",
+          "sharpwing",
+          "lashes",
+          "mascara",
+          "spiderylashes",
+          "twiggy",
+          "dolllashes",
+          "lipstick",
+          "darklip",
+          "vampylip",
+          "eye",
+          "eyes",
+          "lip",
+          "lips",
+          "brighteyes",
+          "party"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-23T07:26:05.826Z",
+        "lastQuery": "halloween"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:28:43.351Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "21aa30a453da36e3ad1cc52a27bd3715",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.2231,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1917,
+            "y": 0.3167,
+            "w": 0.6167,
+            "h": 0.5611
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1917,
+            "right": 0.1917,
+            "top": 0.3167,
+            "bottom": 0.1222
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5972
+          },
+          "interiorHoleBBoxNorm": {
+            "x": 0.3778,
+            "y": 0.6361,
+            "w": 0.2472,
+            "h": 0.0833
+          },
+          "interiorHoleCoverage": 0.0113
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5972
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5972
+          }
+        },
+        "notes": [
+          "Interior transparent opening detected (see alpha.interiorHoleBBoxNorm) — e.g. a ring/hoop opening; place pass-through targets against this box, not the outer bbox."
+        ]
+      },
+      "userDescription": "Faint pink blush on the cheeks with thin brows on a white face map."
+    },
+    "47d5e32e-ae70-0080-42ad-b321cb02c7d2": {
+      "source": "library",
+      "description": "A devilish full makeup effect creating a bold villain look with intense, sharp black winged eyeliner and dramatic spidery lashes. The deep burgundy matte lipstick adds a vampy touch, making it ideal for Halloween or costume events.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7426578704400121872",
+        "title": "Devilish",
+        "tags": [
+          "devilish",
+          "fullmakeup",
+          "halloween",
+          "costume",
+          "theatrical",
+          "villain",
+          "evil",
+          "goth",
+          "gothic",
+          "vampy",
+          "dramatic",
+          "bold",
+          "intense",
+          "sharp",
+          "edgy",
+          "supernatural",
+          "witchy",
+          "spooky",
+          "black",
+          "burgundy",
+          "plum",
+          "darkred",
+          "wine",
+          "cool",
+          "matte",
+          "satin",
+          "eyeliner",
+          "wingedliner",
+          "cateye",
+          "sharpwing",
+          "lashes",
+          "mascara",
+          "spiderylashes",
+          "twiggy",
+          "dolllashes",
+          "lipstick",
+          "darklip",
+          "vampylip",
+          "eye",
+          "eyes",
+          "lip",
+          "lips",
+          "brighteyes",
+          "party"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-23T07:26:05.826Z",
+        "lastQuery": "halloween"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:28:43.797Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "bd8bb5dbe74b71435fbd52962158c033",
+          "width": 360,
+          "height": 180,
+          "aspect": 2,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.3435,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.0333,
+            "y": 0.1611,
+            "w": 0.9278,
+            "h": 0.6
+          },
+          "transparentPaddingNorm": {
+            "left": 0.0333,
+            "right": 0.0389,
+            "top": 0.1611,
+            "bottom": 0.2389
+          },
+          "contentCenterNorm": {
+            "x": 0.4972,
+            "y": 0.4611
+          },
+          "interiorHoleBBoxNorm": {
+            "x": 0.6583,
+            "y": 0.4611,
+            "w": 0.1528,
+            "h": 0.1278
+          },
+          "interiorHoleCoverage": 0.0119
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.4972,
+            "y": 0.4611
+          },
+          "tapCenterNorm": {
+            "x": 0.4972,
+            "y": 0.4611
+          }
+        },
+        "notes": [
+          "Interior transparent opening detected (see alpha.interiorHoleBBoxNorm) — e.g. a ring/hoop opening; place pass-through targets against this box, not the outer bbox."
+        ]
+      },
+      "userDescription": "Eye makeup texture: black winged eyeliner with soft smoky rose-brown shadow around the eyes."
+    },
+    "adc48572-da73-ebf9-9731-bc96285dda2d": {
+      "source": "library",
+      "description": "A devilish full makeup effect creating a bold villain look with intense, sharp black winged eyeliner and dramatic spidery lashes. The deep burgundy matte lipstick adds a vampy touch, making it ideal for Halloween or costume events.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7426578704400121872",
+        "title": "Devilish",
+        "tags": [
+          "devilish",
+          "fullmakeup",
+          "halloween",
+          "costume",
+          "theatrical",
+          "villain",
+          "evil",
+          "goth",
+          "gothic",
+          "vampy",
+          "dramatic",
+          "bold",
+          "intense",
+          "sharp",
+          "edgy",
+          "supernatural",
+          "witchy",
+          "spooky",
+          "black",
+          "burgundy",
+          "plum",
+          "darkred",
+          "wine",
+          "cool",
+          "matte",
+          "satin",
+          "eyeliner",
+          "wingedliner",
+          "cateye",
+          "sharpwing",
+          "lashes",
+          "mascara",
+          "spiderylashes",
+          "twiggy",
+          "dolllashes",
+          "lipstick",
+          "darklip",
+          "vampylip",
+          "eye",
+          "eyes",
+          "lip",
+          "lips",
+          "brighteyes",
+          "party"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-23T07:26:05.826Z",
+        "lastQuery": "halloween"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:28:44.286Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "473245ac6e31f11e0662c865a8c99a07",
+          "width": 360,
+          "height": 180,
+          "aspect": 2,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.0201,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.15,
+            "y": 0.3278,
+            "w": 0.6944,
+            "h": 0.3444
+          },
+          "transparentPaddingNorm": {
+            "left": 0.15,
+            "right": 0.1556,
+            "top": 0.3278,
+            "bottom": 0.3278
+          },
+          "contentCenterNorm": {
+            "x": 0.4972,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.4972,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.4972,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Screen-blend eye highlight: faint silver shimmer on upper and lower lids."
+    },
+    "c95e868f-fbd8-c00f-4d17-ad03e6d29ed7": {
+      "source": "library",
+      "description": "A devilish full makeup effect creating a bold villain look with intense, sharp black winged eyeliner and dramatic spidery lashes. The deep burgundy matte lipstick adds a vampy touch, making it ideal for Halloween or costume events.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7426578704400121872",
+        "title": "Devilish",
+        "tags": [
+          "devilish",
+          "fullmakeup",
+          "halloween",
+          "costume",
+          "theatrical",
+          "villain",
+          "evil",
+          "goth",
+          "gothic",
+          "vampy",
+          "dramatic",
+          "bold",
+          "intense",
+          "sharp",
+          "edgy",
+          "supernatural",
+          "witchy",
+          "spooky",
+          "black",
+          "burgundy",
+          "plum",
+          "darkred",
+          "wine",
+          "cool",
+          "matte",
+          "satin",
+          "eyeliner",
+          "wingedliner",
+          "cateye",
+          "sharpwing",
+          "lashes",
+          "mascara",
+          "spiderylashes",
+          "twiggy",
+          "dolllashes",
+          "lipstick",
+          "darklip",
+          "vampylip",
+          "eye",
+          "eyes",
+          "lip",
+          "lips",
+          "brighteyes",
+          "party"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-23T07:26:05.826Z",
+        "lastQuery": "halloween"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:28:44.514Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "137352041b39ca4b22abd77c419a19bd",
+          "width": 360,
+          "height": 180,
+          "aspect": 2,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.093,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.0833,
+            "y": 0.3,
+            "w": 0.8556,
+            "h": 0.5222
+          },
+          "transparentPaddingNorm": {
+            "left": 0.0833,
+            "right": 0.0611,
+            "top": 0.3,
+            "bottom": 0.1778
+          },
+          "contentCenterNorm": {
+            "x": 0.5111,
+            "y": 0.5611
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5111,
+            "y": 0.5611
+          },
+          "tapCenterNorm": {
+            "x": 0.5111,
+            "y": 0.5611
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Dark spidery lashes around both eyes."
+    },
+    "c66c0c46-bdc5-a78f-4f28-2bc386e58a9e": {
+      "source": "library",
+      "description": "A devilish full makeup effect creating a bold villain look with intense, sharp black winged eyeliner and dramatic spidery lashes. The deep burgundy matte lipstick adds a vampy touch, making it ideal for Halloween or costume events.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7426578704400121872",
+        "title": "Devilish",
+        "tags": [
+          "devilish",
+          "fullmakeup",
+          "halloween",
+          "costume",
+          "theatrical",
+          "villain",
+          "evil",
+          "goth",
+          "gothic",
+          "vampy",
+          "dramatic",
+          "bold",
+          "intense",
+          "sharp",
+          "edgy",
+          "supernatural",
+          "witchy",
+          "spooky",
+          "black",
+          "burgundy",
+          "plum",
+          "darkred",
+          "wine",
+          "cool",
+          "matte",
+          "satin",
+          "eyeliner",
+          "wingedliner",
+          "cateye",
+          "sharpwing",
+          "lashes",
+          "mascara",
+          "spiderylashes",
+          "twiggy",
+          "dolllashes",
+          "lipstick",
+          "darklip",
+          "vampylip",
+          "eye",
+          "eyes",
+          "lip",
+          "lips",
+          "brighteyes",
+          "party"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-23T07:26:05.826Z",
+        "lastQuery": "halloween"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:28:44.897Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "5215733737075ba9981ec4c0231f6691",
+          "width": 360,
+          "height": 180,
+          "aspect": 2,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.3803,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1639,
+            "y": 0.1056,
+            "w": 0.6722,
+            "h": 0.7889
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1639,
+            "right": 0.1639,
+            "top": 0.1056,
+            "bottom": 0.1056
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Deep mauve-burgundy lip texture, soft edged."
+    },
+    "e888a946-d7bd-1443-ec33-1457a882099b": {
+      "source": "library",
+      "description": "A devilish full makeup effect creating a bold villain look with intense, sharp black winged eyeliner and dramatic spidery lashes. The deep burgundy matte lipstick adds a vampy touch, making it ideal for Halloween or costume events.",
+      "visualConfirmed": false,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7426578704400121872",
+        "title": "Devilish",
+        "tags": [
+          "devilish",
+          "fullmakeup",
+          "halloween",
+          "costume",
+          "theatrical",
+          "villain",
+          "evil",
+          "goth",
+          "gothic",
+          "vampy",
+          "dramatic",
+          "bold",
+          "intense",
+          "sharp",
+          "edgy",
+          "supernatural",
+          "witchy",
+          "spooky",
+          "black",
+          "burgundy",
+          "plum",
+          "darkred",
+          "wine",
+          "cool",
+          "matte",
+          "satin",
+          "eyeliner",
+          "wingedliner",
+          "cateye",
+          "sharpwing",
+          "lashes",
+          "mascara",
+          "spiderylashes",
+          "twiggy",
+          "dolllashes",
+          "lipstick",
+          "darklip",
+          "vampylip",
+          "eye",
+          "eyes",
+          "lip",
+          "lips",
+          "brighteyes",
+          "party"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-23T07:26:05.826Z",
+        "lastQuery": "halloween"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:27:03.510Z"
+    },
+    "3e31686b-c300-76dd-93a5-05aa51c0cf80": {
+      "source": "library",
+      "description": "A dark, high-contrast filter that applies a distinct cool blue and purple tint, reducing brightness and deepening shadows to create a moody, dramatic, and cinematic portrait effect.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7470742375099449360",
+        "title": "Dark Contrast",
+        "tags": [
+          "dark",
+          "contrast",
+          "darken",
+          "dim",
+          "shadow",
+          "highcontrast",
+          "cool",
+          "blue",
+          "purple",
+          "violet",
+          "gray",
+          "muted",
+          "desaturated",
+          "dramatic",
+          "moody",
+          "cinematic",
+          "bold",
+          "intense",
+          "strong",
+          "edgy",
+          "portrait",
+          "colorgrade",
+          "tint"
+        ],
+        "subCategory": [
+          "dramatic"
+        ],
+        "searchedAt": "2026-11-23T07:26:20.777Z",
+        "lastQuery": "dark lips"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:28:45.224Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "11c88731d2c36febb58ec6a12a3b7723",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": false,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 1,
+          "opaque": true,
+          "opaqueBBoxNorm": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "transparentPaddingNorm": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Colour lookup table grid (LUT) giving a cool blue-purple, darker graded look."
+    },
+    "94dfb490-c6a7-a5d6-809d-90d3daff523b": {
+      "source": "library",
+      "description": "A dark, high-contrast filter that applies a distinct cool blue and purple tint, reducing brightness and deepening shadows to create a moody, dramatic, and cinematic portrait effect.",
+      "visualConfirmed": false,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7470742375099449360",
+        "title": "Dark Contrast",
+        "tags": [
+          "dark",
+          "contrast",
+          "darken",
+          "dim",
+          "shadow",
+          "highcontrast",
+          "cool",
+          "blue",
+          "purple",
+          "violet",
+          "gray",
+          "muted",
+          "desaturated",
+          "dramatic",
+          "moody",
+          "cinematic",
+          "bold",
+          "intense",
+          "strong",
+          "edgy",
+          "portrait",
+          "colorgrade",
+          "tint"
+        ],
+        "subCategory": [
+          "dramatic"
+        ],
+        "searchedAt": "2026-11-23T07:26:20.777Z",
+        "lastQuery": "dark lips"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:27:15.318Z"
+    },
+    "358b11ff-ee69-d5c2-67ed-46ccb6e7a695": {
+      "source": "library",
+      "description": "A classic 3D Santa hat with a red velvet body, fluffy white fur trim, and a matching pom-pom. This static accessory has a humorous twist, with the oversized fur trim pulled down to completely cover the eyes like a playful blindfold, making it a funny and festive piece for Christmas holiday content.",
+      "visualConfirmed": false,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7571627997313138704",
+        "title": "Santa Hat",
+        "tags": [
+          "santa",
+          "hat",
+          "headwear",
+          "headgear",
+          "cap",
+          "mask",
+          "faceaccessory",
+          "red",
+          "white",
+          "head",
+          "face",
+          "christmas",
+          "xmas",
+          "holiday",
+          "festive",
+          "winter",
+          "costume",
+          "party",
+          "santaclaus",
+          "fur",
+          "fluffy",
+          "velvet",
+          "fabric",
+          "soft",
+          "classic",
+          "traditional",
+          "cute",
+          "playful",
+          "funny",
+          "humorous",
+          "quirky",
+          "blindfold",
+          "eyecover",
+          "static",
+          "still",
+          "3d",
+          "realistic"
+        ],
+        "subCategory": [
+          "headwear"
+        ],
+        "searchedAt": "2026-11-23T07:30:43.749Z",
+        "lastQuery": "christmas hat"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:31:24.483Z"
+    },
+    "00393e69-07ea-b54a-a19f-d3772338e40c": {
+      "source": "library",
+      "description": "A classic 3D Santa hat with a red velvet body, fluffy white fur trim, and a matching pom-pom. This static accessory has a humorous twist, with the oversized fur trim pulled down to completely cover the eyes like a playful blindfold, making it a funny and festive piece for Christmas holiday content.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7571627997313138704",
+        "title": "Santa Hat",
+        "tags": [
+          "santa",
+          "hat",
+          "headwear",
+          "headgear",
+          "cap",
+          "mask",
+          "faceaccessory",
+          "red",
+          "white",
+          "head",
+          "face",
+          "christmas",
+          "xmas",
+          "holiday",
+          "festive",
+          "winter",
+          "costume",
+          "party",
+          "santaclaus",
+          "fur",
+          "fluffy",
+          "velvet",
+          "fabric",
+          "soft",
+          "classic",
+          "traditional",
+          "cute",
+          "playful",
+          "funny",
+          "humorous",
+          "quirky",
+          "blindfold",
+          "eyecover",
+          "static",
+          "still",
+          "3d",
+          "realistic"
+        ],
+        "subCategory": [
+          "headwear"
+        ],
+        "searchedAt": "2026-11-23T07:30:43.749Z",
+        "lastQuery": "christmas hat"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:34:18.917Z",
+      "userDescription": "3D Head Binding Mesh"
+    },
+    "fc5c69f0-dec0-ab5e-30c0-fa73e2f4e64d": {
+      "source": "library",
+      "description": "A classic 3D Santa hat with a red velvet body, fluffy white fur trim, and a matching pom-pom. This static accessory has a humorous twist, with the oversized fur trim pulled down to completely cover the eyes like a playful blindfold, making it a funny and festive piece for Christmas holiday content.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7571627997313138704",
+        "title": "Santa Hat",
+        "tags": [
+          "santa",
+          "hat",
+          "headwear",
+          "headgear",
+          "cap",
+          "mask",
+          "faceaccessory",
+          "red",
+          "white",
+          "head",
+          "face",
+          "christmas",
+          "xmas",
+          "holiday",
+          "festive",
+          "winter",
+          "costume",
+          "party",
+          "santaclaus",
+          "fur",
+          "fluffy",
+          "velvet",
+          "fabric",
+          "soft",
+          "classic",
+          "traditional",
+          "cute",
+          "playful",
+          "funny",
+          "humorous",
+          "quirky",
+          "blindfold",
+          "eyecover",
+          "static",
+          "still",
+          "3d",
+          "realistic"
+        ],
+        "subCategory": [
+          "headwear"
+        ],
+        "searchedAt": "2026-11-23T07:30:43.749Z",
+        "lastQuery": "christmas hat"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:34:19.515Z",
+      "userDescription": "SantaHat_002_densify.5_fixed"
+    },
+    "62b4b3df-5e80-a2b0-2d15-683dd6898106": {
+      "source": "library",
+      "description": "A classic 3D Santa hat with a red velvet body, fluffy white fur trim, and a matching pom-pom. This static accessory has a humorous twist, with the oversized fur trim pulled down to completely cover the eyes like a playful blindfold, making it a funny and festive piece for Christmas holiday content.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7571627997313138704",
+        "title": "Santa Hat",
+        "tags": [
+          "santa",
+          "hat",
+          "headwear",
+          "headgear",
+          "cap",
+          "mask",
+          "faceaccessory",
+          "red",
+          "white",
+          "head",
+          "face",
+          "christmas",
+          "xmas",
+          "holiday",
+          "festive",
+          "winter",
+          "costume",
+          "party",
+          "santaclaus",
+          "fur",
+          "fluffy",
+          "velvet",
+          "fabric",
+          "soft",
+          "classic",
+          "traditional",
+          "cute",
+          "playful",
+          "funny",
+          "humorous",
+          "quirky",
+          "blindfold",
+          "eyecover",
+          "static",
+          "still",
+          "3d",
+          "realistic"
+        ],
+        "subCategory": [
+          "headwear"
+        ],
+        "searchedAt": "2026-11-23T07:30:43.749Z",
+        "lastQuery": "christmas hat"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:34:20.154Z",
+      "userDescription": "3D Gaussian Splatting"
+    },
+    "c007f63a-8dd5-4752-4110-b7809b876eba": {
+      "source": "library",
+      "description": "A classic 3D Santa hat with a red velvet body, fluffy white fur trim, and a matching pom-pom. This static accessory has a humorous twist, with the oversized fur trim pulled down to completely cover the eyes like a playful blindfold, making it a funny and festive piece for Christmas holiday content.",
+      "visualConfirmed": false,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7571627997313138704",
+        "title": "Santa Hat",
+        "tags": [
+          "santa",
+          "hat",
+          "headwear",
+          "headgear",
+          "cap",
+          "mask",
+          "faceaccessory",
+          "red",
+          "white",
+          "head",
+          "face",
+          "christmas",
+          "xmas",
+          "holiday",
+          "festive",
+          "winter",
+          "costume",
+          "party",
+          "santaclaus",
+          "fur",
+          "fluffy",
+          "velvet",
+          "fabric",
+          "soft",
+          "classic",
+          "traditional",
+          "cute",
+          "playful",
+          "funny",
+          "humorous",
+          "quirky",
+          "blindfold",
+          "eyecover",
+          "static",
+          "still",
+          "3d",
+          "realistic"
+        ],
+        "subCategory": [
+          "headwear"
+        ],
+        "searchedAt": "2026-11-23T07:30:43.749Z",
+        "lastQuery": "christmas hat"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:31:24.483Z"
+    },
+    "5f97c0c6-81c0-4da5-74ee-724a12605caf": {
+      "source": "library",
+      "description": "A static cartoon illustration of a Christmas tree topped with a festive yellow star. The tree is decorated with red ornaments and features a distinct retro pop art style with a visible halftone dot pattern and bold black outlines, giving it a cheerful and classic holiday comic book feel.",
+      "visualConfirmed": false,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7445138480658726928",
+        "title": "Christmas Tree with Star",
+        "tags": [
+          "christmas",
+          "tree",
+          "star",
+          "christmastree",
+          "holiday",
+          "festive",
+          "xmas",
+          "celebration",
+          "winter",
+          "seasonal",
+          "decoration",
+          "ornament",
+          "cartoon",
+          "illustrated",
+          "halftone",
+          "dottedscreen",
+          "popart",
+          "comicstyle",
+          "retro",
+          "green",
+          "red",
+          "yellow",
+          "gold",
+          "pink",
+          "cute",
+          "playful",
+          "cheerful",
+          "static",
+          "still",
+          "treetopper",
+          "pine",
+          "sparkle"
+        ],
+        "subCategory": [
+          "celebration"
+        ],
+        "searchedAt": "2026-11-23T07:30:46.616Z",
+        "lastQuery": "christmas tree"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:31:57.838Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "6733f4f06e6fcf58074b5238ad64713d",
+          "width": 200,
+          "height": 300,
+          "aspect": 0.6667,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.3615,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.05,
+            "y": 0.2033,
+            "w": 0.88,
+            "h": 0.75
+          },
+          "transparentPaddingNorm": {
+            "left": 0.05,
+            "right": 0.07,
+            "top": 0.2033,
+            "bottom": 0.0467
+          },
+          "contentCenterNorm": {
+            "x": 0.49,
+            "y": 0.5783
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.49,
+            "y": 0.5783
+          },
+          "tapCenterNorm": {
+            "x": 0.49,
+            "y": 0.5783
+          }
+        },
+        "notes": []
+      }
+    },
+    "1a258733-232e-f0ad-2660-82ff4ef8ae09": {
+      "source": "library",
+      "description": "A static cartoon illustration of a Christmas tree topped with a festive yellow star. The tree is decorated with red ornaments and features a distinct retro pop art style with a visible halftone dot pattern and bold black outlines, giving it a cheerful and classic holiday comic book feel.",
+      "visualConfirmed": false,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7445138480658726928",
+        "title": "Christmas Tree with Star",
+        "tags": [
+          "christmas",
+          "tree",
+          "star",
+          "christmastree",
+          "holiday",
+          "festive",
+          "xmas",
+          "celebration",
+          "winter",
+          "seasonal",
+          "decoration",
+          "ornament",
+          "cartoon",
+          "illustrated",
+          "halftone",
+          "dottedscreen",
+          "popart",
+          "comicstyle",
+          "retro",
+          "green",
+          "red",
+          "yellow",
+          "gold",
+          "pink",
+          "cute",
+          "playful",
+          "cheerful",
+          "static",
+          "still",
+          "treetopper",
+          "pine",
+          "sparkle"
+        ],
+        "subCategory": [
+          "celebration"
+        ],
+        "searchedAt": "2026-11-23T07:30:46.616Z",
+        "lastQuery": "christmas tree"
+      },
+      "stale": false,
+      "updated": "2026-11-23T07:31:58.118Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "214749a3959530158ff2d781a3d92d8d",
+          "width": 200,
+          "height": 300,
+          "aspect": 0.6667,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.3615,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.05,
+            "y": 0.2033,
+            "w": 0.88,
+            "h": 0.75
+          },
+          "transparentPaddingNorm": {
+            "left": 0.05,
+            "right": 0.07,
+            "top": 0.2033,
+            "bottom": 0.0467
+          },
+          "contentCenterNorm": {
+            "x": 0.49,
+            "y": 0.5783
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.49,
+            "y": 0.5783
+          },
+          "tapCenterNorm": {
+            "x": 0.49,
+            "y": 0.5783
+          }
+        },
+        "notes": []
+      }
+    },
+    "ee94ae54-f5eb-5e28-9976-727f24f9eb4f": {
+      "source": "aigc",
+      "description": "Cozy dark plum-purple night room with soft warm golden bokeh fairy lights and gentle falling snow, festive Christmas atmosphere, empty centre, no people, no text",
+      "visualConfirmed": false,
+      "stale": false,
+      "updated": "2026-11-23T07:32:25.340Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "d9121520073a8ff30ec3479e4e6a5d25",
+          "width": 202,
+          "height": 360,
+          "aspect": 0.5611,
+          "hasAlpha": false,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 1,
+          "opaque": true,
+          "opaqueBBoxNorm": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "transparentPaddingNorm": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      }
+    },
+    "580bf338-b957-a4df-069f-7832464c15d2": {
+      "source": "aigc",
+      "description": "Cozy dark plum-purple night living room, one tall decorated Christmas pine tree with warm golden fairy lights, red and gold baubles and a glowing star on top, standing large behind the centre of the frame, soft bokeh lights, gentle snow, gifts at its base, no people, no text",
+      "visualConfirmed": true,
+      "stale": false,
+      "updated": "2026-11-23T07:32:42.145Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "4574529846fbea9371184b95e5a719bc",
+          "width": 202,
+          "height": 360,
+          "aspect": 0.5611,
+          "hasAlpha": false,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 1,
+          "opaque": true,
+          "opaqueBBoxNorm": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "transparentPaddingNorm": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Generated 9:16 backdrop: dark plum living room with a tall decorated Christmas tree with golden lights and star in the centre, gifts and armchairs, snow bokeh."
+    },
+    "e49d64af-8f57-99a9-c5e2-2e64b4c852a7": {
+      "source": "aigc",
+      "description": "Dark plum-purple cozy night room, one tall slim decorated Christmas pine tree with warm golden fairy lights, red and gold baubles and a glowing star on top, placed far on the right side of the frame occupying the right third from floor to ceiling, left two thirds is a plain plum wall with soft bokeh lights and gentle snow, gifts at the base of the tree, no people, no text",
+      "visualConfirmed": true,
+      "stale": false,
+      "updated": "2026-11-23T07:33:18.536Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "5542c124e809eb3265001e7ae8020bf0",
+          "width": 202,
+          "height": 360,
+          "aspect": 0.5611,
+          "hasAlpha": false,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 1,
+          "opaque": true,
+          "opaqueBBoxNorm": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "transparentPaddingNorm": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Generated 9:16 backdrop: dark plum room, tall decorated Christmas tree with gold lights and star in the right half, gifts at its base, snow bokeh, plain plum wall on the left."
+    }
+  },
+  "lastAiWriteAt": "2026-11-23T07:38:47.935Z",
+  "shortIdMap": {
+    "mappings": [
+      {
+        "guid": "602a125f-adef-400a-1092-0fec2f5a3f83",
+        "shortId": "r1",
+        "type": "resource"
+      },
+      {
+        "guid": "9baa39a1-99dd-68c7-f365-ef9fb4e1cf1c",
+        "shortId": "s1",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "131eee15-64bf-4bea-a12e-b1016d0e5d2a",
+        "shortId": "c1",
+        "type": "component"
+      },
+      {
+        "guid": "8f8f8437-a9a9-74f5-a884-8d54dcd4d0d9",
+        "shortId": "c2",
+        "type": "component"
+      },
+      {
+        "guid": "dc8e7c95-f36d-0ebe-d097-46e284c7ad8f",
+        "shortId": "s2",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "5a2151a0-d85d-1482-bace-a395925bf98e",
+        "shortId": "c3",
+        "type": "component"
+      },
+      {
+        "guid": "2feb969d-8bf9-8ed5-ef2a-718dbaf820d2",
+        "shortId": "c4",
+        "type": "component"
+      },
+      {
+        "guid": "16ca0a2c-5c40-79e3-0767-978e5b91438b",
+        "shortId": "s3",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "ebf2e96d-8d80-f1b9-d2ca-7b9f2c0064cd",
+        "shortId": "c5",
+        "type": "component"
+      },
+      {
+        "guid": "6c57da71-68b7-ecb1-42f6-d3ed2f99e002",
+        "shortId": "s4",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "943d1603-2403-6926-c1e1-0ad59e22cc3a",
+        "shortId": "c6",
+        "type": "component"
+      },
+      {
+        "guid": "ea694a8a-d19b-b7f2-3a85-2368fc8beacb",
+        "shortId": "c7",
+        "type": "component"
+      },
+      {
+        "guid": "58f92f04-fdcc-1fb8-349c-7b98859cc511",
+        "shortId": "c8",
+        "type": "component"
+      },
+      {
+        "guid": "6562ba7e-82ec-65f2-5d6a-58fc7ab293d3",
+        "shortId": "s5",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "8745386e-6d8f-4b95-9965-9b804273c77b",
+        "shortId": "c9",
+        "type": "component"
+      },
+      {
+        "guid": "8947c5bb-b05b-db6a-b979-050c283881b1",
+        "shortId": "c10",
+        "type": "component"
+      },
+      {
+        "guid": "fcbf5df6-f694-359a-604f-30692c83c9d6",
+        "shortId": "c11",
+        "type": "component"
+      },
+      {
+        "guid": "89636013-7d22-31e1-ea11-2d9840005b6e",
+        "shortId": "s6",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "882ffe03-a97b-cb49-fc3a-585b7fda9beb",
+        "shortId": "c12",
+        "type": "component"
+      },
+      {
+        "guid": "e80e7db9-9b8f-8295-550f-f5b831c26a01",
+        "shortId": "c13",
+        "type": "component"
+      },
+      {
+        "guid": "c39c43fb-c10b-ace5-599d-bcf2c35df362",
+        "shortId": "c14",
+        "type": "component"
+      },
+      {
+        "guid": "65dfc5f9-5188-919f-3945-193053620ea5",
+        "shortId": "s7",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "04cc32a7-cb6b-7745-da23-5e54b1bdaec6",
+        "shortId": "c15",
+        "type": "component"
+      },
+      {
+        "guid": "35ea3099-ef47-631b-9ac7-f6d7826f327c",
+        "shortId": "c16",
+        "type": "component"
+      },
+      {
+        "guid": "283011cc-4aa7-3e00-7ef8-0d314ac141d4",
+        "shortId": "c17",
+        "type": "component"
+      },
+      {
+        "guid": "21b844ae-1c64-548e-fc80-e74ec0c6e457",
+        "shortId": "s8",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "cb1c2554-8b1c-fbc8-15ee-fbb2d022666f",
+        "shortId": "c18",
+        "type": "component"
+      },
+      {
+        "guid": "1d0bdbb1-5508-3bd9-092f-a2ae1c8f41e1",
+        "shortId": "c19",
+        "type": "component"
+      },
+      {
+        "guid": "cbf97de1-57c1-5023-9d1a-fafce58527f9",
+        "shortId": "c20",
+        "type": "component"
+      },
+      {
+        "guid": "ec37ad56-9d16-26de-f775-2919ab76a9e0",
+        "shortId": "s9",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "a0fb3245-2bc1-9aa2-18e7-a4a9ed5f0aec",
+        "shortId": "c21",
+        "type": "component"
+      },
+      {
+        "guid": "f9a9f36f-3fa6-abfd-9ef3-8260814c1d8f",
+        "shortId": "c22",
+        "type": "component"
+      },
+      {
+        "guid": "7e88cca1-30bf-cffe-bb3d-42c876c53b1d",
+        "shortId": "c23",
+        "type": "component"
+      },
+      {
+        "guid": "388a64cb-7596-8345-60a4-8de4776f493e",
+        "shortId": "s10",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "f60241f9-42a9-e800-3cae-8b884c267dfd",
+        "shortId": "c24",
+        "type": "component"
+      },
+      {
+        "guid": "85ab8606-6bb4-ec72-410e-51f446f59227",
+        "shortId": "c25",
+        "type": "component"
+      },
+      {
+        "guid": "dcaf5415-7b97-6966-de57-ad898f77c575",
+        "shortId": "c26",
+        "type": "component"
+      },
+      {
+        "guid": "60a5b2f0-87a1-1786-32ee-5fdd0ab8c643",
+        "shortId": "r2",
+        "type": "resource"
+      },
+      {
+        "guid": "87017301-672a-9f2a-7e5c-8f20bc20978f",
+        "shortId": "r3",
+        "type": "resource"
+      },
+      {
+        "guid": "47d5e32e-ae70-0080-42ad-b321cb02c7d2",
+        "shortId": "r4",
+        "type": "resource"
+      },
+      {
+        "guid": "adc48572-da73-ebf9-9731-bc96285dda2d",
+        "shortId": "r5",
+        "type": "resource"
+      },
+      {
+        "guid": "c95e868f-fbd8-c00f-4d17-ad03e6d29ed7",
+        "shortId": "r6",
+        "type": "resource"
+      },
+      {
+        "guid": "c66c0c46-bdc5-a78f-4f28-2bc386e58a9e",
+        "shortId": "r7",
+        "type": "resource"
+      },
+      {
+        "guid": "e888a946-d7bd-1443-ec33-1457a882099b",
+        "shortId": "r8",
+        "type": "resource"
+      },
+      {
+        "guid": "93c4c859-a0ae-25c5-0477-9238a484e063",
+        "shortId": "s11",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "c899884c-c10f-4f75-b1a0-27fefeb32e08",
+        "shortId": "c27",
+        "type": "component"
+      },
+      {
+        "guid": "ccc24365-3186-1682-d94e-8f24e5288283",
+        "shortId": "c28",
+        "type": "component"
+      },
+      {
+        "guid": "4063042d-15fc-ec8d-bf80-0a1c11e2dd42",
+        "shortId": "c29",
+        "type": "component"
+      },
+      {
+        "guid": "3e31686b-c300-76dd-93a5-05aa51c0cf80",
+        "shortId": "r9",
+        "type": "resource"
+      },
+      {
+        "guid": "94dfb490-c6a7-a5d6-809d-90d3daff523b",
+        "shortId": "r10",
+        "type": "resource"
+      },
+      {
+        "guid": "aa39e837-4282-86b3-e726-c9cf3ccb75e2",
+        "shortId": "r11",
+        "type": "resource"
+      },
+      {
+        "guid": "ef6bd7c8-3777-ee9d-efbc-5928e73de7b7",
+        "shortId": "r12",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000009",
+        "shortId": "r13",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000802",
+        "shortId": "r14",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000e6",
+        "shortId": "r15",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000138",
+        "shortId": "r16",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-00000000001e",
+        "shortId": "r17",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000ed",
+        "shortId": "r18",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000e7",
+        "shortId": "r19",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000126",
+        "shortId": "r20",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000ef",
+        "shortId": "r21",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000e8",
+        "shortId": "r22",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000d1",
+        "shortId": "r23",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000e9",
+        "shortId": "r24",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000127",
+        "shortId": "r25",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000d4",
+        "shortId": "r26",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000060",
+        "shortId": "r27",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000a9",
+        "shortId": "r28",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000f6",
+        "shortId": "r29",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000117",
+        "shortId": "r30",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000064",
+        "shortId": "r31",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000065",
+        "shortId": "r32",
+        "type": "resource"
+      },
+      {
+        "guid": "2357c87a-f88e-07d3-f611-d4dc21f6c8f3",
+        "shortId": "s12",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "18dd6ce7-8907-4557-26df-2632bd7d0a5b",
+        "shortId": "c30",
+        "type": "component"
+      },
+      {
+        "guid": "a1bab127-e9f6-7ac9-7cd7-a57f642ef5c9",
+        "shortId": "c31",
+        "type": "component"
+      },
+      {
+        "guid": "11cb1049-96a6-4560-8502-7639566c1621",
+        "shortId": "s13",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "16eea4cb-17e6-925f-e866-f47107bfc9d9",
+        "shortId": "c32",
+        "type": "component"
+      },
+      {
+        "guid": "16a8810a-eb72-26d9-0561-6edba6bf3e32",
+        "shortId": "c33",
+        "type": "component"
+      },
+      {
+        "guid": "1122b041-d5fb-0ada-e8a2-787f8a58c2bb",
+        "shortId": "s14",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "b9d7832a-ba32-ca39-8eba-c25d36b5be79",
+        "shortId": "c34",
+        "type": "component"
+      },
+      {
+        "guid": "c91697eb-c0e8-c54d-0764-e3fd5ebae921",
+        "shortId": "c35",
+        "type": "component"
+      },
+      {
+        "guid": "3f6029e6-68d1-33ef-171b-1ef2560b4859",
+        "shortId": "s15",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "55d3076d-c967-b9c1-3118-8546a9f1bdd7",
+        "shortId": "c36",
+        "type": "component"
+      },
+      {
+        "guid": "4be1eb21-9af8-353b-d593-e5508cc2054d",
+        "shortId": "c37",
+        "type": "component"
+      },
+      {
+        "guid": "00393e69-07ea-b54a-a19f-d3772338e40c",
+        "shortId": "r33",
+        "type": "resource"
+      },
+      {
+        "guid": "fc5c69f0-dec0-ab5e-30c0-fa73e2f4e64d",
+        "shortId": "r34",
+        "type": "resource"
+      },
+      {
+        "guid": "62b4b3df-5e80-a2b0-2d15-683dd6898106",
+        "shortId": "r35",
+        "type": "resource"
+      },
+      {
+        "guid": "c007f63a-8dd5-4752-4110-b7809b876eba",
+        "shortId": "r36",
+        "type": "resource"
+      },
+      {
+        "guid": "5f97c0c6-81c0-4da5-74ee-724a12605caf",
+        "shortId": "r37",
+        "type": "resource"
+      },
+      {
+        "guid": "1a258733-232e-f0ad-2660-82ff4ef8ae09",
+        "shortId": "r38",
+        "type": "resource"
+      },
+      {
+        "guid": "1f915e23-2fb9-0760-4811-685a3471b6dd",
+        "shortId": "s16",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "860cd0f7-bfb9-7ae0-24d3-7940a466c146",
+        "shortId": "c38",
+        "type": "component"
+      },
+      {
+        "guid": "50117352-2a57-6aa5-ae97-40ad21c460da",
+        "shortId": "c39",
+        "type": "component"
+      },
+      {
+        "guid": "ea08768c-6a92-9f27-8277-139ed7fc5206",
+        "shortId": "s17",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "64591603-61b6-72c9-c443-792e87b51b58",
+        "shortId": "c40",
+        "type": "component"
+      },
+      {
+        "guid": "5ba09712-29ef-d50f-5187-198479f437d1",
+        "shortId": "s18",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "382e329c-9d55-fffb-79bd-d9b1b83bf805",
+        "shortId": "c41",
+        "type": "component"
+      },
+      {
+        "guid": "e915368b-3289-0b60-f646-82c421634996",
+        "shortId": "c42",
+        "type": "component"
+      },
+      {
+        "guid": "49716598-c784-63c6-1f7d-3fa8167898de",
+        "shortId": "s19",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "ab35cc32-a6a0-f51f-28e8-0e4e2c268dc5",
+        "shortId": "c43",
+        "type": "component"
+      },
+      {
+        "guid": "60f114f2-ca8a-1405-9cfd-792e013ea682",
+        "shortId": "c44",
+        "type": "component"
+      },
+      {
+        "guid": "da050d76-04ac-bc73-6610-bdc612e35cec",
+        "shortId": "r39",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000132",
+        "shortId": "r40",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000024",
+        "shortId": "r41",
+        "type": "resource"
+      },
+      {
+        "guid": "ee94ae54-f5eb-5e28-9976-727f24f9eb4f",
+        "shortId": "r42",
+        "type": "resource"
+      },
+      {
+        "guid": "580bf338-b957-a4df-069f-7832464c15d2",
+        "shortId": "r43",
+        "type": "resource"
+      },
+      {
+        "guid": "e49d64af-8f57-99a9-c5e2-2e64b4c852a7",
+        "shortId": "r44",
+        "type": "resource"
+      },
+      {
+        "guid": "358b11ff-ee69-d5c2-67ed-46ccb6e7a695",
+        "shortId": "r45",
+        "type": "resource"
+      },
+      {
+        "guid": "5cf92b6d-af7c-f445-6ecc-ae656166f21e",
+        "shortId": "r46",
+        "type": "resource"
+      },
+      {
+        "guid": "c7167f9d-8884-a104-12d7-ca36d11e7af4",
+        "shortId": "r47",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000001544",
+        "shortId": "r48",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000071",
+        "shortId": "r49",
+        "type": "resource"
+      }
+    ],
+    "counters": {
+      "sceneObject": 19,
+      "component": 44,
+      "resource": 49
+    }
+  },
+  "searchedAssets": {
+    "7553187463540310032": {
+      "title": "Catrina",
+      "description": "An artistic Catrina sugar skull makeup effect, inspired by the traditional Day of the Dead (Día de los Muertos) celebration. This full-face look features dramatic, dark red and black eye sockets with white-dotted scalloped edges, a black skull nose, and a stitched mouth over deep red lips. Intricate red filigree patterns decorate the forehead and cheeks, creating a bold, gothic, and festive costume look perfect for Halloween.",
+      "tags": [
+        "catrina",
+        "sugarskull",
+        "diadelosmuertos",
+        "dayofthedead",
+        "halloween",
+        "costume",
+        "facepaint",
+        "fullmakeup",
+        "red",
+        "black",
+        "white",
+        "burgundy",
+        "gothic",
+        "goth",
+        "skull",
+        "skeleton",
+        "dramatic",
+        "bold",
+        "intense",
+        "statement",
+        "artistic",
+        "thematic",
+        "cultural",
+        "festive",
+        "mexican",
+        "traditional",
+        "matte",
+        "graphic",
+        "eyeshadow",
+        "eyeliner",
+        "lips"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:16.724Z",
+      "lastQuery": "skull"
+    },
+    "7553187463540342800": {
+      "title": "Pretty Ghoul",
+      "description": "A 'Pretty Ghoul' Halloween makeup combining glam and horror elements. This spooky look features stark white ghost-like eyes, bold winged eyeliner, and dramatic black and red 'bloody tear' effects. A reddish-brown smoky shadow and a vertical facial scar complete the possessed theme, contrasted by a soft, natural reddish-brown lip.",
+      "tags": [
+        "pretty",
+        "ghoul",
+        "halloween",
+        "horror",
+        "spooky",
+        "scary",
+        "creepy",
+        "dark",
+        "gothic",
+        "goth",
+        "red",
+        "black",
+        "white",
+        "brown",
+        "blood",
+        "bloodytears",
+        "cryingblood",
+        "scar",
+        "wound",
+        "cut",
+        "eye",
+        "eyes",
+        "lip",
+        "lips",
+        "face",
+        "fullmakeup",
+        "eyecolor",
+        "whiteeyes",
+        "ghosteyes",
+        "demoneyes",
+        "eyeliner",
+        "wingedliner",
+        "graphicliner",
+        "eyeshadow",
+        "smokyeye",
+        "vampire",
+        "ghost",
+        "demon",
+        "possessed",
+        "undead",
+        "bold",
+        "dramatic",
+        "statement",
+        "matte",
+        "costume",
+        "party",
+        "cosplay",
+        "glam"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:08.704Z",
+      "lastQuery": "vampire"
+    },
+    "7425928248149803024": {
+      "title": "Spiky Glimmer",
+      "description": "A dramatic and edgy full makeup effect featuring spiky, graphic black eyeliner and a glimmering silver eyeshadow. This bold, goth-inspired look includes intense spiky details radiating from the lower lash line and is completed with a dark burgundy lip, perfect for a Halloween or costume party.",
+      "tags": [
+        "spiky",
+        "glimmer",
+        "dramatic",
+        "bold",
+        "intense",
+        "goth",
+        "gothic",
+        "punk",
+        "edgy",
+        "alternative",
+        "halloween",
+        "costume",
+        "eyemakeup",
+        "eyeliner",
+        "eyeshadow",
+        "fullmakeup",
+        "black",
+        "silver",
+        "white",
+        "burgundy",
+        "plum",
+        "graphic",
+        "graphicliner",
+        "shimmer",
+        "metallic",
+        "cool",
+        "statement",
+        "eye",
+        "eyes",
+        "lip",
+        "lips",
+        "darklip",
+        "lipstick",
+        "lowerlash",
+        "wingedliner",
+        "theatrical",
+        "party",
+        "egirl"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:05.826Z",
+      "lastQuery": "halloween"
+    },
+    "7553187463540326416": {
+      "title": "Catrin",
+      "description": "An artistic 'Catrin' makeup effect inspired by traditional Día de los Muertos sugar skulls. This full-face look features a bold, graphic design with a white base and intricate black details, including scalloped eyes, a skull nose, and ornate scrollwork, perfect for Halloween or festive cultural celebrations.",
+      "tags": [
+        "catrin",
+        "sugarskull",
+        "calavera",
+        "diadelosmuertos",
+        "dayofthedead",
+        "halloween",
+        "costume",
+        "festive",
+        "fullmakeup",
+        "facepaint",
+        "black",
+        "white",
+        "monochrome",
+        "graphic",
+        "bold",
+        "dramatic",
+        "intense",
+        "statement",
+        "artistic",
+        "skull",
+        "skeleton",
+        "spooky",
+        "ornate",
+        "decorative",
+        "filigree",
+        "scrollwork",
+        "face",
+        "eye",
+        "lip",
+        "nose",
+        "mustache"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:16.724Z",
+      "lastQuery": "skull"
+    },
+    "7270242346720215041": {
+      "title": "Lighten 2",
+      "description": "A clean and natural filter that dramatically lightens the image, lifting shadows and reducing contrast to create a soft, bright, and airy aesthetic. The effect provides a significant boost in exposure with minimal color shift, resulting in a fresh and open feel.",
+      "tags": [
+        "lighten",
+        "brighten",
+        "bright",
+        "glow",
+        "soft",
+        "clean",
+        "fresh",
+        "airy",
+        "natural",
+        "subtle",
+        "lowcontrast",
+        "neutral",
+        "minimal",
+        "exposure",
+        "dramatic"
+      ],
+      "subCategory": [
+        "dramatic"
+      ],
+      "searchedAt": "2026-11-23T07:26:07.232Z",
+      "lastQuery": "halloween"
+    },
+    "7270242346720198657": {
+      "title": "Lighten 1",
+      "description": "A subtle brightening filter that increases overall exposure, lifting shadows and softening contrast for a clean, airy, and fresh look. This effect provides a natural enhancement with muted tones and a neutral color balance.",
+      "tags": [
+        "lighten",
+        "brighten",
+        "bright",
+        "soft",
+        "clean",
+        "fresh",
+        "airy",
+        "natural",
+        "subtle",
+        "lowcontrast",
+        "neutral",
+        "muted",
+        "desaturated",
+        "minimal",
+        "glow",
+        "colorgrade",
+        "everyday"
+      ],
+      "subCategory": [
+        "dramatic"
+      ],
+      "searchedAt": "2026-11-23T07:26:07.232Z",
+      "lastQuery": "halloween"
+    },
+    "7310009933972488194": {
+      "title": "Overcast",
+      "description": "A dramatic and moody filter that creates a high-contrast, cinematic look. It applies a strong split-tone effect, casting a deep teal-blue into the highlights and a rich reddish-brown or sepia tint into the darkened shadows, resulting in a bold and edgy aesthetic.",
+      "tags": [
+        "overcast",
+        "dramatic",
+        "moody",
+        "cinematic",
+        "edgy",
+        "bold",
+        "strong",
+        "intense",
+        "artistic",
+        "retro",
+        "highcontrast",
+        "darken",
+        "dark",
+        "dim",
+        "red",
+        "brown",
+        "blue",
+        "teal",
+        "sepia",
+        "saturated",
+        "vibrant",
+        "colorgrade",
+        "tint",
+        "vignette"
+      ],
+      "subCategory": [
+        "dramatic"
+      ],
+      "searchedAt": "2026-11-23T07:26:20.777Z",
+      "lastQuery": "dark lips"
+    },
+    "7310005923626549250": {
+      "title": "Flash",
+      "description": "An intense and dramatic filter that mimics a camera flash effect by boosting saturation and contrast. This filter creates a powerful, cinematic sunset scene with vibrant oranges and golds at the horizon against a deep blue and purple sky, producing striking silhouettes with a bright, high-impact finish.",
+      "tags": [
+        "flash",
+        "dramatic",
+        "bold",
+        "vibrant",
+        "saturated",
+        "intense",
+        "highcontrast",
+        "cinematic",
+        "sunset",
+        "orange",
+        "blue",
+        "purple",
+        "gold",
+        "yellow",
+        "warm",
+        "cool",
+        "silhouette",
+        "brighten",
+        "bright",
+        "strong",
+        "striking",
+        "powerful",
+        "evening",
+        "dusk",
+        "tropical",
+        "beach",
+        "colorgrade"
+      ],
+      "subCategory": [
+        "dramatic"
+      ],
+      "searchedAt": "2026-11-23T07:26:07.232Z",
+      "lastQuery": "halloween"
+    },
+    "7441565451609554945": {
+      "title": "Under Eye Makeup",
+      "description": "A dramatic and edgy full makeup look focused on intense under eye makeup. It features heavily smudged, matte red and black eyeshadow creating a tired, sickly, or grunge aesthetic, complemented by a blurred matte red lip. This style is perfect for Halloween, costume parties, or expressing an alternative, emo, or goth vibe.",
+      "tags": [
+        "undereyemakeup",
+        "under",
+        "eye",
+        "makeup",
+        "fullmakeup",
+        "red",
+        "black",
+        "burgundy",
+        "crimson",
+        "cool",
+        "matte",
+        "smudged",
+        "blended",
+        "blurred",
+        "dramatic",
+        "bold",
+        "intense",
+        "heavy",
+        "statement",
+        "grunge",
+        "emo",
+        "goth",
+        "dark",
+        "sad",
+        "tired",
+        "sickly",
+        "vampire",
+        "halloween",
+        "costume",
+        "edgy",
+        "alternative",
+        "cryingmakeup",
+        "eyeshadow",
+        "eyeliner",
+        "lip",
+        "lipstick"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:08.704Z",
+      "lastQuery": "vampire"
+    },
+    "7436658448491626497": {
+      "title": "Butterfly",
+      "description": "A glamorous full makeup look, the 'Butterfly' effect, centers on a dramatic winged eye. It features a blend of shimmery gold and warm brown eyeshadow creating a butterfly wing shape, accentuated by a sharp black cat-eye liner. The look is balanced with soft, nude-pink satin lips for an elegant and sophisticated finish.",
+      "tags": [
+        "butterfly",
+        "fullmakeup",
+        "eyeshadow",
+        "eyeliner",
+        "lipstick",
+        "eye",
+        "eyes",
+        "lip",
+        "lips",
+        "gold",
+        "brown",
+        "bronze",
+        "black",
+        "nude",
+        "pink",
+        "rose",
+        "warm",
+        "shimmer",
+        "metallic",
+        "glitter",
+        "satin",
+        "softmatte",
+        "winged",
+        "cateye",
+        "dramatic",
+        "bold",
+        "smoky",
+        "smokyeye",
+        "cutcrease",
+        "glamorous",
+        "elegant",
+        "statement",
+        "sexy",
+        "ethereal",
+        "evening",
+        "party",
+        "sophisticated"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:16.724Z",
+      "lastQuery": "skull"
+    },
+    "7408459565588545552": {
+      "title": "Bold Makeup",
+      "description": "A bold full makeup look featuring a warm brown smoky eyeshadow, sculpted facial contour, and a soft nude matte lip. This glamorous and sophisticated style defines the features for an elegant, event-ready appearance.",
+      "tags": [
+        "bold",
+        "makeup",
+        "boldmakeup",
+        "fullmakeup",
+        "glam",
+        "softglam",
+        "brown",
+        "nude",
+        "peach",
+        "bronze",
+        "warm",
+        "matte",
+        "satin",
+        "shimmer",
+        "smoky",
+        "smokyeye",
+        "sculpted",
+        "defined",
+        "contour",
+        "highlight",
+        "eyeshadow",
+        "eyeliner",
+        "mascara",
+        "lipstick",
+        "brows",
+        "eye",
+        "lip",
+        "cheek",
+        "face",
+        "evening",
+        "elegant",
+        "sophisticated",
+        "datenight",
+        "classy",
+        "medium",
+        "statement"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:22.367Z",
+      "lastQuery": "smoky"
+    },
+    "7410610907450966017": {
+      "title": "Radiance",
+      "description": "A full makeup effect creating a natural, radiant glow. This look features a luminous skin finish with a soft peach blush, shimmery champagne eyeshadow, and a nude pink satin lip for a fresh, healthy, and polished appearance.",
+      "tags": [
+        "radiance",
+        "glowing",
+        "luminous",
+        "radiant",
+        "fullmakeup",
+        "natural",
+        "soft",
+        "fresh",
+        "healthy",
+        "peach",
+        "pink",
+        "nude",
+        "champagne",
+        "warm",
+        "shimmer",
+        "dewy",
+        "satin",
+        "glow",
+        "highlighter",
+        "blush",
+        "eyeshadow",
+        "contour",
+        "lipstick",
+        "skin",
+        "cheek",
+        "eye",
+        "lip",
+        "brightening",
+        "everyday",
+        "youthful",
+        "clean",
+        "polished"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:16.724Z",
+      "lastQuery": "skull"
+    },
+    "7310009934006239233": {
+      "title": "Pewter",
+      "description": "A soft monochrome filter named 'Pewter' that desaturates the image and applies a warm gray and beige tint. This effect creates a muted, low-contrast aesthetic that is minimalist, clean, and elegant, maintaining a neutral exposure.",
+      "tags": [
+        "pewter",
+        "monochrome",
+        "warm",
+        "gray",
+        "beige",
+        "cream",
+        "brown",
+        "muted",
+        "desaturated",
+        "soft",
+        "lowcontrast",
+        "neutralexposure",
+        "minimalist",
+        "clean",
+        "modern",
+        "elegant",
+        "calm",
+        "serene",
+        "architectural",
+        "faded",
+        "colorgrade",
+        "tint",
+        "sepia"
+      ],
+      "subCategory": [
+        "monochrome"
+      ],
+      "searchedAt": "2026-11-23T07:26:23.875Z",
+      "lastQuery": "smoky"
+    },
+    "7270242346720296961": {
+      "title": "Saturated",
+      "description": "A bold filter that intensely saturates colours, adding significant warmth and richness to the image. It enhances skin tones with vibrant orange and tan hues and increases contrast, creating a vivid and energetic look without significantly altering overall brightness.",
+      "tags": [
+        "saturated",
+        "vibrant",
+        "rich",
+        "warm",
+        "bold",
+        "orange",
+        "red",
+        "brown",
+        "tan",
+        "intense",
+        "strong",
+        "highcontrast",
+        "vivid",
+        "natural",
+        "clean",
+        "energetic",
+        "portrait",
+        "colorgrade",
+        "neutralexposure"
+      ],
+      "subCategory": [
+        "warm"
+      ],
+      "searchedAt": "2026-11-23T07:26:23.875Z",
+      "lastQuery": "smoky"
+    },
+    "7310010453139406850": {
+      "title": "Whirlwind",
+      "description": "A dramatic and moody filter that casts a strong, cool blue-cyan tint across the image. It significantly darkens the scene, crushing shadows and boosting contrast to create an intense, cinematic, and stormy atmosphere.",
+      "tags": [
+        "whirlwind",
+        "cool",
+        "blue",
+        "cyan",
+        "dramatic",
+        "cinematic",
+        "moody",
+        "highcontrast",
+        "darken",
+        "dark",
+        "dim",
+        "shadow",
+        "intense",
+        "bold",
+        "strong",
+        "muted",
+        "desaturated",
+        "green",
+        "orange",
+        "vignette",
+        "colorgrade",
+        "stormy"
+      ],
+      "subCategory": [
+        "cool"
+      ],
+      "searchedAt": "2026-11-23T07:26:23.875Z",
+      "lastQuery": "smoky"
+    },
+    "7270250982007635970": {
+      "title": "Color Tint Yellow",
+      "description": "A strong monochrome filter that applies a uniform yellow color tint across the entire image. This bold effect desaturates the original colors and replaces them with shades of yellow and amber, creating a warm, vintage, and artistic look similar to a sepia tone but with a distinct yellow cast.",
+      "tags": [
+        "color",
+        "tint",
+        "yellow",
+        "monochrome",
+        "warm",
+        "gold",
+        "amber",
+        "sepia",
+        "vintage",
+        "retro",
+        "artistic",
+        "bold",
+        "strong",
+        "intense",
+        "desaturated",
+        "lowcontrast",
+        "neutralexposure",
+        "colorgrade",
+        "overlay",
+        "nostalgic",
+        "oldphoto"
+      ],
+      "subCategory": [
+        "monochrome"
+      ],
+      "searchedAt": "2026-11-23T07:26:23.875Z",
+      "lastQuery": "smoky"
+    },
+    "7310010453164343297": {
+      "title": "Ivory",
+      "description": "A vintage-style filter that casts a warm ivory and cream tint over the image. It brightens the scene while lowering contrast, creating a faded, soft, and nostalgic aesthetic with desaturated greens and soft yellow tones.",
+      "tags": [
+        "ivory",
+        "cream",
+        "beige",
+        "white",
+        "warm",
+        "yellow",
+        "green",
+        "muted",
+        "desaturated",
+        "faded",
+        "vintage",
+        "retro",
+        "nostalgic",
+        "soft",
+        "dreamy",
+        "natural",
+        "cinematic",
+        "oldfilm",
+        "lowcontrast",
+        "brighten",
+        "lighten",
+        "bright",
+        "colorgrade",
+        "fade",
+        "medium",
+        "summer",
+        "field",
+        "memory"
+      ],
+      "subCategory": [
+        "natural"
+      ],
+      "searchedAt": "2026-11-23T07:26:09.977Z",
+      "lastQuery": "vampire"
+    },
+    "7449645978111705089": {
+      "title": "Urban Charm",
+      "description": "A sophisticated and natural full makeup look named 'Urban Charm'. This elegant style features soft, matte brown eyeshadow with a subtle tightline eyeliner, complemented by a creamy satin nude-pink lipstick. A gentle contour and blush define the cheeks for a chic and modern everyday look, perfect for a subtle enhancement.",
+      "tags": [
+        "urban",
+        "charm",
+        "natural",
+        "soft",
+        "elegant",
+        "sophisticated",
+        "chic",
+        "modern",
+        "daily",
+        "everyday",
+        "fullmakeup",
+        "nude",
+        "brown",
+        "pink",
+        "taupe",
+        "rose",
+        "neutral",
+        "warm",
+        "satin",
+        "matte",
+        "subtle",
+        "light",
+        "eyeshadow",
+        "eyeliner",
+        "lipstick",
+        "contour",
+        "blush",
+        "eye",
+        "lip",
+        "cheek",
+        "face",
+        "mlbb",
+        "clean",
+        "fresh",
+        "office",
+        "nomakeupmakeup"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:11.345Z",
+      "lastQuery": "witch"
+    },
+    "7449127122074927120": {
+      "title": "Natural Glow",
+      "description": "A full-face natural glow makeup effect. This look features a radiant and dewy skin finish with a soft champagne highlight on the cheeks. Subtle warm eyeshadow, a natural pink blush, and a satin nude-pink lip color create a fresh, healthy, and youthful everyday look.",
+      "tags": [
+        "natural",
+        "glow",
+        "naturalglow",
+        "fullmakeup",
+        "luminous",
+        "radiant",
+        "dewy",
+        "shimmer",
+        "satin",
+        "warm",
+        "soft",
+        "fresh",
+        "healthy",
+        "clean",
+        "youthful",
+        "everyday",
+        "nomakeupmakeup",
+        "pink",
+        "peach",
+        "nude",
+        "rose",
+        "champagne",
+        "blush",
+        "highlighter",
+        "eyeshadow",
+        "lipstick",
+        "mascara",
+        "cheek",
+        "eye",
+        "lip",
+        "light",
+        "subtle",
+        "daytime"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:11.345Z",
+      "lastQuery": "witch"
+    },
+    "7310009934005993473": {
+      "title": "Daylight",
+      "description": "A cool-toned filter that infuses the scene with a subtle blue and lavender tint. This effect mimics the natural, serene light of an overcast day, slightly darkening the image and muting colors to create a fresh and calming atmosphere.",
+      "tags": [
+        "daylight",
+        "cool",
+        "blue",
+        "purple",
+        "lavender",
+        "natural",
+        "clean",
+        "fresh",
+        "soft",
+        "subtle",
+        "calm",
+        "serene",
+        "muted",
+        "lowcontrast",
+        "darken",
+        "dark",
+        "dim",
+        "colorgrade",
+        "tint",
+        "morning",
+        "overcast"
+      ],
+      "subCategory": [
+        "cool"
+      ],
+      "searchedAt": "2026-11-23T07:26:23.875Z",
+      "lastQuery": "smoky"
+    },
+    "7470742375099564048": {
+      "title": "Kohl",
+      "description": "A dramatic full makeup look featuring intense, matte black kohl eyeliner heavily rimming the entire eye. This creates a bold, edgy, and gothic statement style, balanced with a natural nude-peach lip.",
+      "tags": [
+        "kohl",
+        "black",
+        "eyeliner",
+        "eye",
+        "eyes",
+        "smoky",
+        "smudged",
+        "matte",
+        "bold",
+        "intense",
+        "dramatic",
+        "graphicliner",
+        "statement",
+        "edgy",
+        "punk",
+        "rock",
+        "gothic",
+        "dark",
+        "rimmedeyes",
+        "blackeyeliner",
+        "cool",
+        "mysterious",
+        "sexy",
+        "evening",
+        "party",
+        "fullmakeup",
+        "nude",
+        "peach",
+        "lip",
+        "natural"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:14.193Z",
+      "lastQuery": "gothic"
+    },
+    "7405494420994261008": {
+      "title": "Matte Red Lipstick",
+      "description": "A dramatic matte red lipstick effect featuring a deep, dark burgundy-wine shade. The opaque, velvety finish creates a bold, intense, and vampy statement look, perfect for a gothic or glamorous evening style.",
+      "tags": [
+        "matte",
+        "red",
+        "lipstick",
+        "redlipstick",
+        "matteredlipstick",
+        "burgundy",
+        "wine",
+        "oxblood",
+        "maroon",
+        "darkred",
+        "deepred",
+        "cool",
+        "neutral",
+        "velvet",
+        "powder",
+        "bold",
+        "dramatic",
+        "statement",
+        "intense",
+        "opaque",
+        "fullcoverage",
+        "gothic",
+        "vampy",
+        "edgy",
+        "sexy",
+        "mysterious",
+        "seductive",
+        "glamorous",
+        "evening",
+        "nightout",
+        "femmefatale",
+        "lip",
+        "lips"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-23T07:26:19.419Z",
+      "lastQuery": "dark lips"
+    },
+    "7426578704190406657": {
+      "title": "Tomie",
+      "description": "A dark, gothic makeup look inspired by the horror manga character Tomie. This dramatic effect features bold black lipstick with a satin-matte finish, sharp winged eyeliner, and a smudged reddish-brown shadow under the eyes for a creepy yet captivating style.",
+      "tags": [
+        "tomie",
+        "goth",
+        "gothic",
+        "dark",
+        "horror",
+        "manga",
+        "anime",
+        "jhorror",
+        "edgy",
+        "punk",
+        "alternative",
+        "black",
+        "red",
+        "brown",
+        "burgundy",
+        "cool",
+        "matte",
+        "satin",
+        "dramatic",
+        "bold",
+        "intense",
+        "statement",
+        "lipstick",
+        "eyeliner",
+        "eyeshadow",
+        "fullmakeup",
+        "lip",
+        "lips",
+        "eye",
+        "eyes",
+        "undereye",
+        "darklip",
+        "blacklipstick",
+        "wingedeyeliner",
+        "cateye",
+        "cryingmakeup",
+        "smudged",
+        "halloween",
+        "costume",
+        "cosplay",
+        "junjiito",
+        "spooky",
+        "creepy"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:14.193Z",
+      "lastQuery": "gothic"
+    },
+    "7425928248149835792": {
+      "title": "Dramatic Doll",
+      "description": "A dramatic doll makeup effect perfect for a costume look. This full-face makeup features intense graphic black winged eyeliner, smoked-out red eyeshadow, and vertical tear-like markings. A deep burgundy matte lipstick and heavy red blush across the nose complete the theatrical, gothic clown or jester aesthetic.",
+      "tags": [
+        "dramatic",
+        "doll",
+        "dramaticdoll",
+        "fullmakeup",
+        "halloween",
+        "costume",
+        "theatrical",
+        "clown",
+        "jester",
+        "harlequin",
+        "gothic",
+        "black",
+        "red",
+        "burgundy",
+        "wine",
+        "cool",
+        "graphic",
+        "bold",
+        "intense",
+        "statement",
+        "eyeliner",
+        "wingedliner",
+        "graphicliner",
+        "redeyeshadow",
+        "eyeshadow",
+        "eye",
+        "eyes",
+        "lip",
+        "lips",
+        "lipstick",
+        "darklip",
+        "matte",
+        "blush",
+        "facepaint",
+        "creepy",
+        "spooky",
+        "coloredeyes",
+        "tears",
+        "cryingmakeup"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:14.193Z",
+      "lastQuery": "gothic"
+    },
+    "7270250982007668738": {
+      "title": "Color Tint Cool Blue",
+      "description": "A strong monochrome filter that applies a uniform cool blue tint across the entire image. This effect washes out original colors, creating a bold, moody, and artistic look entirely in shades of blue, while maintaining a neutral exposure.",
+      "tags": [
+        "colortint",
+        "cool",
+        "blue",
+        "color",
+        "tint",
+        "monochrome",
+        "cyan",
+        "navy",
+        "cold",
+        "saturated",
+        "intense",
+        "bold",
+        "strong",
+        "dramatic",
+        "moody",
+        "artistic",
+        "stylized",
+        "colorgrade",
+        "overlay",
+        "lowcontrast",
+        "neutralexposure"
+      ],
+      "subCategory": [
+        "monochrome"
+      ],
+      "searchedAt": "2026-11-23T07:26:15.360Z",
+      "lastQuery": "gothic"
+    },
+    "7405492602302103553": {
+      "title": "Rosy Hue",
+      "description": "A subtle eyeshadow effect creating a natural rosy hue. This look features a wash of warm, dusty rose-pink color with a soft matte finish, providing a gentle and romantic enhancement to the eyes for an everyday style.",
+      "tags": [
+        "rosy",
+        "hue",
+        "eyeshadow",
+        "rose",
+        "pink",
+        "dustyrose",
+        "brown",
+        "nude",
+        "mauve",
+        "warm",
+        "matte",
+        "satin",
+        "soft",
+        "natural",
+        "subtle",
+        "elegant",
+        "romantic",
+        "feminine",
+        "everyday",
+        "monochromatic",
+        "washofcolor",
+        "eye",
+        "eyes",
+        "eyelid",
+        "medium",
+        "daytime",
+        "minimalist",
+        "blended",
+        "diffused"
+      ],
+      "subCategory": [
+        "eyeshadow"
+      ],
+      "searchedAt": "2026-11-23T07:26:16.724Z",
+      "lastQuery": "skull"
+    },
+    "7405494412077170689": {
+      "title": "Matte Black Lipstick",
+      "description": "A bold matte black lipstick effect with an opaque, velvety finish. This intense dark shade creates a dramatic, edgy, and vampy look, perfect for making a statement or achieving a goth-inspired style.",
+      "tags": [
+        "matte",
+        "black",
+        "lipstick",
+        "matteblack",
+        "blacklipstick",
+        "dark",
+        "neutral",
+        "cool",
+        "velvet",
+        "powderfinish",
+        "opaque",
+        "bold",
+        "intense",
+        "statement",
+        "dramatic",
+        "edgy",
+        "goth",
+        "punk",
+        "alternative",
+        "vampy",
+        "fullcoverage",
+        "lip",
+        "lips",
+        "halloween",
+        "fierce",
+        "nightout"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-23T07:26:19.419Z",
+      "lastQuery": "dark lips"
+    },
+    "7405494429886185489": {
+      "title": "Nude Lipstick",
+      "description": "A classic nude lipstick effect with a creamy satin finish. The warm-toned, peachy-pink beige shade provides a natural and elegant \"my lips but better\" (MLBB) look, perfect for everyday wear.",
+      "tags": [
+        "nude",
+        "lipstick",
+        "nudelipstick",
+        "beige",
+        "pink",
+        "peach",
+        "peachy",
+        "warm",
+        "neutral",
+        "satin",
+        "cream",
+        "creamy",
+        "natural",
+        "soft",
+        "everyday",
+        "subtle",
+        "minimalist",
+        "lip",
+        "lips",
+        "lipcolor",
+        "mlbb",
+        "elegant",
+        "chic",
+        "work",
+        "professional",
+        "medium"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-23T07:26:19.419Z",
+      "lastQuery": "dark lips"
+    },
+    "7405492693503049729": {
+      "title": "Rosy Red Lipstick",
+      "description": "An elegant rosy red lipstick effect with a classic satin finish. The warm, pigmented rosy-pink red shade creates a romantic and sophisticated lip look suitable for any occasion.",
+      "tags": [
+        "rosy",
+        "red",
+        "lipstick",
+        "rosyred",
+        "redlipstick",
+        "rose",
+        "pink",
+        "berry",
+        "brickred",
+        "warm",
+        "neutral",
+        "satin",
+        "cream",
+        "creamy",
+        "velvet",
+        "romantic",
+        "elegant",
+        "feminine",
+        "classy",
+        "chic",
+        "sophisticated",
+        "vintage",
+        "medium",
+        "bold",
+        "pigmented",
+        "lip",
+        "lips",
+        "liptint",
+        "datenight",
+        "everyday"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-23T07:26:19.419Z",
+      "lastQuery": "dark lips"
+    },
+    "7405492633230901249": {
+      "title": "Sugary Pink Lipstick",
+      "description": "A sweet and elegant 'Sugary Pink Lipstick' effect. This look features a medium-toned rose-pink shade with a soft satin finish, creating a feminine and sophisticated lip that is perfect for everyday wear.",
+      "tags": [
+        "sugary",
+        "pink",
+        "lipstick",
+        "sugarypink",
+        "pinklipstick",
+        "rose",
+        "mauve",
+        "berry",
+        "cool",
+        "neutral",
+        "satin",
+        "cream",
+        "semimatte",
+        "medium",
+        "pigmented",
+        "soft",
+        "sweet",
+        "cute",
+        "feminine",
+        "elegant",
+        "everyday",
+        "lip",
+        "lips",
+        "girly",
+        "youthful",
+        "kbeauty"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-23T07:26:19.419Z",
+      "lastQuery": "dark lips"
+    },
+    "7310009933993558017": {
+      "title": "Eclipse",
+      "description": "An intense and dramatic filter named 'Eclipse' that significantly darkens the image, creating a moody, high-contrast effect. It plunges scenes into deep shadow while highlighting specific areas, mimicking the focused light of an eclipse. The color palette is cool and desaturated, resulting in a somber, cinematic, and powerful visual.",
+      "tags": [
+        "eclipse",
+        "dramatic",
+        "darken",
+        "dark",
+        "dim",
+        "shadow",
+        "moody",
+        "cinematic",
+        "highcontrast",
+        "strong",
+        "intense",
+        "bold",
+        "desaturated",
+        "muted",
+        "cool",
+        "neutral",
+        "vignette",
+        "colorgrade",
+        "night",
+        "chiaroscuro",
+        "somber"
+      ],
+      "subCategory": [
+        "dramatic"
+      ],
+      "searchedAt": "2026-11-23T07:26:20.777Z",
+      "lastQuery": "dark lips"
+    },
+    "7310009382329188353": {
+      "title": "Shadow",
+      "description": "An intense darkening filter that lives up to its name, 'Shadow', by significantly reducing brightness and deepening shadows. This filter creates a highly moody, pensive, and dramatic atmosphere with a cool, desaturated color palette, resulting in a somber and cinematic look with muted tones.",
+      "tags": [
+        "shadow",
+        "darken",
+        "dark",
+        "dim",
+        "moody",
+        "dramatic",
+        "cinematic",
+        "somber",
+        "pensive",
+        "cool",
+        "desaturated",
+        "muted",
+        "gray",
+        "ashen",
+        "lowcontrast",
+        "strong",
+        "intense",
+        "colorgrade",
+        "minimalist",
+        "elegant",
+        "quiet",
+        "faded"
+      ],
+      "subCategory": [
+        "dramatic"
+      ],
+      "searchedAt": "2026-11-23T07:26:20.777Z",
+      "lastQuery": "dark lips"
+    },
+    "7310005923626369026": {
+      "title": "Silhouette",
+      "description": "A dramatic high-contrast filter that creates a striking silhouette effect, plunging foreground subjects into deep shadow. It enhances the sky with a vibrant sunset gradient of fiery orange, pink, and deep blue, resulting in a bold, cinematic, and scenic evening atmosphere.",
+      "tags": [
+        "silhouette",
+        "sunset",
+        "dusk",
+        "orange",
+        "blue",
+        "purple",
+        "pink",
+        "gold",
+        "warm",
+        "vibrant",
+        "saturated",
+        "dramatic",
+        "cinematic",
+        "bold",
+        "strong",
+        "intense",
+        "highcontrast",
+        "scenic",
+        "romantic",
+        "natural",
+        "evening",
+        "twilight",
+        "tropical",
+        "beach",
+        "summer",
+        "darken",
+        "dark",
+        "shadow",
+        "colorgrade"
+      ],
+      "subCategory": [
+        "dramatic"
+      ],
+      "searchedAt": "2026-11-23T07:26:20.777Z",
+      "lastQuery": "dark lips"
+    },
+    "7444410069107802129": {
+      "title": "Light Smoky",
+      "description": "A light smoky full makeup look featuring a warm, shimmery brown and bronze smoky eye with defined lashes. The look is completed with soft nude-pink satin lips and trendy faux freckles, creating a modern and wearable soft glam style.",
+      "tags": [
+        "light",
+        "smoky",
+        "lightsmoky",
+        "fullmakeup",
+        "brown",
+        "bronze",
+        "copper",
+        "warm",
+        "nude",
+        "pink",
+        "peach",
+        "shimmer",
+        "metallic",
+        "satin",
+        "matte",
+        "smokyeye",
+        "eyeshadow",
+        "eyeliner",
+        "mascara",
+        "lashes",
+        "brows",
+        "freckles",
+        "fauxfreckles",
+        "lipstick",
+        "liptint",
+        "blush",
+        "eye",
+        "eyes",
+        "lip",
+        "lips",
+        "cheek",
+        "softglam",
+        "natural",
+        "subtle",
+        "trendy",
+        "wearable",
+        "daily",
+        "modern",
+        "mlbb"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:22.367Z",
+      "lastQuery": "smoky"
+    },
+    "7405492425034039312": {
+      "title": "Smoky Gray",
+      "description": "An intense colored contacts effect that transforms the natural eye color to a deep, smoky gray. The opaque, dark slate color creates a mysterious, dramatic, and edgy look.",
+      "tags": [
+        "smoky",
+        "gray",
+        "smokygray",
+        "contacts",
+        "coloredcontacts",
+        "eyecolor",
+        "eye",
+        "eyes",
+        "iris",
+        "dark",
+        "slate",
+        "charcoal",
+        "brown",
+        "cool",
+        "neutral",
+        "bold",
+        "intense",
+        "dramatic",
+        "natural",
+        "mysterious",
+        "seductive",
+        "edgy",
+        "gothic",
+        "opaque",
+        "transformation",
+        "grayeye",
+        "darkeye"
+      ],
+      "subCategory": [
+        "contacts"
+      ],
+      "searchedAt": "2026-11-23T07:26:22.367Z",
+      "lastQuery": "smoky"
+    },
+    "7405496033754480657": {
+      "title": "Smoky Eyeshadow",
+      "description": "A soft, smoky eyeshadow effect featuring a blend of warm brown and taupe tones. The subtle matte finish creates a sophisticated and naturally defined eye look, versatile enough for both day and night.",
+      "tags": [
+        "smoky",
+        "eyeshadow",
+        "smokyeyeshadow",
+        "smokyeye",
+        "eye",
+        "eyes",
+        "brown",
+        "taupe",
+        "bronze",
+        "beige",
+        "warm",
+        "matte",
+        "satin",
+        "soft",
+        "subtle",
+        "natural",
+        "elegant",
+        "classic",
+        "everyday",
+        "medium",
+        "eyemakeup",
+        "blended",
+        "sophisticated",
+        "versatile",
+        "daytonight"
+      ],
+      "subCategory": [
+        "eyeshadow"
+      ],
+      "searchedAt": "2026-11-23T07:26:22.367Z",
+      "lastQuery": "smoky"
+    },
+    "7405483274249699329": {
+      "title": "Smoky eyes",
+      "description": "A dramatic smoky eyes effect featuring dark, blended brown and charcoal eyeshadow with a sharp black winged eyeliner. This glamorous full makeup look creates a bold, sultry, and mysterious vibe, complemented by warm facial contouring and a soft nude-mauve lip.",
+      "tags": [
+        "smoky",
+        "eyes",
+        "smokyeyes",
+        "smokey",
+        "eyeshadow",
+        "eyeliner",
+        "fullmakeup",
+        "black",
+        "brown",
+        "bronze",
+        "charcoal",
+        "matte",
+        "satin",
+        "dramatic",
+        "bold",
+        "intense",
+        "sexy",
+        "sultry",
+        "glam",
+        "glamorous",
+        "seductive",
+        "evening",
+        "nightout",
+        "party",
+        "statement",
+        "wingedliner",
+        "cateye",
+        "contour",
+        "bronzer",
+        "lip",
+        "lipstick",
+        "nude",
+        "mauve",
+        "cool",
+        "warm"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-23T07:26:22.367Z",
+      "lastQuery": "smoky"
+    },
+    "7441528212271693840": {
+      "title": "Black Santa Hat",
+      "description": "A classic Santa hat with a modern, edgy twist. This static 3D headwear features a black velvet body complemented by a fluffy white faux fur brim and a matching white pom-pom. It's a perfect alternative accessory for Christmas, holiday parties, or festive events with a gothic flair.",
+      "tags": [
+        "blacksantahat",
+        "black",
+        "santa",
+        "hat",
+        "headwear",
+        "headgear",
+        "cap",
+        "head",
+        "white",
+        "fabric",
+        "velvet",
+        "fur",
+        "fauxfur",
+        "pompom",
+        "christmas",
+        "xmas",
+        "holiday",
+        "festive",
+        "winter",
+        "seasonal",
+        "costume",
+        "party",
+        "alternative",
+        "gothic",
+        "goth",
+        "edgy",
+        "modern",
+        "static",
+        "still",
+        "3d",
+        "realistic"
+      ],
+      "subCategory": [
+        "headwear"
+      ],
+      "searchedAt": "2026-11-23T07:30:45.284Z",
+      "lastQuery": "christmas"
+    },
+    "7441527008972259345": {
+      "title": "White Santa Hat",
+      "description": "A modern twist on a classic Santa hat, featuring a shiny, iridescent main body that shimmers with hints of blue and light purple. The accessory is trimmed with a traditional fluffy white fur brim and a matching pom-pom, creating a dreamy and festive look for the holiday season. The hat is static and sits on the head.",
+      "tags": [
+        "white",
+        "santa",
+        "hat",
+        "headwear",
+        "headgear",
+        "cap",
+        "head",
+        "iridescent",
+        "holographic",
+        "pearlescent",
+        "blue",
+        "lightpink",
+        "purple",
+        "shiny",
+        "fur",
+        "fluffy",
+        "plush",
+        "fabric",
+        "satin",
+        "christmas",
+        "xmas",
+        "holiday",
+        "festive",
+        "winter",
+        "party",
+        "cute",
+        "pretty",
+        "dreamy",
+        "whimsical",
+        "static",
+        "still",
+        "3d",
+        "realistic"
+      ],
+      "subCategory": [
+        "headwear"
+      ],
+      "searchedAt": "2026-11-23T07:30:42.167Z",
+      "lastQuery": "santa hat"
+    },
+    "7570078608220307472": {
+      "title": "Small Santa Hat",
+      "description": "A cute and festive small Santa hat accessory, perched on the side of the head. This static 3D hat features a classic bright red texture with a fluffy white fur trim and pom-pom, perfect for adding a subtle touch of holiday cheer to your Christmas look.",
+      "tags": [
+        "small",
+        "santa",
+        "hat",
+        "headwear",
+        "headgear",
+        "headpiece",
+        "red",
+        "white",
+        "christmas",
+        "holiday",
+        "festive",
+        "winter",
+        "cute",
+        "playful",
+        "fun",
+        "miniature",
+        "tiny",
+        "adorable",
+        "sweet",
+        "costume",
+        "party",
+        "xmas",
+        "velvet",
+        "fur",
+        "fabric",
+        "plush",
+        "fluffy",
+        "santaclaus",
+        "elf",
+        "static",
+        "still",
+        "3d",
+        "dimensional",
+        "fascinator"
+      ],
+      "subCategory": [
+        "headwear"
+      ],
+      "searchedAt": "2026-11-23T07:30:43.749Z",
+      "lastQuery": "christmas hat"
+    },
+    "7441528212271726608": {
+      "title": "Red Santa Hat",
+      "description": "A classic and festive red Santa hat featuring a plush white faux fur trim and a matching fluffy pom-pom. This static 3D accessory sits perfectly on the head, creating a traditional and cheerful look ideal for Christmas, holiday parties, and winter celebrations.",
+      "tags": [
+        "red",
+        "santa",
+        "hat",
+        "headwear",
+        "headgear",
+        "cap",
+        "head",
+        "white",
+        "fur",
+        "fabric",
+        "velvet",
+        "fluffy",
+        "plush",
+        "classic",
+        "traditional",
+        "cute",
+        "festive",
+        "fun",
+        "playful",
+        "cozy",
+        "christmas",
+        "xmas",
+        "holiday",
+        "winter",
+        "party",
+        "seasonal",
+        "costume",
+        "santaclaus",
+        "fatherchristmas",
+        "jolly",
+        "static",
+        "still",
+        "3d"
+      ],
+      "subCategory": [
+        "headwear"
+      ],
+      "searchedAt": "2026-11-23T07:30:42.167Z",
+      "lastQuery": "santa hat"
+    },
+    "7447748128830308369": {
+      "title": "Christmas Tree Hat",
+      "description": "A festive and playful hat shaped like a decorated Christmas tree. This rich green headwear is topped with a bright yellow star and adorned with multicolored ornaments, red bows, and golden jingle bells. The hat has fun animations, with jiggling bells on the sides and a gentle sparkle effect of falling glittery particles, making it a perfect whimsical accessory for Christmas holiday parties.",
+      "tags": [
+        "christmastreehat",
+        "christmas",
+        "tree",
+        "hat",
+        "headwear",
+        "headgear",
+        "head",
+        "green",
+        "yellow",
+        "gold",
+        "red",
+        "blue",
+        "orange",
+        "pink",
+        "multicolor",
+        "colorful",
+        "fabric",
+        "plush",
+        "plastic",
+        "metal",
+        "festive",
+        "holiday",
+        "cute",
+        "playful",
+        "funny",
+        "whimsical",
+        "novelty",
+        "costume",
+        "party",
+        "xmas",
+        "winter",
+        "yuletide",
+        "ornament",
+        "star",
+        "decoration",
+        "bell",
+        "bow",
+        "treetopper",
+        "jinglebell",
+        "animated",
+        "moving",
+        "sparkle",
+        "particle",
+        "3d"
+      ],
+      "subCategory": [
+        "headwear"
+      ],
+      "searchedAt": "2026-11-23T07:30:45.284Z",
+      "lastQuery": "christmas"
+    },
+    "7441528212271677456": {
+      "title": "White Santa Hat",
+      "description": "A festive Santa hat with a whimsical twist. The body of the static hat is made from a white, iridescent fabric that shimmers with magical hints of light blue and lavender. It is trimmed with a classic fluffy white faux-fur band and a matching pom-pom, creating a cute and cozy look for Christmas and holiday celebrations.",
+      "tags": [
+        "white",
+        "santa",
+        "hat",
+        "headwear",
+        "headgear",
+        "cap",
+        "head",
+        "blue",
+        "lavender",
+        "pink",
+        "iridescent",
+        "holographic",
+        "shimmery",
+        "shiny",
+        "fur",
+        "fauxfur",
+        "fluffy",
+        "soft",
+        "fabric",
+        "satin",
+        "cute",
+        "pretty",
+        "festive",
+        "magical",
+        "dreamy",
+        "whimsical",
+        "christmas",
+        "xmas",
+        "holiday",
+        "winter",
+        "party",
+        "santaclaus",
+        "static",
+        "still",
+        "3d",
+        "realistic",
+        "cozy"
+      ],
+      "subCategory": [
+        "headwear"
+      ],
+      "searchedAt": "2026-11-23T07:30:45.284Z",
+      "lastQuery": "christmas"
+    },
+    "7570078608220225552": {
+      "title": "Christmas Bow",
+      "description": "A classic and festive Christmas bow worn on the head like a headband. The large, static bow is a vibrant red with a shiny satin finish, creating a cute and celebratory look perfect for the holiday season.",
+      "tags": [
+        "christmas",
+        "bow",
+        "headband",
+        "headpiece",
+        "headwear",
+        "hairaccessory",
+        "ribbon",
+        "head",
+        "hair",
+        "red",
+        "satin",
+        "fabric",
+        "silk",
+        "shiny",
+        "festive",
+        "holiday",
+        "winter",
+        "xmas",
+        "party",
+        "celebration",
+        "cute",
+        "playful",
+        "feminine",
+        "coquette",
+        "classic",
+        "gift",
+        "present",
+        "static",
+        "still",
+        "3d"
+      ],
+      "subCategory": [
+        "headwear"
+      ],
+      "searchedAt": "2026-11-23T07:30:45.284Z",
+      "lastQuery": "christmas"
+    },
+    "7569746919308869649": {
+      "title": "Reindeer Antlers",
+      "description": "A cute and festive holiday accessory set featuring a fabric headband with plush brown reindeer antlers and white-lined ears. The look is completed with a classic bright red foam nose, reminiscent of Rudolph. This static 3D headwear is perfect for Christmas parties and fun, whimsical content.",
+      "tags": [
+        "reindeer",
+        "antlers",
+        "headband",
+        "headwear",
+        "headpiece",
+        "head",
+        "face",
+        "nose",
+        "faceaccessory",
+        "brown",
+        "red",
+        "white",
+        "tan",
+        "plush",
+        "fabric",
+        "felt",
+        "fuzzy",
+        "foam",
+        "cute",
+        "playful",
+        "festive",
+        "holiday",
+        "christmas",
+        "xmas",
+        "winter",
+        "party",
+        "costume",
+        "animal",
+        "rudolph",
+        "static",
+        "still",
+        "3d",
+        "fun",
+        "adorable"
+      ],
+      "subCategory": [
+        "headwear"
+      ],
+      "searchedAt": "2026-11-23T07:30:45.284Z",
+      "lastQuery": "christmas"
+    },
+    "7445154847034408976": {
+      "title": "Christmas Tree Decoration",
+      "description": "A classic, static illustration of a decorated Christmas tree. The festive green tree is wrapped in a fluffy white garland and adorned with colorful red, blue, and yellow lights, all topped with a shining golden star, evoking a warm and cozy holiday spirit.",
+      "tags": [
+        "christmas",
+        "tree",
+        "decoration",
+        "christmastree",
+        "holiday",
+        "festive",
+        "winter",
+        "xmas",
+        "celebration",
+        "green",
+        "white",
+        "gold",
+        "yellow",
+        "red",
+        "blue",
+        "brown",
+        "multicolor",
+        "colorful",
+        "ornaments",
+        "lights",
+        "star",
+        "treetopper",
+        "garland",
+        "illustrated",
+        "painted",
+        "classic",
+        "cozy",
+        "merry",
+        "bright",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:30:46.616Z",
+      "lastQuery": "christmas tree"
+    },
+    "7445155140664836097": {
+      "title": "Cheerful Animated Christmas Tree",
+      "description": "An animated, cheerful Christmas tree character with a cute 3D claymation style. The festive green tree and its yellow star topper, both with happy faces, wiggle and bounce in a playful looping animation. Decorated with colorful red and blue ornaments, this sticker is joyful and perfect for the holiday season.",
+      "tags": [
+        "cheerful",
+        "animated",
+        "christmas",
+        "tree",
+        "christmastree",
+        "holiday",
+        "festive",
+        "winter",
+        "xmas",
+        "celebration",
+        "character",
+        "cute",
+        "kawaii",
+        "playful",
+        "happy",
+        "smiling",
+        "joyful",
+        "star",
+        "face",
+        "green",
+        "yellow",
+        "red",
+        "blue",
+        "brown",
+        "colorful",
+        "3d",
+        "clay",
+        "claymation",
+        "plasticine",
+        "cartoon",
+        "soft",
+        "moving",
+        "loop",
+        "looping",
+        "wiggle",
+        "jiggle",
+        "bounce"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:30:46.616Z",
+      "lastQuery": "christmas tree"
+    },
+    "7450030200437440529": {
+      "title": "Christmas Tree Embroidery",
+      "description": "A static sticker of a celebratory pink glitter party hat, topped with a silver glitter star and a fluffy pink trim. Although titled 'Christmas Tree Embroidery,' the visual clearly depicts a festive birthday or party hat.",
+      "tags": [
+        "christmas",
+        "tree",
+        "embroidery",
+        "partyhat",
+        "hat",
+        "conehat",
+        "birthdayhat",
+        "celebration",
+        "party",
+        "birthday",
+        "holiday",
+        "festive",
+        "pink",
+        "silver",
+        "white",
+        "glitter",
+        "sparkly",
+        "shiny",
+        "fluffy",
+        "fuzzy",
+        "soft",
+        "star",
+        "cute",
+        "fun",
+        "playful",
+        "girly",
+        "illustrated",
+        "static",
+        "still",
+        "stitched",
+        "craft"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:30:46.616Z",
+      "lastQuery": "christmas tree"
+    },
+    "7445138480658858000": {
+      "title": "Green Skateboarding Christmas Tree",
+      "description": "An animated retro cartoon Christmas tree character wearing cool sunglasses while riding a skateboard. This fun and festive character in green, pink, and red is surrounded by twinkling star sparkles, creating a playful and cheerful holiday vibe.",
+      "tags": [
+        "green",
+        "skateboarding",
+        "christmas",
+        "tree",
+        "celebration",
+        "holiday",
+        "festive",
+        "xmas",
+        "winter",
+        "cartoon",
+        "character",
+        "retro",
+        "vintage",
+        "animated",
+        "moving",
+        "loop",
+        "sparkle",
+        "twinkling",
+        "fun",
+        "funny",
+        "cool",
+        "playful",
+        "cheerful",
+        "sunglasses",
+        "star",
+        "skateboard",
+        "skater",
+        "anthropomorphic",
+        "colorful",
+        "pink",
+        "red",
+        "blue",
+        "yellow",
+        "white",
+        "groovy",
+        "wacky"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:30:46.616Z",
+      "lastQuery": "christmas tree"
+    },
+    "7445155644321267713": {
+      "title": "Christmas Pattern 19",
+      "description": "A static cartoon sticker of a classic Christmas lollipop with a red and white swirl pattern. A festive green bow is tied to the stick, rendered in a simple, flat illustrative style with a black outline.",
+      "tags": [
+        "christmas",
+        "pattern",
+        "lollipop",
+        "candy",
+        "sucker",
+        "sweet",
+        "food",
+        "dessert",
+        "treat",
+        "red",
+        "white",
+        "green",
+        "bow",
+        "ribbon",
+        "swirl",
+        "spiral",
+        "holiday",
+        "celebration",
+        "festive",
+        "xmas",
+        "winter",
+        "seasonal",
+        "static",
+        "still",
+        "illustrated",
+        "cartoon",
+        "simple",
+        "flat",
+        "outline"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:30:48.384Z",
+      "lastQuery": "christmas"
+    },
+    "7445155644321120257": {
+      "title": "Christmas Pattern 2",
+      "description": "A static cartoon illustration of a small, spiral-bound notepad. The festive design features a red cover with a green Christmas tree, a gold spiral binding, and visible white pages. Rendered in a simple hand-drawn or doodle style, this sticker is perfect for Christmas and holiday themes.",
+      "tags": [
+        "christmas",
+        "pattern",
+        "notepad",
+        "notebook",
+        "book",
+        "memo",
+        "christmastree",
+        "tree",
+        "pinetree",
+        "holiday",
+        "celebration",
+        "festive",
+        "xmas",
+        "winter",
+        "red",
+        "green",
+        "gold",
+        "yellow",
+        "white",
+        "cartoon",
+        "illustrated",
+        "handdrawn",
+        "doodle",
+        "sketch",
+        "writing",
+        "notes",
+        "school",
+        "stationery",
+        "static",
+        "still",
+        "cute",
+        "playful"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:30:48.384Z",
+      "lastQuery": "christmas"
+    },
+    "7445155644308733968": {
+      "title": "Christmas Pattern 16",
+      "description": "A static, hand-drawn sticker of a Christmas snow globe. This doodle-style illustration features a simple Christmas tree with snow on its branches inside a light blue globe, all set on a bright red base. The thick, black, wobbly outlines give it a cute, whimsical, and festive feel, perfect for the holiday season.",
+      "tags": [
+        "christmas",
+        "pattern",
+        "snowglobe",
+        "christmastree",
+        "tree",
+        "pinetree",
+        "snow",
+        "winter",
+        "holiday",
+        "xmas",
+        "celebration",
+        "festive",
+        "decoration",
+        "ornament",
+        "red",
+        "green",
+        "white",
+        "lightblue",
+        "aqua",
+        "black",
+        "handdrawn",
+        "doodle",
+        "sketch",
+        "cartoon",
+        "illustrated",
+        "flat",
+        "naiveart",
+        "simple",
+        "cute",
+        "whimsical",
+        "static",
+        "still"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:30:48.384Z",
+      "lastQuery": "christmas"
+    },
+    "7445155644308553744": {
+      "title": "Christmas Pattern 76",
+      "description": "A static, 3D rendered sticker of a cozy pink and red house covered in snow. Flanked by two small Christmas trees topped with stars, the house glows with warm yellow light from its windows, creating a festive and cheerful holiday scene.",
+      "tags": [
+        "christmas",
+        "pattern",
+        "house",
+        "home",
+        "cottage",
+        "winter",
+        "holiday",
+        "celebration",
+        "festive",
+        "seasonal",
+        "xmas",
+        "snow",
+        "snowy",
+        "christmastree",
+        "tree",
+        "star",
+        "wreath",
+        "decoration",
+        "3d",
+        "threedimensional",
+        "rendered",
+        "cartoon",
+        "cute",
+        "cozy",
+        "warm",
+        "cheerful",
+        "red",
+        "pink",
+        "green",
+        "white",
+        "yellow",
+        "static",
+        "still",
+        "miniature",
+        "diorama"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:30:48.384Z",
+      "lastQuery": "christmas"
+    },
+    "7445155681801404432": {
+      "title": "Christmas Pattern 75",
+      "description": "A static 3D illustrated sticker of a classic Christmas snow globe. Inside the glossy glass dome is a cozy winter scene with a wooden cabin, snow-covered pine trees, and a brightly decorated Christmas tree topped with a yellow star. Falling snowflakes and warm light from the cabin's windows create a festive, magical, and nostalgic holiday feeling.",
+      "tags": [
+        "christmas",
+        "pattern",
+        "snowglobe",
+        "winter",
+        "scene",
+        "celebration",
+        "holiday",
+        "xmas",
+        "festive",
+        "3d",
+        "illustrated",
+        "house",
+        "cabin",
+        "home",
+        "christmastree",
+        "tree",
+        "snow",
+        "snowflake",
+        "star",
+        "decoration",
+        "ornament",
+        "glass",
+        "wood",
+        "brown",
+        "green",
+        "blue",
+        "white",
+        "red",
+        "yellow",
+        "cozy",
+        "warm",
+        "nostalgic",
+        "magical",
+        "static",
+        "still",
+        "rendered",
+        "detailed",
+        "glossy",
+        "seasonal"
+      ],
+      "subCategory": [
+        "celebration"
+      ],
+      "searchedAt": "2026-11-23T07:30:48.384Z",
+      "lastQuery": "christmas"
+    }
+  },
+  "uiOwnership": {},
+  "uiOwnershipBaseline": {
+    "takenAt": "2026-11-23T07:26:50.650Z",
+    "count": 0
+  }
+}

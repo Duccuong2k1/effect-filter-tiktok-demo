@@ -1,0 +1,25 @@
+[
+  {
+    "guid": {
+      "a": "fc5c69f0-dec0-ab5e-30c0-fa73e2f4e64d",
+      "b": ""
+    },
+    "extraType": "ResItemPlyAsset",
+    "name": "SantaHat_002_densify.5_fixed",
+    "version": "0.1.0",
+    "rttiType": "GSplat",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "importSH": false,
+    "recenterModel": true,
+    "convertToCent": true,
+    "objGuid": "",
+    "assetPackageID": "7571627997313138704",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance918290213\\EHpackage\\7571627997313138704\\HolidayHat\\Meshes\\SantaHat_002_densify.5_fixed.ply",
+    "references": []
+  }
+]

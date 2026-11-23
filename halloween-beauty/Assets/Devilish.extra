@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "f0347f05-91ee-caa9-be10-21022ff44b83",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Devilish",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

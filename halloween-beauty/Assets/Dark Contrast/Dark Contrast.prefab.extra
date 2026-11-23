@@ -1,0 +1,127 @@
+[
+  {
+    "guid": {
+      "a": "94dfb490-c6a7-a5d6-809d-90d3daff523b",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "Dark Contrast",
+    "version": "1.0.4",
+    "rttiType": "Prefab",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "relatedResourceGuids": [
+      "3e31686b-c300-76dd-93a5-05aa51c0cf80",
+      "00000000-0000-0000-0000-000000000009",
+      "00000000-0000-0000-0000-000000000709",
+      "00000000-0000-0000-0000-000000000026"
+    ],
+    "relatedPrefabResourceGuids": [],
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance918290213\\EHpackage\\7470742375099449360\\Dark Contrast.prefab",
+    "references": [
+      {
+        "guid": "3e31686b-c300-76dd-93a5-05aa51c0cf80",
+        "propertyName": "0"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000009",
+        "propertyName": "1"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000709",
+        "propertyName": "2"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000026",
+        "propertyName": "3"
+      }
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "93c4c859-a0ae-25c5-0477-9238a484e063",
+          "b": ""
+        },
+        "objGuid": "Guid(4776810731545806586, 8769493028587887768)",
+        "extraType": "Entity",
+        "name": "Dark Contrast",
+        "rttiType": "SceneObject",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "isAnimatorBound": false,
+        "modelGUID": "",
+        "createdEffectNodeKey": "rendergroup_filter",
+        "isHeadBindingRenderRoot": false
+      },
+      {
+        "guid": {
+          "a": "c899884c-c10f-4f75-b1a0-27fefeb32e08",
+          "b": ""
+        },
+        "objGuid": "Guid(4868206350088948710, 6774473346620539056)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ],
+        "linkage": 0
+      },
+      {
+        "guid": {
+          "a": "ccc24365-3186-1682-d94e-8f24e5288283",
+          "b": ""
+        },
+        "objGuid": "Guid(5251408087956392086, 9835830590567237256)",
+        "extraType": "Camera",
+        "name": "Camera",
+        "rttiType": "Camera",
+        "version": "0.4.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "editable": true,
+        "enableMask": false,
+        "maskTexture": "00000000-0000-0000-0000-000000000802",
+        "physicalFovy": true,
+        "fov": 60,
+        "fovUI": 60,
+        "cachedInputTexture": "00000000-0000-0000-0000-00000000004b",
+        "isAnimatorBound": false
+      },
+      {
+        "guid": {
+          "a": "4063042d-15fc-ec8d-bf80-0a1c11e2dd42",
+          "b": ""
+        },
+        "objGuid": "Guid(5497555980604598689, 5188269167757155236)",
+        "extraType": "Filter",
+        "name": "FilterV2",
+        "rttiType": "Filter",
+        "version": "0.5.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "inspectorUICtx": "{}"
+      }
+    ],
+    "effectNodeType": 2,
+    "dependencyData": []
+  }
+]
