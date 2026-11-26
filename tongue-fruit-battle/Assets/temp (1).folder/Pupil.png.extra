@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "47ead12f-f06d-4c2b-0abb-86cf4e42cd94",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "Pupil",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "assetPackageID": "7405483145459400721",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance760785776\\EHpackage\\7405483145459400721\\Sweet Girl\\Pupil.png",
+    "references": []
+  }
+]

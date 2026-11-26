@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "b8c73f9b-9bb4-066e-a452-81dc87e6758f",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Sweet Girl",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

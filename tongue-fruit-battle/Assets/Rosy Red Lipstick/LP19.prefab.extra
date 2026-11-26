@@ -1,0 +1,196 @@
+[
+  {
+    "guid": {
+      "a": "ed296ba7-c118-efe0-4ed1-372dedb522bf",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "LP19",
+    "version": "1.0.4",
+    "rttiType": "Prefab",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "relatedResourceGuids": [
+      "f97ac3c2-ddc7-04a9-c3f5-248a4c16fa56"
+    ],
+    "relatedPrefabResourceGuids": [],
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance14677157\\EHpackage\\7405492693503049729\\LP19.prefab",
+    "references": [
+      {
+        "guid": "f97ac3c2-ddc7-04a9-c3f5-248a4c16fa56",
+        "propertyName": "0"
+      }
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "43f4a6c2-2a1d-8095-7a60-ef07c1bf5d21",
+          "b": ""
+        },
+        "objGuid": "Guid(5146093969228751630, 6750021411548364701)",
+        "extraType": "Entity",
+        "name": "LP19",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "type": "none",
+        "createdEffectNodeKey": "effect_node_utility"
+      },
+      {
+        "guid": {
+          "a": "11b4924f-d1b3-2505-0da2-e4c0044918e4",
+          "b": ""
+        },
+        "objGuid": "Guid(5093454706361257181, 2977849421993012402)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "7dda2bdd-31c8-4ae2-9e4f-daf680353f00",
+          "b": ""
+        },
+        "objGuid": "Guid(4904549679944105919, 12325540415158202268)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "9c8060f8-3b82-c5e0-970a-f8bc466a9ddf",
+          "b": ""
+        },
+        "objGuid": "Guid(5458202214857330353, 17798216969747257730)",
+        "extraType": "Entity",
+        "name": "Lip Effect",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "createdEffectNodeKey": "effect_node_face_mask"
+      },
+      {
+        "guid": {
+          "a": "297c02f5-1942-f997-d5ca-6e07f26073ac",
+          "b": ""
+        },
+        "objGuid": "Guid(5248269973882331501, 14963332428950750122)",
+        "extraType": "MeshRenderer",
+        "name": "MeshRenderer",
+        "rttiType": "MeshRenderer",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "editable": true,
+        "visualization": false
+      },
+      {
+        "guid": {
+          "a": "e5f6526b-b96d-6ba9-e69b-b73f9a149b3c",
+          "b": ""
+        },
+        "objGuid": "Guid(4699822913676561964, 2634109358553369473)",
+        "extraType": "FaceMask",
+        "name": "Face Mask",
+        "rttiType": "EffectFaceMakeupFaceU",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "alphaNOPM": true,
+        "regionType": 3,
+        "makeupTexture": "f97ac3c2-ddc7-04a9-c3f5-248a4c16fa56",
+        "intensity": 0.800000011920929,
+        "blendMode": 1,
+        "opacityEnable": false,
+        "opacityTexture": "00000000-0000-0000-0000-0000000000d4",
+        "color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "maskTexture": "00000000-0000-0000-0000-0000000000af",
+        "opacityMaskTexture": "00000000-0000-0000-0000-0000000000fc"
+      }
+    ],
+    "effectNodeType": 3,
+    "dependencyData": [
+      {
+        "camData": {
+          "layerVisibleMask": "numbits:64; numblock:2; hexadecimal:0x0 1 ",
+          "zFar": 1000,
+          "zNear": 0.10000000149011612,
+          "clearColor": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "clearType": 2,
+          "fovy": 60,
+          "alwaysClear": true,
+          "type": 0,
+          "renderOrder": 1,
+          "orthoScale": 1,
+          "viewport": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "transformData": {
+          "localScale": [
+            1,
+            1,
+            1
+          ],
+          "localOrientation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "localPosition": [
+            0,
+            0,
+            40
+          ]
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "d601fd2b-3354-8acd-d8aa-cc2379050679",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Lighten 1",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

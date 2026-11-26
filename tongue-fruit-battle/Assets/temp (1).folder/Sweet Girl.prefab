@@ -1,0 +1,404 @@
+%YAML 1.1
+--- !Prefab &1
+name: !<str> ""
+guid: {a: 4676883184731862140, b: 6281545287504764341}
+entities:
+  - __class: Entity
+    name: !<str> Sweet Girl
+    guid: {a: 5236784374258129477, b: 8247536062617469604}
+    selfvisible: true
+    components:
+      - {localId: 44}
+    layer: 0
+  - __class: Entity
+    name: !<str> Face Mask
+    guid: {a: 5288524210221689825, b: 2691440951966868642}
+    selfvisible: true
+    components:
+      - {localId: 45}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5017249770759288225, b: 5829744118294025094}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000138--00000000-0000-0000-0000-000000000138.material}
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: false
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-0000000000e6}
+        castShadow: false
+      - __class: EffectFaceMakeupFaceU
+        name: !<str> ""
+        guid: {a: 5613749136730405718, b: 5674296741510064554}
+        enabled: true
+        type:
+          __class: EffectFaceMakeupType
+          value: FACEU_MASK
+        templateMesh: {localId: 1, path: model/4685849460334553399-7750139916149634986.mesh}
+        templateMaterials:
+          - {localId: 1, path: material/4801011064885841517-12775008430147332019.material}
+        dynamicRenderChain: false
+        faceIds: [0, 1, 2, 3, 4]
+        facemakeupEntityName: !<str> Face Mask
+        zPosition: 0
+        triggerLua: true
+        version: 1
+        sdkType: 2
+        useVideoTexture: false
+        useSegment: false
+        skipZeroOpacity: false
+        componentVersion: 3
+        maleOpacity: 1
+        femaleOpacity: 1
+        xoffset: 1
+        yoffset: 1
+    layer: 0
+  - __class: Entity
+    name: !<str> Face Mask
+    guid: {a: 5700131855449001696, b: 8358680422207168651}
+    selfvisible: true
+    components:
+      - {localId: 46}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4615089136282009926, b: 6432112439524597435}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000138--00000000-0000-0000-0000-000000000138.material}
+        sortingOrder: 1
+        autoSortingOrder: true
+        useFrustumCulling: false
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-0000000000e6}
+        castShadow: false
+      - __class: EffectFaceMakeupFaceU
+        name: !<str> ""
+        guid: {a: 4775018069122918112, b: 5556189185122010525}
+        enabled: true
+        type:
+          __class: EffectFaceMakeupType
+          value: FACEU_MASK
+        templateMesh: {localId: 1, path: model/5692309325821174494-14017469171738377622.mesh}
+        templateMaterials:
+          - {localId: 1, path: material/5456438127585268616-13024590402243288757.material}
+        dynamicRenderChain: false
+        faceIds: [0, 1, 2, 3, 4]
+        facemakeupEntityName: !<str> Face Mask
+        zPosition: 0
+        triggerLua: true
+        version: 1
+        sdkType: 2
+        useVideoTexture: false
+        useSegment: false
+        skipZeroOpacity: false
+        componentVersion: 3
+        maleOpacity: 1
+        femaleOpacity: 1
+        xoffset: 1
+        yoffset: 1
+    layer: 0
+  - __class: Entity
+    name: !<str> Eye Effect
+    guid: {a: 5663052853779266880, b: 17548201485989595044}
+    selfvisible: true
+    components:
+      - {localId: 47}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4799080049208163964, b: 11186513740376338622}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000126--00000000-0000-0000-0000-000000000126.material}
+        sortingOrder: 2
+        autoSortingOrder: true
+        useFrustumCulling: false
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-0000000000e7}
+        castShadow: false
+      - __class: EffectFaceMakeupFaceU
+        name: !<str> ""
+        guid: {a: 4990012834456365355, b: 8109253783129215657}
+        enabled: true
+        type:
+          __class: EffectFaceMakeupType
+          value: FACEU_EYEPART
+        templateMesh: {localId: 1, path: model/4861182934145262328-4879615792972249002.mesh}
+        templateMaterials:
+          - {localId: 1, path: material/4620060733287088397-13201199284113787316.material}
+        dynamicRenderChain: false
+        faceIds: [0, 1, 2, 3, 4]
+        facemakeupEntityName: !<str> Eye Effect
+        zPosition: 0
+        triggerLua: true
+        version: 1
+        sdkType: 2
+        useVideoTexture: false
+        useSegment: false
+        skipZeroOpacity: false
+        componentVersion: 3
+        maleOpacity: 1
+        femaleOpacity: 1
+        xoffset: 1
+        yoffset: 1
+    layer: 0
+  - __class: Entity
+    name: !<str> Eyelash Effect
+    guid: {a: 5126522592289112318, b: 11041586381918054302}
+    selfvisible: true
+    components:
+      - {localId: 48}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5497679239946311890, b: 7251607954808184978}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000126--00000000-0000-0000-0000-000000000126.material}
+        sortingOrder: 3
+        autoSortingOrder: true
+        useFrustumCulling: false
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-0000000000e8}
+        castShadow: false
+      - __class: EffectFaceMakeupFaceU
+        name: !<str> ""
+        guid: {a: 4646266405818773143, b: 6860433259414797210}
+        enabled: true
+        type:
+          __class: EffectFaceMakeupType
+          value: FACEU_JIEMAO
+        templateMesh: {localId: 1, path: model/4774765848973964947-16617077198570761862.mesh}
+        templateMaterials:
+          - {localId: 1, path: material/5336457652960868914-6436968872239043001.material}
+        dynamicRenderChain: false
+        faceIds: [0, 1, 2, 3, 4]
+        facemakeupEntityName: !<str> Eyelash Effect
+        zPosition: 0
+        triggerLua: true
+        version: 1
+        sdkType: 2
+        useVideoTexture: false
+        useSegment: false
+        skipZeroOpacity: false
+        componentVersion: 3
+        maleOpacity: 1
+        femaleOpacity: 1
+        xoffset: 1
+        yoffset: 1
+    layer: 0
+  - __class: Entity
+    name: !<str> Lip Effect
+    guid: {a: 5217730841588614920, b: 12174521247985641890}
+    selfvisible: true
+    components:
+      - {localId: 49}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 5187778516008063579, b: 6854438163459703473}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000127--00000000-0000-0000-0000-000000000127.material}
+        sortingOrder: 4
+        autoSortingOrder: true
+        useFrustumCulling: false
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-0000000000e9}
+        castShadow: false
+      - __class: EffectFaceMakeupFaceU
+        name: !<str> ""
+        guid: {a: 4789331340701626405, b: 6346469724124068252}
+        enabled: true
+        type:
+          __class: EffectFaceMakeupType
+          value: FACEU_LIPS_KEYPOINT
+        templateMesh: {localId: 1, path: model/4794338694029628527-18694315159715740.mesh}
+        templateMaterials:
+          - {localId: 1, path: material/4774099000318537225-18270578907281191082.material}
+        dynamicRenderChain: false
+        faceIds: [0, 1, 2, 3, 4]
+        facemakeupEntityName: !<str> Lip Effect
+        zPosition: 0
+        triggerLua: true
+        version: 1
+        sdkType: 2
+        useVideoTexture: false
+        useSegment: true
+        skipZeroOpacity: false
+        componentVersion: 3
+        maleOpacity: 1
+        femaleOpacity: 1
+        xoffset: 1
+        yoffset: 1
+    layer: 0
+  - __class: Entity
+    name: !<str> Eye Color
+    guid: {a: 4958440890852021084, b: 3959941256493388977}
+    selfvisible: true
+    components:
+      - {localId: 50}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4686833626232734406, b: 1663901859623193230}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-0000000000a9--00000000-0000-0000-0000-0000000000a9.material}
+        sortingOrder: 5
+        autoSortingOrder: true
+        useFrustumCulling: false
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-000000000060}
+        castShadow: false
+      - __class: DynamicComponent
+        name: !<str> EyeColor
+        guid: {a: 5603408531043269350, b: 17674894324077771396}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4879171289151988710, b: 1810079491255617458}
+          properties:
+            __class: Map
+            applyingScope: 0
+            blendMode: 0
+            color: {r: 0.42, g: 0.298, b: 0.22, a: 1}
+            eyeTexture: {localId: 1, path: 47ead12f-f06d-4c2b-0abb-86cf4e42cd94--47ead12f-f06d-4c2b-0abb-86cf4e42cd94.png}
+            faceIds:
+              - 0
+              - 1
+              - 2
+              - 3
+              - 4
+            faceIndexes:
+              - 0
+              - 1
+              - 2
+              - 3
+              - 4
+            intensity: 0.8
+            isOpacityEnabled: false
+            isReflectionEnabled: false
+            makeupTexture: {localId: 1, path: 47ead12f-f06d-4c2b-0abb-86cf4e42cd94--47ead12f-f06d-4c2b-0abb-86cf4e42cd94.png}
+            maskTexture: {localId: 1, path: 00000000-0000-0000-0000-0000000000f6--00000000-0000-0000-0000-0000000000f6.png}
+            maskType: 0
+            opacityTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000064--00000000-0000-0000-0000-000000000064.png}
+            opacityTextureEnable: false
+            reflectBlendMode: 3
+            reflectEnable: false
+            reflectIntensity: 0.8
+            reflectTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000065--00000000-0000-0000-0000-000000000065.png}
+            reflectionBlendMode: 3
+            reflectionIntensity: 0.8
+            reflectionTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000065--00000000-0000-0000-0000-000000000065.png}
+            useSegment: false
+            useSegmentation: false
+        enabled: true
+        className: !<str> EyeColor
+    layer: 0
+standaloneResources:
+  __class: Map
+--- !Transform &44
+name: !<str> ""
+guid: {a: 5117606498182604239, b: 16967767870389811889}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 45}
+  - {localId: 46}
+  - {localId: 47}
+  - {localId: 48}
+  - {localId: 49}
+  - {localId: 50}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &45
+name: !<str> ""
+guid: {a: 5583866462909255103, b: 3662388718228839303}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 44}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &46
+name: !<str> ""
+guid: {a: 5021571439731953681, b: 6743557345643093129}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 44}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &47
+name: !<str> ""
+guid: {a: 4857751422021519762, b: 1309458143091933851}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 44}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &48
+name: !<str> ""
+guid: {a: 5654183714339560588, b: 5302559353170432150}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 44}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &49
+name: !<str> ""
+guid: {a: 5116227339415059903, b: 9805323892356125340}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 44}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &50
+name: !<str> ""
+guid: {a: 5609721616647899533, b: 2497995026611713978}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 44}
+mobility:
+  __class: Mobility
+  value: Dynamic

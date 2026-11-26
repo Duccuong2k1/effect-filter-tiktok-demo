@@ -1,0 +1,19 @@
+[
+  {
+    "guid": {
+      "a": "37472369-0999-fd02-e775-7136c34038e4",
+      "b": ""
+    },
+    "extraType": "ResItemFolder",
+    "name": "Rosy Red Lipstick",
+    "version": "0.1.0",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "objGuid": "",
+    "references": []
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "guid": {
+      "a": "15617f87-ca10-4ae0-9074-f91f8a077372",
+      "b": ""
+    },
+    "extraType": "ResItemPrefab",
+    "name": "Lighten1_LUT",
+    "version": "1.0.4",
+    "rttiType": "Prefab",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "relatedResourceGuids": [
+      "eca9e68b-984f-bba0-f11c-6868332e27c5"
+    ],
+    "relatedPrefabResourceGuids": [],
+    "objGuid": "",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance14677157\\EHpackage\\7270242346720198657\\Lighten1_LUT.prefab",
+    "references": [
+      {
+        "guid": "eca9e68b-984f-bba0-f11c-6868332e27c5",
+        "propertyName": "0"
+      }
+    ],
+    "data": [
+      {
+        "guid": {
+          "a": "371d9523-aa27-f749-5ee2-960126075872",
+          "b": ""
+        },
+        "objGuid": "Guid(5009717412338595207, 11542517958195209907)",
+        "extraType": "Entity",
+        "name": "Lighten1_LUT",
+        "rttiType": "Entity",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "type": "none",
+        "createdEffectNodeKey": "rendergroup_filter"
+      },
+      {
+        "guid": {
+          "a": "86b5811c-6d64-7aaa-7736-94b4e5aeb1c2",
+          "b": ""
+        },
+        "objGuid": "Guid(5456005570186495587, 4509875639077626781)",
+        "extraType": "Transform",
+        "name": "Transform",
+        "rttiType": "Transform",
+        "version": "0.1.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true,
+        "eulerAngle": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "guid": {
+          "a": "faddb45f-6812-10c4-d0a3-4a27885a17fc",
+          "b": ""
+        },
+        "objGuid": "Guid(5101950229087087773, 6880573272408407692)",
+        "extraType": "Camera",
+        "name": "Camera",
+        "rttiType": "Camera",
+        "version": "0.2.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": false,
+        "editable": true,
+        "usage": "Common",
+        "maskTexture": {
+          "_copiedToProj": false,
+          "_guid": "00000000-0000-0000-0000-000000000802",
+          "_isVector": false,
+          "_isResItem": false
+        }
+      },
+      {
+        "guid": {
+          "a": "5db85459-a79f-ae32-828a-f33a4f306810",
+          "b": ""
+        },
+        "objGuid": "Guid(5725218638394896934, 18044385304816366991)",
+        "extraType": "Filter",
+        "name": "Filter",
+        "rttiType": "Filter",
+        "version": "0.5.0",
+        "isVisibleInInspector": true,
+        "hideInPanel": false,
+        "expanded": true,
+        "editable": true
+      }
+    ],
+    "effectNodeType": 2,
+    "dependencyData": []
+  }
+]

@@ -1,0 +1,80 @@
+%YAML 1.1
+--- !Prefab &1
+name: !<str> ""
+guid: {a: 4711094916217806951, b: 7894862405951631774}
+entities:
+  - __class: Entity
+    name: !<str> Lighten1_LUT
+    guid: {a: 5009717412338595207, b: 11542517958195209907}
+    selfvisible: true
+    components:
+      - {localId: 7}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 5101950229087087773, b: 6880573272408407692}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 1
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: SORT_ORDER_AND_RENDERQUEUES
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: NEVER
+      - __class: DynamicComponent
+        name: !<str> Filter
+        guid: {a: 5725218638394896934, b: 18044385304816366991}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5362356320255321898, b: 3066100884289624503}
+          properties:
+            __class: Map
+            _lutTexture: {localId: 1, path: eca9e68b-984f-bba0-f11c-6868332e27c5--eca9e68b-984f-bba0-f11c-6868332e27c5.png}
+            brightness: 0
+            colorCorrEnabled: false
+            contrast: 0
+            exposure: 0
+            intensity: 1
+            lutEnabled: true
+            material: {localId: 1, path: 00000000-0000-0000-0000-0000000000d3--00000000-0000-0000-0000-0000000000d3.material}
+            missingLut: false
+            saturation: 0
+            temperature: 0
+            tint: 0
+        enabled: true
+        className: !<str> Filter
+    layer: 0
+standaloneResources:
+  __class: Map
+--- !Transform &7
+name: !<str> ""
+guid: {a: 5456005570186495587, b: 4509875639077626781}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+mobility:
+  __class: Mobility
+  value: Dynamic

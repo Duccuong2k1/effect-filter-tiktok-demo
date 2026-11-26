@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "32a769d5-ac08-88c6-a854-a5289a975cd9",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "Eyelashes",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 1,
+    "wrapModeT": 1,
+    "wrapModeR": 1,
+    "premultiplyAlpha": false,
+    "objGuid": "",
+    "assetPackageID": "7405483145459400721",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance760785776\\EHpackage\\7405483145459400721\\Sweet Girl\\Eyelashes.png",
+    "references": []
+  }
+]

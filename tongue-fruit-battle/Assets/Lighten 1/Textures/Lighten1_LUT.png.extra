@@ -1,0 +1,33 @@
+[
+  {
+    "guid": {
+      "a": "eca9e68b-984f-bba0-f11c-6868332e27c5",
+      "b": ""
+    },
+    "extraType": "ResItemPNGImage",
+    "name": "Lighten1_LUT",
+    "version": "0.2.0",
+    "rttiType": "Texture",
+    "authorizationInfo": "",
+    "extendedInfo": {
+      "isVisibleInInspector": true,
+      "hideInPanel": false,
+      "expandInPanel": false
+    },
+    "compressionType": 0,
+    "compressQuality": 0,
+    "compressMaxResolution": 512,
+    "enableMipmap": false,
+    "filterMin": 1,
+    "filterMag": 1,
+    "filterMipmap": 0,
+    "wrapModeS": 0,
+    "wrapModeT": 0,
+    "wrapModeR": 0,
+    "premultiplyAlpha": true,
+    "objGuid": "",
+    "assetPackageID": "7270242346720198657",
+    "resourceFilePath": "C:\\Users\\admin\\AppData\\Local\\AIGEWeb\\Instances\\Instance14677157\\EHpackage\\7270242346720198657\\Textures\\Lighten1_LUT.png",
+    "references": []
+  }
+]

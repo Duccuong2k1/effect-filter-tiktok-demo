@@ -338,9 +338,1079 @@
       "visualConfirmed": true,
       "stale": false,
       "updated": "2026-11-23T07:42:43.547Z"
+    },
+    "bdd43aab-ef51-aef0-34ff-1b66d057d673": {
+      "source": "user",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "796818a4bb252c9e3e52abbd7099508f",
+          "width": 128,
+          "height": 256,
+          "aspect": 0.5,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.8495,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.0547,
+            "y": 0,
+            "w": 0.8906,
+            "h": 1
+          },
+          "transparentPaddingNorm": {
+            "left": 0.0547,
+            "right": 0.0547,
+            "top": 0,
+            "bottom": 0
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      },
+      "stale": false,
+      "updated": "2026-11-26T06:49:05.611Z",
+      "description": "Flat cartoon pink tongue pointing up: rounded tip at the top, dark pink outline, centre groove and a lighter shine stripe, transparent background.",
+      "userDescription": "Flat cartoon pink tongue pointing up: rounded tip at the top, dark pink outline, centre groove and a lighter shine stripe, transparent background.",
+      "visualConfirmed": true
+    },
+    "0a9e8194-7267-716c-d6ae-9c17f94bd298": {
+      "source": "library",
+      "description": "A sweet and youthful full makeup look inspired by the 'Sweet Girl' aesthetic. This effect features a soft, rosy-pink lip with a satin finish, warm peach and brown eyeshadow to gently define the eyes, and a natural coral blush on the cheeks. The look is completed with subtle contouring and two charming beauty marks, creating a fresh, innocent, and feminine style perfect for everyday wear.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7405483145459400721",
+        "title": "Sweet Girl",
+        "tags": [
+          "sweet",
+          "girl",
+          "sweetgirl",
+          "fullmakeup",
+          "natural",
+          "soft",
+          "subtle",
+          "daily",
+          "feminine",
+          "cute",
+          "youthful",
+          "fresh",
+          "warm",
+          "pink",
+          "rose",
+          "coral",
+          "peach",
+          "brown",
+          "lip",
+          "lips",
+          "lipstick",
+          "tint",
+          "satin",
+          "softmatte",
+          "cheek",
+          "cheeks",
+          "blush",
+          "eye",
+          "eyes",
+          "eyeshadow",
+          "brows",
+          "contour",
+          "beautymark",
+          "mole",
+          "kbeauty",
+          "spring",
+          "everyday"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-26T06:52:13.356Z",
+        "lastQuery": "sweet cute fresh"
+      },
+      "stale": false,
+      "updated": "2026-11-26T06:52:34.916Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "39769fc35a71572da6fb172a53cc3160",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 1,
+          "opaque": true,
+          "opaqueBBoxNorm": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "transparentPaddingNorm": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Grey soft-light contour map of the face: nose shading and lid creases."
+    },
+    "a85e1e7c-7ae5-91b1-6439-dd9e1d467995": {
+      "source": "library",
+      "description": "A sweet and youthful full makeup look inspired by the 'Sweet Girl' aesthetic. This effect features a soft, rosy-pink lip with a satin finish, warm peach and brown eyeshadow to gently define the eyes, and a natural coral blush on the cheeks. The look is completed with subtle contouring and two charming beauty marks, creating a fresh, innocent, and feminine style perfect for everyday wear.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7405483145459400721",
+        "title": "Sweet Girl",
+        "tags": [
+          "sweet",
+          "girl",
+          "sweetgirl",
+          "fullmakeup",
+          "natural",
+          "soft",
+          "subtle",
+          "daily",
+          "feminine",
+          "cute",
+          "youthful",
+          "fresh",
+          "warm",
+          "pink",
+          "rose",
+          "coral",
+          "peach",
+          "brown",
+          "lip",
+          "lips",
+          "lipstick",
+          "tint",
+          "satin",
+          "softmatte",
+          "cheek",
+          "cheeks",
+          "blush",
+          "eye",
+          "eyes",
+          "eyeshadow",
+          "brows",
+          "contour",
+          "beautymark",
+          "mole",
+          "kbeauty",
+          "spring",
+          "everyday"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-26T06:52:13.356Z",
+        "lastQuery": "sweet cute fresh"
+      },
+      "stale": false,
+      "updated": "2026-11-26T06:52:35.131Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "1f43f9253a1a6d044265d786bb35ab53",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.149,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.2556,
+            "y": 0.3139,
+            "w": 0.4889,
+            "h": 0.5111
+          },
+          "transparentPaddingNorm": {
+            "left": 0.2556,
+            "right": 0.2556,
+            "top": 0.3139,
+            "bottom": 0.175
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5694
+          },
+          "interiorHoleBBoxNorm": {
+            "x": 0.3528,
+            "y": 0.5861,
+            "w": 0.2944,
+            "h": 0.1639
+          },
+          "interiorHoleCoverage": 0.0313
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5694
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5694
+          }
+        },
+        "notes": [
+          "Interior transparent opening detected (see alpha.interiorHoleBBoxNorm) — e.g. a ring/hoop opening; place pass-through targets against this box, not the outer bbox."
+        ]
+      },
+      "userDescription": "Soft pink blush on the cheeks with a few tiny dark freckle dots and light brows."
+    },
+    "f2646576-8a51-5cfc-2c83-1c5dff4ede89": {
+      "source": "library",
+      "description": "A sweet and youthful full makeup look inspired by the 'Sweet Girl' aesthetic. This effect features a soft, rosy-pink lip with a satin finish, warm peach and brown eyeshadow to gently define the eyes, and a natural coral blush on the cheeks. The look is completed with subtle contouring and two charming beauty marks, creating a fresh, innocent, and feminine style perfect for everyday wear.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7405483145459400721",
+        "title": "Sweet Girl",
+        "tags": [
+          "sweet",
+          "girl",
+          "sweetgirl",
+          "fullmakeup",
+          "natural",
+          "soft",
+          "subtle",
+          "daily",
+          "feminine",
+          "cute",
+          "youthful",
+          "fresh",
+          "warm",
+          "pink",
+          "rose",
+          "coral",
+          "peach",
+          "brown",
+          "lip",
+          "lips",
+          "lipstick",
+          "tint",
+          "satin",
+          "softmatte",
+          "cheek",
+          "cheeks",
+          "blush",
+          "eye",
+          "eyes",
+          "eyeshadow",
+          "brows",
+          "contour",
+          "beautymark",
+          "mole",
+          "kbeauty",
+          "spring",
+          "everyday"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-26T06:52:13.356Z",
+        "lastQuery": "sweet cute fresh"
+      },
+      "stale": false,
+      "updated": "2026-11-26T06:52:35.400Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "74fdad9314d59f68df6f92f2aa86ef8b",
+          "width": 360,
+          "height": 180,
+          "aspect": 2,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.2299,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.0472,
+            "y": 0.3222,
+            "w": 0.9056,
+            "h": 0.4722
+          },
+          "transparentPaddingNorm": {
+            "left": 0.0472,
+            "right": 0.0472,
+            "top": 0.3222,
+            "bottom": 0.2056
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5583
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5583
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5583
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Soft rose eyeshadow with thin wing liner on both eyes."
+    },
+    "32a769d5-ac08-88c6-a854-a5289a975cd9": {
+      "source": "library",
+      "description": "A sweet and youthful full makeup look inspired by the 'Sweet Girl' aesthetic. This effect features a soft, rosy-pink lip with a satin finish, warm peach and brown eyeshadow to gently define the eyes, and a natural coral blush on the cheeks. The look is completed with subtle contouring and two charming beauty marks, creating a fresh, innocent, and feminine style perfect for everyday wear.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7405483145459400721",
+        "title": "Sweet Girl",
+        "tags": [
+          "sweet",
+          "girl",
+          "sweetgirl",
+          "fullmakeup",
+          "natural",
+          "soft",
+          "subtle",
+          "daily",
+          "feminine",
+          "cute",
+          "youthful",
+          "fresh",
+          "warm",
+          "pink",
+          "rose",
+          "coral",
+          "peach",
+          "brown",
+          "lip",
+          "lips",
+          "lipstick",
+          "tint",
+          "satin",
+          "softmatte",
+          "cheek",
+          "cheeks",
+          "blush",
+          "eye",
+          "eyes",
+          "eyeshadow",
+          "brows",
+          "contour",
+          "beautymark",
+          "mole",
+          "kbeauty",
+          "spring",
+          "everyday"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-26T06:52:13.356Z",
+        "lastQuery": "sweet cute fresh"
+      },
+      "stale": false,
+      "updated": "2026-11-26T06:52:35.693Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "bfae2d56580cb6f29ec2547311019ef6",
+          "width": 360,
+          "height": 180,
+          "aspect": 2,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.0355,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1083,
+            "y": 0.3056,
+            "w": 0.7833,
+            "h": 0.3833
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1083,
+            "right": 0.1083,
+            "top": 0.3056,
+            "bottom": 0.3111
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.4972
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.4972
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.4972
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Fine brown wispy lashes around both eyes."
+    },
+    "9503230d-cd30-16f7-1b3b-e7a39e3c6969": {
+      "source": "library",
+      "description": "A sweet and youthful full makeup look inspired by the 'Sweet Girl' aesthetic. This effect features a soft, rosy-pink lip with a satin finish, warm peach and brown eyeshadow to gently define the eyes, and a natural coral blush on the cheeks. The look is completed with subtle contouring and two charming beauty marks, creating a fresh, innocent, and feminine style perfect for everyday wear.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7405483145459400721",
+        "title": "Sweet Girl",
+        "tags": [
+          "sweet",
+          "girl",
+          "sweetgirl",
+          "fullmakeup",
+          "natural",
+          "soft",
+          "subtle",
+          "daily",
+          "feminine",
+          "cute",
+          "youthful",
+          "fresh",
+          "warm",
+          "pink",
+          "rose",
+          "coral",
+          "peach",
+          "brown",
+          "lip",
+          "lips",
+          "lipstick",
+          "tint",
+          "satin",
+          "softmatte",
+          "cheek",
+          "cheeks",
+          "blush",
+          "eye",
+          "eyes",
+          "eyeshadow",
+          "brows",
+          "contour",
+          "beautymark",
+          "mole",
+          "kbeauty",
+          "spring",
+          "everyday"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-26T06:52:13.356Z",
+        "lastQuery": "sweet cute fresh"
+      },
+      "stale": false,
+      "updated": "2026-11-26T06:52:35.928Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "f2faabf384f8e059063b357a6d18419a",
+          "width": 250,
+          "height": 125,
+          "aspect": 2,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.3719,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.152,
+            "y": 0.112,
+            "w": 0.696,
+            "h": 0.744
+          },
+          "transparentPaddingNorm": {
+            "left": 0.152,
+            "right": 0.152,
+            "top": 0.112,
+            "bottom": 0.144
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.484
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.484
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.484
+          }
+        },
+        "notes": []
+      },
+      "userDescription": "Soft glossy rose-pink lip texture."
+    },
+    "47ead12f-f06d-4c2b-0abb-86cf4e42cd94": {
+      "source": "library",
+      "description": "A sweet and youthful full makeup look inspired by the 'Sweet Girl' aesthetic. This effect features a soft, rosy-pink lip with a satin finish, warm peach and brown eyeshadow to gently define the eyes, and a natural coral blush on the cheeks. The look is completed with subtle contouring and two charming beauty marks, creating a fresh, innocent, and feminine style perfect for everyday wear.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7405483145459400721",
+        "title": "Sweet Girl",
+        "tags": [
+          "sweet",
+          "girl",
+          "sweetgirl",
+          "fullmakeup",
+          "natural",
+          "soft",
+          "subtle",
+          "daily",
+          "feminine",
+          "cute",
+          "youthful",
+          "fresh",
+          "warm",
+          "pink",
+          "rose",
+          "coral",
+          "peach",
+          "brown",
+          "lip",
+          "lips",
+          "lipstick",
+          "tint",
+          "satin",
+          "softmatte",
+          "cheek",
+          "cheeks",
+          "blush",
+          "eye",
+          "eyes",
+          "eyeshadow",
+          "brows",
+          "contour",
+          "beautymark",
+          "mole",
+          "kbeauty",
+          "spring",
+          "everyday"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-26T06:52:13.356Z",
+        "lastQuery": "sweet cute fresh"
+      },
+      "stale": false,
+      "updated": "2026-11-26T06:52:36.131Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "9fd955fafdd8e36e16b03dcad5a4ea93",
+          "width": 150,
+          "height": 150,
+          "aspect": 1,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.3669,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.14,
+            "y": 0.1867,
+            "w": 0.74,
+            "h": 0.6867
+          },
+          "transparentPaddingNorm": {
+            "left": 0.14,
+            "right": 0.12,
+            "top": 0.1867,
+            "bottom": 0.1267
+          },
+          "contentCenterNorm": {
+            "x": 0.51,
+            "y": 0.53
+          },
+          "interiorHoleBBoxNorm": {
+            "x": 0.2867,
+            "y": 0.3067,
+            "w": 0.2,
+            "h": 0.14
+          },
+          "interiorHoleCoverage": 0.0202
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.51,
+            "y": 0.53
+          },
+          "tapCenterNorm": {
+            "x": 0.51,
+            "y": 0.53
+          }
+        },
+        "notes": [
+          "Interior transparent opening detected (see alpha.interiorHoleBBoxNorm) — e.g. a ring/hoop opening; place pass-through targets against this box, not the outer bbox."
+        ]
+      },
+      "userDescription": "White pearl iris highlight texture."
+    },
+    "1427fb08-46c1-f3a4-cc8e-aa2f537b3042": {
+      "source": "library",
+      "description": "A sweet and youthful full makeup look inspired by the 'Sweet Girl' aesthetic. This effect features a soft, rosy-pink lip with a satin finish, warm peach and brown eyeshadow to gently define the eyes, and a natural coral blush on the cheeks. The look is completed with subtle contouring and two charming beauty marks, creating a fresh, innocent, and feminine style perfect for everyday wear.",
+      "visualConfirmed": false,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7405483145459400721",
+        "title": "Sweet Girl",
+        "tags": [
+          "sweet",
+          "girl",
+          "sweetgirl",
+          "fullmakeup",
+          "natural",
+          "soft",
+          "subtle",
+          "daily",
+          "feminine",
+          "cute",
+          "youthful",
+          "fresh",
+          "warm",
+          "pink",
+          "rose",
+          "coral",
+          "peach",
+          "brown",
+          "lip",
+          "lips",
+          "lipstick",
+          "tint",
+          "satin",
+          "softmatte",
+          "cheek",
+          "cheeks",
+          "blush",
+          "eye",
+          "eyes",
+          "eyeshadow",
+          "brows",
+          "contour",
+          "beautymark",
+          "mole",
+          "kbeauty",
+          "spring",
+          "everyday"
+        ],
+        "subCategory": [
+          "full_makeup"
+        ],
+        "searchedAt": "2026-11-26T06:52:13.356Z",
+        "lastQuery": "sweet cute fresh"
+      },
+      "stale": false,
+      "updated": "2026-11-26T06:52:28.451Z"
+    },
+    "f97ac3c2-ddc7-04a9-c3f5-248a4c16fa56": {
+      "source": "library",
+      "description": "An elegant rosy red lipstick effect with a classic satin finish. The warm, pigmented rosy-pink red shade creates a romantic and sophisticated lip look suitable for any occasion.",
+      "visualConfirmed": true,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7405492693503049729",
+        "title": "Rosy Red Lipstick",
+        "tags": [
+          "rosy",
+          "red",
+          "lipstick",
+          "rosyred",
+          "redlipstick",
+          "rose",
+          "pink",
+          "berry",
+          "brickred",
+          "warm",
+          "neutral",
+          "satin",
+          "cream",
+          "creamy",
+          "velvet",
+          "romantic",
+          "elegant",
+          "feminine",
+          "classy",
+          "chic",
+          "sophisticated",
+          "vintage",
+          "medium",
+          "bold",
+          "pigmented",
+          "lip",
+          "lips",
+          "liptint",
+          "datenight",
+          "everyday"
+        ],
+        "subCategory": [
+          "lipstick"
+        ],
+        "searchedAt": "2026-11-26T07:09:05.294Z",
+        "lastQuery": "rosy red lipstick"
+      },
+      "stale": false,
+      "updated": "2026-11-26T07:09:39.697Z",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "a0091eb65678f2eb03275372c317aaa4",
+          "width": 360,
+          "height": 180,
+          "aspect": 2,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.3608,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1444,
+            "y": 0.1222,
+            "w": 0.7028,
+            "h": 0.7444
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1444,
+            "right": 0.1528,
+            "top": 0.1222,
+            "bottom": 0.1333
+          },
+          "contentCenterNorm": {
+            "x": 0.4958,
+            "y": 0.4944
+          },
+          "interiorHoleBBoxNorm": {
+            "x": 0.2861,
+            "y": 0.3778,
+            "w": 0.3944,
+            "h": 0.0667
+          },
+          "interiorHoleCoverage": 0.0142
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.4958,
+            "y": 0.4944
+          },
+          "tapCenterNorm": {
+            "x": 0.4958,
+            "y": 0.4944
+          }
+        },
+        "notes": [
+          "Interior transparent opening detected (see alpha.interiorHoleBBoxNorm) — e.g. a ring/hoop opening; place pass-through targets against this box, not the outer bbox."
+        ]
+      },
+      "userDescription": "Soft glossy rosy red lip texture with a faint white highlight along the opening."
+    },
+    "ed296ba7-c118-efe0-4ed1-372dedb522bf": {
+      "source": "library",
+      "description": "An elegant rosy red lipstick effect with a classic satin finish. The warm, pigmented rosy-pink red shade creates a romantic and sophisticated lip look suitable for any occasion.",
+      "visualConfirmed": false,
+      "metadata": {
+        "sourceType": "asset_library_search",
+        "assetId": "7405492693503049729",
+        "title": "Rosy Red Lipstick",
+        "tags": [
+          "rosy",
+          "red",
+          "lipstick",
+          "rosyred",
+          "redlipstick",
+          "rose",
+          "pink",
+          "berry",
+          "brickred",
+          "warm",
+          "neutral",
+          "satin",
+          "cream",
+          "creamy",
+          "velvet",
+          "romantic",
+          "elegant",
+          "feminine",
+          "classy",
+          "chic",
+          "sophisticated",
+          "vintage",
+          "medium",
+          "bold",
+          "pigmented",
+          "lip",
+          "lips",
+          "liptint",
+          "datenight",
+          "everyday"
+        ],
+        "subCategory": [
+          "lipstick"
+        ],
+        "searchedAt": "2026-11-26T07:09:05.294Z",
+        "lastQuery": "rosy red lipstick"
+      },
+      "stale": false,
+      "updated": "2026-11-26T07:09:24.341Z"
+    },
+    "eca9e68b-984f-bba0-f11c-6868332e27c5": {
+      "source": "user",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "ef6cb99807fa6f5f426dfb7618051e9b",
+          "width": 360,
+          "height": 360,
+          "aspect": 1,
+          "hasAlpha": false,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 1,
+          "opaque": true,
+          "opaqueBBoxNorm": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "transparentPaddingNorm": {
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "bottom": 0
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "notes": []
+      },
+      "stale": false,
+      "updated": "2026-11-26T07:09:40.083Z",
+      "description": "Colour lookup table grid (LUT) that brightens the frame with a clean, airy look.",
+      "userDescription": "Colour lookup table grid (LUT) that brightens the frame with a clean, airy look.",
+      "visualConfirmed": true
+    },
+    "2a717c6a-2841-58ee-03e0-3d78177af25f": {
+      "source": "user",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "8da2b81943accf7603fa9d63fe7b1d33",
+          "width": 180,
+          "height": 360,
+          "aspect": 0.5,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.6387,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1444,
+            "y": 0.0056,
+            "w": 0.7111,
+            "h": 0.9944
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1444,
+            "right": 0.1444,
+            "top": 0.0056,
+            "bottom": 0
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5028
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5028
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5028
+          }
+        },
+        "notes": []
+      },
+      "stale": false,
+      "updated": "2026-11-26T07:14:28.925Z"
+    },
+    "ad0db67a-a97c-50d1-f083-f5a404c7dda2": {
+      "source": "user",
+      "visual": {
+        "source": "texture_thumbnail",
+        "image": {
+          "mimeType": "image/png",
+          "md5": "9ac277f23d48571adef1f466d34737fe",
+          "width": 180,
+          "height": 360,
+          "aspect": 0.5,
+          "hasAlpha": true,
+          "format": "png"
+        },
+        "alpha": {
+          "alphaCoverage": 0.6387,
+          "opaque": false,
+          "opaqueBBoxNorm": {
+            "x": 0.1444,
+            "y": 0.0056,
+            "w": 0.7111,
+            "h": 0.9944
+          },
+          "transparentPaddingNorm": {
+            "left": 0.1444,
+            "right": 0.1444,
+            "top": 0.0056,
+            "bottom": 0
+          },
+          "contentCenterNorm": {
+            "x": 0.5,
+            "y": 0.5028
+          }
+        },
+        "anchors": {
+          "frameCenterNorm": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "visualCenterNorm": {
+            "x": 0.5,
+            "y": 0.5028
+          },
+          "tapCenterNorm": {
+            "x": 0.5,
+            "y": 0.5028
+          }
+        },
+        "notes": []
+      },
+      "stale": false,
+      "updated": "2026-11-26T07:15:13.245Z",
+      "description": "Glossy cartoon pink tongue pointing up: rounded tip, dark outline, centre groove, white shine streaks and faint papillae dots; the bottom edge fades out to blend into the mouth.",
+      "userDescription": "Glossy cartoon pink tongue pointing up: rounded tip, dark outline, centre groove, white shine streaks and faint papillae dots; the bottom edge fades out to blend into the mouth.",
+      "visualConfirmed": true
     }
   },
-  "lastAiWriteAt": "2026-11-23T08:05:12.950Z",
+  "lastAiWriteAt": "2026-11-26T07:16:38.707Z",
   "shortIdMap": {
     "mappings": [
       {
@@ -752,12 +1822,532 @@
         "guid": "00000000-0000-0000-0000-00000000006b",
         "shortId": "r18",
         "type": "resource"
+      },
+      {
+        "guid": "bdd43aab-ef51-aef0-34ff-1b66d057d673",
+        "shortId": "r19",
+        "type": "resource"
+      },
+      {
+        "guid": "5fcaef4f-fc89-1f54-94ef-ee7a45246428",
+        "shortId": "s24",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "6b5d4147-3db4-6873-1464-de65ddf51f26",
+        "shortId": "c42",
+        "type": "component"
+      },
+      {
+        "guid": "79df4809-1199-8e19-ba5c-49a3c27f3e4a",
+        "shortId": "c43",
+        "type": "component"
+      },
+      {
+        "guid": "fab4ea51-0828-fe50-6923-a150734f7112",
+        "shortId": "s25",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "7b5d3f42-e4f5-b40b-e05c-b35670add692",
+        "shortId": "c44",
+        "type": "component"
+      },
+      {
+        "guid": "7e2d79d3-4655-d113-4e1e-f60f0f1bf7a6",
+        "shortId": "c45",
+        "type": "component"
+      },
+      {
+        "guid": "90a56f6f-6f9c-08a8-0692-977ab61ce73c",
+        "shortId": "s26",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "0f0cc421-4eb1-d1c3-c5ce-735de33e8c23",
+        "shortId": "c46",
+        "type": "component"
+      },
+      {
+        "guid": "0bcc7a6c-c572-e9e9-50d2-31a82b2ffe86",
+        "shortId": "s27",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "3a89323c-6a17-8f91-681f-5b970652f726",
+        "shortId": "c47",
+        "type": "component"
+      },
+      {
+        "guid": "cba77019-0308-3884-14b2-a2a23b7c6be2",
+        "shortId": "c48",
+        "type": "component"
+      },
+      {
+        "guid": "6778c88b-4250-9992-ed4b-d8f3a8343e4c",
+        "shortId": "c49",
+        "type": "component"
+      },
+      {
+        "guid": "6943c9f4-76fe-da4e-7155-2b37ce07fe32",
+        "shortId": "s28",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "37a6a119-1088-c58c-9b6d-657406616b3c",
+        "shortId": "c50",
+        "type": "component"
+      },
+      {
+        "guid": "1df495ea-59f5-3775-a25a-106556cc1459",
+        "shortId": "c51",
+        "type": "component"
+      },
+      {
+        "guid": "b7589a07-beca-c35c-6867-62208beed5ad",
+        "shortId": "c52",
+        "type": "component"
+      },
+      {
+        "guid": "731c5ca8-ac67-013f-ceba-81eceb33925d",
+        "shortId": "s29",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "d171956d-2d1e-8752-aadc-e445ff46652d",
+        "shortId": "c53",
+        "type": "component"
+      },
+      {
+        "guid": "4faa0046-b3d7-3915-e4bb-42e8dbacfe01",
+        "shortId": "c54",
+        "type": "component"
+      },
+      {
+        "guid": "956ac8b7-cf20-d0aa-c4ee-03ebf8a43003",
+        "shortId": "c55",
+        "type": "component"
+      },
+      {
+        "guid": "de1dc983-bfe3-0845-e55f-19ce186e278d",
+        "shortId": "s30",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "f990baee-2533-b6db-6840-4d9e398f9256",
+        "shortId": "c56",
+        "type": "component"
+      },
+      {
+        "guid": "2fabe345-c334-6701-fd31-b62cb75fca10",
+        "shortId": "c57",
+        "type": "component"
+      },
+      {
+        "guid": "d2e9d885-34b8-97e4-82ca-5dbbf4c24557",
+        "shortId": "c58",
+        "type": "component"
+      },
+      {
+        "guid": "02abb260-2379-20f3-e6c1-d24b7dd5ee20",
+        "shortId": "s31",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "6261e2c0-dfc7-c469-cef2-caa4360c343d",
+        "shortId": "c59",
+        "type": "component"
+      },
+      {
+        "guid": "9f0ada17-ea70-f900-bdb4-0f2e615913a9",
+        "shortId": "c60",
+        "type": "component"
+      },
+      {
+        "guid": "3516c858-686f-894c-0741-0f009b68acad",
+        "shortId": "c61",
+        "type": "component"
+      },
+      {
+        "guid": "768b77b3-09f0-3c3d-e202-125d2e8f03d7",
+        "shortId": "s32",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "387787a3-060f-9ad7-8978-fa66c23eb013",
+        "shortId": "c62",
+        "type": "component"
+      },
+      {
+        "guid": "508bad58-b939-5768-a999-f5c70200344a",
+        "shortId": "c63",
+        "type": "component"
+      },
+      {
+        "guid": "27291bd5-ab8f-c118-5e81-ca05e4f5a1b0",
+        "shortId": "c64",
+        "type": "component"
+      },
+      {
+        "guid": "0a9e8194-7267-716c-d6ae-9c17f94bd298",
+        "shortId": "r20",
+        "type": "resource"
+      },
+      {
+        "guid": "a85e1e7c-7ae5-91b1-6439-dd9e1d467995",
+        "shortId": "r21",
+        "type": "resource"
+      },
+      {
+        "guid": "f2646576-8a51-5cfc-2c83-1c5dff4ede89",
+        "shortId": "r22",
+        "type": "resource"
+      },
+      {
+        "guid": "32a769d5-ac08-88c6-a854-a5289a975cd9",
+        "shortId": "r23",
+        "type": "resource"
+      },
+      {
+        "guid": "9503230d-cd30-16f7-1b3b-e7a39e3c6969",
+        "shortId": "r24",
+        "type": "resource"
+      },
+      {
+        "guid": "47ead12f-f06d-4c2b-0abb-86cf4e42cd94",
+        "shortId": "r25",
+        "type": "resource"
+      },
+      {
+        "guid": "1427fb08-46c1-f3a4-cc8e-aa2f537b3042",
+        "shortId": "r26",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000e6",
+        "shortId": "r27",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000138",
+        "shortId": "r28",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-00000000001e",
+        "shortId": "r29",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000ed",
+        "shortId": "r30",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000e7",
+        "shortId": "r31",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000126",
+        "shortId": "r32",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000ef",
+        "shortId": "r33",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000e8",
+        "shortId": "r34",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000d1",
+        "shortId": "r35",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000e9",
+        "shortId": "r36",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000127",
+        "shortId": "r37",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000d4",
+        "shortId": "r38",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000060",
+        "shortId": "r39",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000a9",
+        "shortId": "r40",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-0000000000f6",
+        "shortId": "r41",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000064",
+        "shortId": "r42",
+        "type": "resource"
+      },
+      {
+        "guid": "00000000-0000-0000-0000-000000000065",
+        "shortId": "r43",
+        "type": "resource"
+      },
+      {
+        "guid": "870e1925-5109-91aa-927f-ce03d5230bbe",
+        "shortId": "s33",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "8eb51558-7a4c-38c2-bc39-f210b0d22665",
+        "shortId": "c65",
+        "type": "component"
+      },
+      {
+        "guid": "cea3de24-9d94-daa9-4652-6285475a8ed6",
+        "shortId": "s34",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "b0e0f4a3-a3d4-9df7-280c-82fcc00ba4dc",
+        "shortId": "c66",
+        "type": "component"
+      },
+      {
+        "guid": "d352b630-4828-f055-31f0-b87930c2e716",
+        "shortId": "c67",
+        "type": "component"
+      },
+      {
+        "guid": "77d83cf4-f5fc-068b-0afe-eb7fe8b63533",
+        "shortId": "c68",
+        "type": "component"
+      },
+      {
+        "guid": "f7b29eef-2d0d-b8f1-ea3c-adddb0cfe635",
+        "shortId": "s35",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "02fe458f-f67c-9532-e6bd-33a1511a026b",
+        "shortId": "c69",
+        "type": "component"
+      },
+      {
+        "guid": "7ed16790-0c51-75d6-3109-d9751ba93aee",
+        "shortId": "c70",
+        "type": "component"
+      },
+      {
+        "guid": "b3809e25-2c23-7805-a51a-7110c7e797b7",
+        "shortId": "c71",
+        "type": "component"
+      },
+      {
+        "guid": "62d30346-ec12-5f6c-9553-b2062bf8e088",
+        "shortId": "s36",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "68705731-4775-d31a-98eb-8255d9cd3cb8",
+        "shortId": "c72",
+        "type": "component"
+      },
+      {
+        "guid": "a6b8d965-06df-8fbb-ad0f-07409603a756",
+        "shortId": "c73",
+        "type": "component"
+      },
+      {
+        "guid": "ad6b0586-3488-02fc-642d-e642c59b6a60",
+        "shortId": "c74",
+        "type": "component"
+      },
+      {
+        "guid": "3e1ce827-f9f9-68cc-5e24-48863985cc3d",
+        "shortId": "s37",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "f420204d-7447-fce4-244c-70ade2867617",
+        "shortId": "c75",
+        "type": "component"
+      },
+      {
+        "guid": "9ee4f64c-9367-1251-ad25-4d100d6a4f79",
+        "shortId": "c76",
+        "type": "component"
+      },
+      {
+        "guid": "2530a89c-cb9c-5dd1-7c51-ef1ec1f9fb3e",
+        "shortId": "c77",
+        "type": "component"
+      },
+      {
+        "guid": "cc73c56c-13f6-07c7-5bae-193be365b2e8",
+        "shortId": "s38",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "6a18bb16-c8ed-e873-605d-571d90658587",
+        "shortId": "c78",
+        "type": "component"
+      },
+      {
+        "guid": "bd5b7805-4037-a734-cff9-8d0b457db2bf",
+        "shortId": "c79",
+        "type": "component"
+      },
+      {
+        "guid": "c9050ce2-aec6-d884-833f-529f718aab4d",
+        "shortId": "c80",
+        "type": "component"
+      },
+      {
+        "guid": "03b6216b-6b87-94fa-95b6-9e4272754904",
+        "shortId": "s39",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "54289d91-b2ee-c4d2-279e-595cfe9191d6",
+        "shortId": "c81",
+        "type": "component"
+      },
+      {
+        "guid": "9a3a3e55-70d1-4ba9-b2a4-39ecf909b82b",
+        "shortId": "c82",
+        "type": "component"
+      },
+      {
+        "guid": "3ca71bce-29b8-bcb9-f293-2efc7937c384",
+        "shortId": "c83",
+        "type": "component"
+      },
+      {
+        "guid": "fed0a1e1-94f8-db06-7463-f79f45f05458",
+        "shortId": "s40",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "4975dad3-bd96-9475-4610-05b7b9bbe19a",
+        "shortId": "c84",
+        "type": "component"
+      },
+      {
+        "guid": "ff2f964e-ab50-98ea-0822-b9d089a78700",
+        "shortId": "c85",
+        "type": "component"
+      },
+      {
+        "guid": "e60308fe-4a9c-64bb-3223-89934058e9e8",
+        "shortId": "r44",
+        "type": "resource"
+      },
+      {
+        "guid": "65264994-8f8c-bba8-c997-44eb152c60d5",
+        "shortId": "s41",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "8ea5f28d-e83b-d261-2545-e67a28e3e0fa",
+        "shortId": "c86",
+        "type": "component"
+      },
+      {
+        "guid": "e724fcb2-0f83-2899-ddcf-d3d597d85a1f",
+        "shortId": "s42",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "478dddfb-5f1d-c352-dca2-2b22a8ddeb51",
+        "shortId": "c87",
+        "type": "component"
+      },
+      {
+        "guid": "458c748b-fe05-495f-fe06-109aa6846574",
+        "shortId": "c88",
+        "type": "component"
+      },
+      {
+        "guid": "46c48e69-05d2-2f38-d21a-027212cbe270",
+        "shortId": "c89",
+        "type": "component"
+      },
+      {
+        "guid": "f97ac3c2-ddc7-04a9-c3f5-248a4c16fa56",
+        "shortId": "r45",
+        "type": "resource"
+      },
+      {
+        "guid": "ed296ba7-c118-efe0-4ed1-372dedb522bf",
+        "shortId": "r46",
+        "type": "resource"
+      },
+      {
+        "guid": "ecdc4310-beac-a689-cd20-be3b9a36817a",
+        "shortId": "s43",
+        "type": "sceneObject"
+      },
+      {
+        "guid": "24836ded-17ba-9e6b-4ed8-dfe07f0397e7",
+        "shortId": "c90",
+        "type": "component"
+      },
+      {
+        "guid": "f311ae11-ed20-2136-4395-070efc9f273a",
+        "shortId": "c91",
+        "type": "component"
+      },
+      {
+        "guid": "ec7d8a77-f95d-2c90-676c-c49a82ff19e8",
+        "shortId": "c92",
+        "type": "component"
+      },
+      {
+        "guid": "eca9e68b-984f-bba0-f11c-6868332e27c5",
+        "shortId": "r47",
+        "type": "resource"
+      },
+      {
+        "guid": "15617f87-ca10-4ae0-9074-f91f8a077372",
+        "shortId": "r48",
+        "type": "resource"
+      },
+      {
+        "guid": "e06a42ec-421d-af30-1e62-4d48058b69fa",
+        "shortId": "r49",
+        "type": "resource"
+      },
+      {
+        "guid": "2a717c6a-2841-58ee-03e0-3d78177af25f",
+        "shortId": "r50",
+        "type": "resource"
+      },
+      {
+        "guid": "ad0db67a-a97c-50d1-f083-f5a404c7dda2",
+        "shortId": "r51",
+        "type": "resource"
       }
     ],
     "counters": {
-      "sceneObject": 23,
-      "component": 41,
-      "resource": 18
+      "sceneObject": 43,
+      "component": 92,
+      "resource": 51
     }
   },
   "searchedAssets": {
@@ -2628,6 +4218,953 @@
       ],
       "searchedAt": "2026-11-23T07:39:25.145Z",
       "lastQuery": "fruit"
+    },
+    "7405490990514962433": {
+      "title": "Creamy Peach Plush",
+      "description": "A creamy peach plush blush effect featuring a soft, natural satin finish. The warm peachy-coral tone gives the cheeks a fresh and youthful flush, creating a healthy, sunkissed glow perfect for an everyday look.",
+      "tags": [
+        "creamy",
+        "peach",
+        "plush",
+        "peachblush",
+        "creamyblush",
+        "blush",
+        "orange",
+        "coral",
+        "pink",
+        "warm",
+        "cream",
+        "satin",
+        "natural",
+        "dewy",
+        "soft",
+        "subtle",
+        "youthful",
+        "fresh",
+        "healthy",
+        "cheek",
+        "cheeks",
+        "glow",
+        "luminous",
+        "sunkissed",
+        "everyday",
+        "cute",
+        "flushed"
+      ],
+      "subCategory": [
+        "blush"
+      ],
+      "searchedAt": "2026-11-26T06:52:11.341Z",
+      "lastQuery": "peach blush natural glow"
+    },
+    "7405491067119730689": {
+      "title": "Coral",
+      "description": "A natural coral blush effect that adds a healthy, warm glow to the cheeks. The soft, peach-coral shade has a luminous satin finish, creating a fresh and youthful sun-kissed look perfect for everyday wear.",
+      "tags": [
+        "coral",
+        "blush",
+        "pink",
+        "orange",
+        "peach",
+        "warm",
+        "satin",
+        "luminous",
+        "dewy",
+        "natural",
+        "soft",
+        "healthy",
+        "fresh",
+        "cheek",
+        "cheeks",
+        "glow",
+        "radiant",
+        "medium",
+        "sunkissed",
+        "youthful",
+        "everyday",
+        "daytime",
+        "summer"
+      ],
+      "subCategory": [
+        "blush"
+      ],
+      "searchedAt": "2026-11-26T06:52:11.341Z",
+      "lastQuery": "peach blush natural glow"
+    },
+    "7405495089058807809": {
+      "title": "Natural Blush and Contour",
+      "description": "A natural blush and contour effect featuring a soft rosy nude blush and a light, neutral brown contour. The subtle matte application gently sculpts the cheekbones and adds a fresh, healthy flush for a polished everyday look.",
+      "tags": [
+        "natural",
+        "blush",
+        "contour",
+        "naturalblush",
+        "naturalcontour",
+        "pink",
+        "rose",
+        "nude",
+        "brown",
+        "taupe",
+        "warm",
+        "neutral",
+        "matte",
+        "satin",
+        "soft",
+        "subtle",
+        "light",
+        "sheer",
+        "clean",
+        "everyday",
+        "nomakeupmakeup",
+        "facesculpting",
+        "defining",
+        "sculpted",
+        "cheek",
+        "cheeks",
+        "cheekbones",
+        "fresh",
+        "healthy"
+      ],
+      "subCategory": [
+        "blush"
+      ],
+      "searchedAt": "2026-11-26T06:52:11.341Z",
+      "lastQuery": "peach blush natural glow"
+    },
+    "7405491024476241937": {
+      "title": "Peachy",
+      "description": "A peachy blush effect with a soft matte finish. The warm, rosy-peach color is applied to the cheeks for a fresh, youthful, and naturally flushed look, reminiscent of a summer sun-kissed glow.",
+      "tags": [
+        "peachy",
+        "blush",
+        "peach",
+        "pink",
+        "coral",
+        "orange",
+        "rose",
+        "warm",
+        "matte",
+        "soft",
+        "powder",
+        "cream",
+        "cheek",
+        "cheeks",
+        "natural",
+        "healthy",
+        "youthful",
+        "cute",
+        "fresh",
+        "flushed",
+        "sunkissed",
+        "medium",
+        "bold",
+        "girly",
+        "summer",
+        "daytime"
+      ],
+      "subCategory": [
+        "blush"
+      ],
+      "searchedAt": "2026-11-26T06:52:11.341Z",
+      "lastQuery": "peach blush natural glow"
+    },
+    "7405490998500917249": {
+      "title": "Shy",
+      "description": "A shy blush effect designed to mimic a natural flush. It features a warm terracotta-peach shade swept across the cheeks and the bridge of the nose. The soft, diffused matte finish creates a cute, youthful, and sun-kissed look.",
+      "tags": [
+        "shy",
+        "blush",
+        "blusher",
+        "cheek",
+        "cheeks",
+        "nose",
+        "blushing",
+        "flushed",
+        "terracotta",
+        "peach",
+        "red",
+        "brown",
+        "warm",
+        "matte",
+        "satin",
+        "soft",
+        "natural",
+        "cute",
+        "youthful",
+        "healthy",
+        "sunkissed",
+        "sunburnt",
+        "diffused",
+        "medium",
+        "everyday"
+      ],
+      "subCategory": [
+        "blush"
+      ],
+      "searchedAt": "2026-11-26T06:52:11.341Z",
+      "lastQuery": "peach blush natural glow"
+    },
+    "7405492642080882705": {
+      "title": "Peach Sorbet Lipstick",
+      "description": "A fresh and vibrant Peach Sorbet lipstick effect. This look features a warm, creamy coral-pink shade with a soft satin finish, perfect for a sweet, youthful daytime style.",
+      "tags": [
+        "peach",
+        "sorbet",
+        "lipstick",
+        "peachsorbet",
+        "peachlipstick",
+        "coral",
+        "pink",
+        "orange",
+        "warm",
+        "satin",
+        "cream",
+        "creamy",
+        "fresh",
+        "cute",
+        "youthful",
+        "vibrant",
+        "sweet",
+        "lip",
+        "lips",
+        "lipcolor",
+        "medium",
+        "pigmented",
+        "summer",
+        "spring",
+        "daytime",
+        "fruity",
+        "natural"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-26T06:52:13.356Z",
+      "lastQuery": "sweet cute fresh"
+    },
+    "7405483153449549841": {
+      "title": "Sugar",
+      "description": "A sweet and youthful 'Sugar' makeup effect featuring natural-looking faux freckles across the nose and cheeks. The look is completed with a soft pink berry lip tint and a warm peachy blush for a fresh, sunkissed finish.",
+      "tags": [
+        "sugar",
+        "freckles",
+        "fauxfreckles",
+        "cute",
+        "sweet",
+        "natural",
+        "youthful",
+        "sunkissed",
+        "pink",
+        "berry",
+        "brown",
+        "peach",
+        "warm",
+        "soft",
+        "sheer",
+        "fullmakeup",
+        "blush",
+        "liptint",
+        "bronzer",
+        "cheek",
+        "nose",
+        "lips",
+        "everyday",
+        "summer",
+        "fresh",
+        "egirl",
+        "trendy"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-26T06:52:13.356Z",
+      "lastQuery": "sweet cute fresh"
+    },
+    "7405495686055067664": {
+      "title": "Cute Natural Lashes",
+      "description": "A cute and natural lash effect featuring long, defined upper lashes with a winged flare. The look is distinguished by its manga-style, 'twiggy' lower lashes, creating a sweet, doll-like appearance. Complemented by soft, neutral brown eyeshadow, this style is perfect for an innocent and youthful anime-inspired look.",
+      "tags": [
+        "cute",
+        "natural",
+        "lashes",
+        "cutelashes",
+        "naturallashes",
+        "eyelashes",
+        "mascara",
+        "falselashes",
+        "eyeliner",
+        "eyeshadow",
+        "eye",
+        "eyes",
+        "lash",
+        "lashline",
+        "manga",
+        "anime",
+        "twiggy",
+        "doll",
+        "dolly",
+        "douyin",
+        "manhua",
+        "black",
+        "brown",
+        "nude",
+        "winged",
+        "cateye",
+        "separated",
+        "defined",
+        "youthful",
+        "innocent",
+        "sweet",
+        "girly",
+        "kbeauty",
+        "soft",
+        "lowerlash"
+      ],
+      "subCategory": [
+        "eyelashes"
+      ],
+      "searchedAt": "2026-11-26T06:52:13.356Z",
+      "lastQuery": "sweet cute fresh"
+    },
+    "7441528212292861969": {
+      "title": "Cute Deer",
+      "description": "An adorable cute deer makeup effect that transforms you into a whimsical forest creature. This character look features warm bronze eyeshadow, sparkly gold and white freckles across the cheeks and nose, a soft nude lip, and cute brown antlers.",
+      "tags": [
+        "cute",
+        "deer",
+        "animal",
+        "fawn",
+        "reindeer",
+        "fullmakeup",
+        "costume",
+        "character",
+        "fantasy",
+        "whimsical",
+        "brown",
+        "bronze",
+        "peach",
+        "gold",
+        "white",
+        "nude",
+        "warm",
+        "shimmer",
+        "glitter",
+        "sparkle",
+        "adorable",
+        "sweet",
+        "soft",
+        "medium",
+        "eyeshadow",
+        "blush",
+        "freckles",
+        "lipstick",
+        "antlers",
+        "facepaint",
+        "eyes",
+        "cheeks",
+        "nose",
+        "lips",
+        "animalmakeup",
+        "costumemakeup",
+        "glitterfreckles",
+        "halloween",
+        "christmas",
+        "winter",
+        "forest",
+        "party",
+        "fairytale"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-26T06:52:13.356Z",
+      "lastQuery": "sweet cute fresh"
+    },
+    "7484186690257698832": {
+      "title": "Moonlight Lip",
+      "description": "A moonlight lip effect featuring a soft, cool-toned nude pink shade with a luminous, glossy shimmer. The subtle, ethereal glow creates a delicate and dreamy natural look, enhancing the lips with a touch of hydrating shine.",
+      "tags": [
+        "moonlight",
+        "lip",
+        "moonlightlip",
+        "nude",
+        "pink",
+        "mauve",
+        "cool",
+        "shimmer",
+        "luminous",
+        "glossy",
+        "glow",
+        "satin",
+        "hydrating",
+        "natural",
+        "soft",
+        "subtle",
+        "ethereal",
+        "romantic",
+        "delicate",
+        "dreamy",
+        "sheer",
+        "light",
+        "lipstick",
+        "lipgloss",
+        "lips",
+        "mlbb",
+        "shiny",
+        "juicy",
+        "fairy",
+        "angelic"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-26T06:52:15.594Z",
+      "lastQuery": "glossy lips pink"
+    },
+    "7405492633230901249": {
+      "title": "Sugary Pink Lipstick",
+      "description": "A sweet and elegant 'Sugary Pink Lipstick' effect. This look features a medium-toned rose-pink shade with a soft satin finish, creating a feminine and sophisticated lip that is perfect for everyday wear.",
+      "tags": [
+        "sugary",
+        "pink",
+        "lipstick",
+        "sugarypink",
+        "pinklipstick",
+        "rose",
+        "mauve",
+        "berry",
+        "cool",
+        "neutral",
+        "satin",
+        "cream",
+        "semimatte",
+        "medium",
+        "pigmented",
+        "soft",
+        "sweet",
+        "cute",
+        "feminine",
+        "elegant",
+        "everyday",
+        "lip",
+        "lips",
+        "girly",
+        "youthful",
+        "kbeauty"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-26T06:52:15.594Z",
+      "lastQuery": "glossy lips pink"
+    },
+    "7405492650649845777": {
+      "title": "Pink Blossom Lipstick",
+      "description": "A Pink Blossom Lipstick effect with a creamy satin finish. The fresh, medium-pink shade has a natural, wearable quality, creating a soft and feminine look perfect for daytime or a spring-inspired style.",
+      "tags": [
+        "pink",
+        "blossom",
+        "lipstick",
+        "pinkblossom",
+        "pinklipstick",
+        "rose",
+        "coral",
+        "neutral",
+        "warm",
+        "satin",
+        "cream",
+        "natural",
+        "soft",
+        "medium",
+        "feminine",
+        "romantic",
+        "cute",
+        "fresh",
+        "spring",
+        "daytime",
+        "everyday",
+        "wearable",
+        "lip",
+        "lips",
+        "mlbb"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-26T06:52:15.594Z",
+      "lastQuery": "glossy lips pink"
+    },
+    "7408786072898945040": {
+      "title": "Shine",
+      "description": "A glossy lipstick effect that provides a high-shine finish. The warm, terracotta brownish-red color gives lips a fresh, healthy, and juicy look, perfect for an everyday polished style.",
+      "tags": [
+        "shine",
+        "glossy",
+        "shiny",
+        "highshine",
+        "luminous",
+        "wetlook",
+        "juicy",
+        "lip",
+        "lips",
+        "lipstick",
+        "lipgloss",
+        "terracotta",
+        "brickred",
+        "brownishred",
+        "warmred",
+        "red",
+        "warm",
+        "natural",
+        "fresh",
+        "healthy",
+        "everyday",
+        "polished",
+        "youthful",
+        "naturalglam",
+        "medium"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-26T06:52:15.594Z",
+      "lastQuery": "glossy lips pink"
+    },
+    "7405494429886185489": {
+      "title": "Nude Lipstick",
+      "description": "A classic nude lipstick effect with a creamy satin finish. The warm-toned, peachy-pink beige shade provides a natural and elegant \"my lips but better\" (MLBB) look, perfect for everyday wear.",
+      "tags": [
+        "nude",
+        "lipstick",
+        "nudelipstick",
+        "beige",
+        "pink",
+        "peach",
+        "peachy",
+        "warm",
+        "neutral",
+        "satin",
+        "cream",
+        "creamy",
+        "natural",
+        "soft",
+        "everyday",
+        "subtle",
+        "minimalist",
+        "lip",
+        "lips",
+        "lipcolor",
+        "mlbb",
+        "elegant",
+        "chic",
+        "work",
+        "professional",
+        "medium"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-26T06:52:15.594Z",
+      "lastQuery": "glossy lips pink"
+    },
+    "7444879287427301392": {
+      "title": "Glitter Freckles",
+      "description": "A whimsical makeup effect featuring faux glitter freckles scattered across the nose and cheeks for a youthful, playful look. The warm, peachy-bronze tone combined with a soft gold shimmer creates a radiant, sunkissed glow perfect for summer or festival vibes.",
+      "tags": [
+        "glitter",
+        "freckles",
+        "glitterfreckles",
+        "fauxfreckles",
+        "shimmer",
+        "gold",
+        "bronze",
+        "peach",
+        "brown",
+        "warm",
+        "glow",
+        "luminous",
+        "radiant",
+        "sparkle",
+        "sunkissed",
+        "summer",
+        "festival",
+        "cute",
+        "youthful",
+        "playful",
+        "whimsical",
+        "fresh",
+        "trendy",
+        "soft",
+        "blush",
+        "bronzer",
+        "highlighter",
+        "cheek",
+        "cheeks",
+        "nose",
+        "ethereal",
+        "face"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-26T06:52:17.870Z",
+      "lastQuery": "sparkle glitter"
+    },
+    "7441528212292878353": {
+      "title": "Glitter Goth",
+      "description": "A dramatic glitter goth full makeup effect featuring a dark, smoky eye with black and brown eyeshadow accented by a silver glitter highlight. The look is completed with a bold, dark burgundy satin lipstick for an intense, edgy, and mysterious style.",
+      "tags": [
+        "glitter",
+        "goth",
+        "glittergoth",
+        "fullmakeup",
+        "dark",
+        "dramatic",
+        "bold",
+        "edgy",
+        "alternative",
+        "black",
+        "brown",
+        "burgundy",
+        "plum",
+        "silver",
+        "cool",
+        "shimmer",
+        "sparkle",
+        "metallic",
+        "satin",
+        "matte",
+        "smoky",
+        "smokyeye",
+        "darklipstick",
+        "vampy",
+        "eye",
+        "eyes",
+        "lip",
+        "lips",
+        "eyeshadow",
+        "lipstick",
+        "contour",
+        "intense",
+        "statement",
+        "sexy",
+        "mysterious",
+        "evening",
+        "nightout",
+        "party",
+        "clubbing"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-26T06:52:17.870Z",
+      "lastQuery": "sparkle glitter"
+    },
+    "7493073928827568144": {
+      "title": "Rainbow Celestial Face Mask",
+      "description": "A Rainbow Celestial Face Mask effect that covers the face in a dense layer of multi-colored glitter. This magical look sparkles with iridescent flecks of gold, pink, and silver, creating a bold, ethereal, and fantasy-inspired statement perfect for parties and festivals.",
+      "tags": [
+        "rainbow",
+        "celestial",
+        "face",
+        "mask",
+        "facemask",
+        "rainbowmask",
+        "glitter",
+        "sparkle",
+        "shimmer",
+        "multicolor",
+        "iridescent",
+        "gold",
+        "pink",
+        "silver",
+        "mixed",
+        "luminous",
+        "radiant",
+        "cosmic",
+        "galaxy",
+        "magical",
+        "ethereal",
+        "fantasy",
+        "party",
+        "festival",
+        "artistic",
+        "bold",
+        "dramatic",
+        "statement",
+        "fullface",
+        "fullcoverage"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-26T06:52:17.870Z",
+      "lastQuery": "sparkle glitter"
+    },
+    "7436657418039476241": {
+      "title": "Snowflake Freckles",
+      "description": "A whimsical Snowflake Freckles makeup effect featuring sparkling white and silver glitter freckles across the cheeks and nose. This look is complemented by glamorous gold glitter eyeshadow and a soft rose-pink blush and lip color, creating a magical and festive winter aesthetic.",
+      "tags": [
+        "snowflake",
+        "freckles",
+        "snowflakefreckles",
+        "white",
+        "gold",
+        "silver",
+        "pink",
+        "rose",
+        "champagne",
+        "cool",
+        "warm",
+        "glitter",
+        "shimmer",
+        "sparkle",
+        "luminous",
+        "fantastical",
+        "whimsical",
+        "winter",
+        "holiday",
+        "festive",
+        "icequeen",
+        "fairy",
+        "ethereal",
+        "cute",
+        "glamorous",
+        "party",
+        "bold",
+        "statement",
+        "fullmakeup",
+        "facegems",
+        "fauxfreckles",
+        "eyeshadow",
+        "blush",
+        "lipstick",
+        "face",
+        "cheek",
+        "nose",
+        "eye",
+        "lip"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-26T06:52:17.870Z",
+      "lastQuery": "sparkle glitter"
+    },
+    "7567502997224308737": {
+      "title": "Gemstone Eve",
+      "description": "A glamorous Gemstone Eve full makeup look featuring shimmery bronze eyeshadow accented with delicate white glitter gems for a sparkling, ethereal effect. The warm look is completed with sculpted terracotta blush and glossy, brick-nude lips, creating a chic and magical style perfect for an evening out.",
+      "tags": [
+        "gemstone",
+        "eve",
+        "gem",
+        "jewel",
+        "crystal",
+        "glitter",
+        "sparkle",
+        "shimmer",
+        "eye",
+        "eyes",
+        "eyemakeup",
+        "softglam",
+        "glam",
+        "glamorous",
+        "brown",
+        "bronze",
+        "terracotta",
+        "warm",
+        "white",
+        "silver",
+        "eyeshadow",
+        "lashes",
+        "cheek",
+        "cheeks",
+        "blush",
+        "contour",
+        "lip",
+        "lips",
+        "lipstick",
+        "lipgloss",
+        "glossy",
+        "satin",
+        "juicy",
+        "shiny",
+        "nude",
+        "brick",
+        "elegant",
+        "ethereal",
+        "magical",
+        "festive",
+        "holiday",
+        "party",
+        "evening",
+        "fullmakeup"
+      ],
+      "subCategory": [
+        "full_makeup"
+      ],
+      "searchedAt": "2026-11-26T06:52:17.870Z",
+      "lastQuery": "sparkle glitter"
+    },
+    "7405492668194619393": {
+      "title": "Red Radiance Lipstick",
+      "description": "A Red Radiance Lipstick effect featuring a rich, warm-toned red color with a subtle satin finish. This brick-red shade provides full, creamy coverage for a bold, elegant, and sophisticated statement look.",
+      "tags": [
+        "red",
+        "radiance",
+        "lipstick",
+        "redradiance",
+        "redlipstick",
+        "terracotta",
+        "brick",
+        "warm",
+        "warmred",
+        "satin",
+        "luminous",
+        "sheen",
+        "cream",
+        "creamy",
+        "bold",
+        "elegant",
+        "classic",
+        "sophisticated",
+        "chic",
+        "statement",
+        "intense",
+        "pigmented",
+        "fullcoverage",
+        "lip",
+        "lips",
+        "evening",
+        "classy",
+        "professional"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-26T07:09:05.294Z",
+      "lastQuery": "rosy red lipstick"
+    },
+    "7405492684829229057": {
+      "title": "Chilli Red Lipstick",
+      "description": "A classic chilli red lipstick effect featuring a warm, terracotta-red shade with a smooth satin finish. This bold yet elegant color provides full, creamy coverage for a sophisticated statement lip.",
+      "tags": [
+        "chilli",
+        "red",
+        "lipstick",
+        "chillired",
+        "redlipstick",
+        "orange",
+        "terracotta",
+        "brickred",
+        "warm",
+        "satin",
+        "cream",
+        "creamy",
+        "bold",
+        "statement",
+        "classic",
+        "elegant",
+        "sophisticated",
+        "medium",
+        "fullcoverage",
+        "lip",
+        "lips",
+        "liptint",
+        "autumn",
+        "fall",
+        "modern"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-26T07:09:05.294Z",
+      "lastQuery": "rosy red lipstick"
+    },
+    "7405494420994261008": {
+      "title": "Matte Red Lipstick",
+      "description": "A dramatic matte red lipstick effect featuring a deep, dark burgundy-wine shade. The opaque, velvety finish creates a bold, intense, and vampy statement look, perfect for a gothic or glamorous evening style.",
+      "tags": [
+        "matte",
+        "red",
+        "lipstick",
+        "redlipstick",
+        "matteredlipstick",
+        "burgundy",
+        "wine",
+        "oxblood",
+        "maroon",
+        "darkred",
+        "deepred",
+        "cool",
+        "neutral",
+        "velvet",
+        "powder",
+        "bold",
+        "dramatic",
+        "statement",
+        "intense",
+        "opaque",
+        "fullcoverage",
+        "gothic",
+        "vampy",
+        "edgy",
+        "sexy",
+        "mysterious",
+        "seductive",
+        "glamorous",
+        "evening",
+        "nightout",
+        "femmefatale",
+        "lip",
+        "lips"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-26T07:09:05.294Z",
+      "lastQuery": "rosy red lipstick"
+    },
+    "7405492676134436865": {
+      "title": "Red Hot Lipstick",
+      "description": "A bold 'Red Hot Lipstick' effect featuring a deep, cool-toned burgundy-red shade with a smooth satin-matte finish. The intense, fully pigmented color creates a dramatic and glamorous vampy look, perfect for an evening statement.",
+      "tags": [
+        "red",
+        "hot",
+        "lipstick",
+        "redhot",
+        "redlipstick",
+        "lip",
+        "lips",
+        "burgundy",
+        "wine",
+        "plum",
+        "crimson",
+        "darkred",
+        "cool",
+        "matte",
+        "satin",
+        "velvet",
+        "bold",
+        "intense",
+        "dramatic",
+        "statement",
+        "vampy",
+        "glamorous",
+        "sexy",
+        "seductive",
+        "elegant",
+        "fullcoverage",
+        "pigmented",
+        "evening",
+        "nightout",
+        "party"
+      ],
+      "subCategory": [
+        "lipstick"
+      ],
+      "searchedAt": "2026-11-26T07:09:05.294Z",
+      "lastQuery": "rosy red lipstick"
     }
   },
   "uiOwnership": {},

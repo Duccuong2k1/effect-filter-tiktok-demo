@@ -1,6 +1,6 @@
 {
   "name": "Untitled",
-  "lastModified": "Mon, 23 Nov 2026 08:05:03 GMT",
+  "lastModified": "Thu, 26 Nov 2026 07:47:34 GMT",
   "version": "5.16.1",
   "renderNames": {
     "0": "Default Layer",
@@ -68,8 +68,8 @@
     "62": "Layer 62",
     "63": "Layer 63"
   },
-  "durationToCreate": 1575209,
-  "durationCreation": 1795421577179,
+  "durationToCreate": 259726454,
+  "durationCreation": 7182454268002,
   "durationBackground": 0,
   "effectHint": "",
   "templateID": "templateID_none",
@@ -95,5 +95,8 @@
   "aiAssisted": true,
   "aiAgents": [
     "claude-code"
+  ],
+  "selectedIdList": [
+    "amz:Guid(4707933406850299326, 15619237096670159023)"
   ]
 }

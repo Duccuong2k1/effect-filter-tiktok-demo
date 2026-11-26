@@ -47,6 +47,54 @@ entities:
           value: CAMERA_CHANGED
     layer: 0
   - __class: Entity
+    name: !<str> Filter
+    guid: {a: 4620700046420395584, b: 8043019160773806513}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 5}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 5696716133190125396, b: 5069315048741070469}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 2001
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: Filter
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
+    name: !<str> Face Mask
+    guid: {a: 5717717890829097387, b: 2662221618010170266}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 7}
+      - __class: EffectNode
+        name: !<str> ""
+        guid: {a: 4759395599413510255, b: 13978783788227980979}
+        enabled: true
+        algorithmInput: {localId: 1, path: share://input.texture}
+        outputTextures:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        renderOrder: 2501
+        minorOrder: 0
+        type:
+          __class: EffectNodeTag
+          value: FaceMakeup
+        version: 2
+        rendererType:
+          __class: RendererType
+          value: OpenGLES30
+    layer: 0
+  - __class: Entity
     name: !<str> General
     guid: {a: 8235238043598186243, b: 16840308208679013795}
     scene: {localId: 1}
@@ -76,7 +124,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 5}
+      - {localId: 12}
       - __class: EffectNode
         name: !<str> ""
         guid: {a: 4947395145478435109, b: 3243536345701760421}
@@ -100,7 +148,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 6}
+      - {localId: 13}
       - __class: Camera
         name: !<str> ""
         guid: {a: 4793966010806982635, b: 14279233590688375169}
@@ -141,7 +189,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 7}
+      - {localId: 14}
     layer: 0
   - __class: Entity
     name: !<str> ReadyScreen
@@ -149,7 +197,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 8}
+      - {localId: 15}
     layer: 0
   - __class: Entity
     name: !<str> TitleText
@@ -157,7 +205,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 9}
+      - {localId: 16}
       - __class: Text
         name: !<str> ""
         guid: {a: 4737485355490550483, b: 545125468147981981}
@@ -189,7 +237,7 @@ entities:
             _verticalAlignment: 1
             textLocale: 1
         enabled: true
-        sortingOrder: 0
+        sortingOrder: 1
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -197,7 +245,7 @@ entities:
           __class: LightProbeBlendMode
           value: OFF
         entirePingPong: false
-        activeTextStyle: {localId: 27}
+        activeTextStyle: {localId: 33}
         letters:
           - __class: Letter
             name: !<str> ""
@@ -210,7 +258,7 @@ entities:
             anchor: {x: 0, y: 0}
             extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
             instanceColor: {r: 1, g: 1, b: 1, a: 1}
-            letterStyle: {localId: 27}
+            letterStyle: {localId: 33}
           - __class: Letter
             name: !<str> ""
             guid: {a: 5323934217658147343, b: 1286871141715097760}
@@ -222,7 +270,7 @@ entities:
             anchor: {x: 0, y: 0}
             extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
             instanceColor: {r: 1, g: 1, b: 1, a: 1}
-            letterStyle: {localId: 27}
+            letterStyle: {localId: 33}
           - __class: Letter
             name: !<str> ""
             guid: {a: 4976101455265665879, b: 18110777448826971798}
@@ -234,7 +282,7 @@ entities:
             anchor: {x: 0, y: 0}
             extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
             instanceColor: {r: 1, g: 1, b: 1, a: 1}
-            letterStyle: {localId: 27}
+            letterStyle: {localId: 33}
           - __class: Letter
             name: !<str> ""
             guid: {a: 4822369149112213222, b: 1017168028892887984}
@@ -246,7 +294,7 @@ entities:
             anchor: {x: 0, y: 0}
             extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
             instanceColor: {r: 1, g: 1, b: 1, a: 1}
-            letterStyle: {localId: 27}
+            letterStyle: {localId: 33}
           - __class: Letter
             name: !<str> ""
             guid: {a: 4811370918736196107, b: 4835503482304779431}
@@ -258,7 +306,7 @@ entities:
             anchor: {x: 0, y: 0}
             extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
             instanceColor: {r: 1, g: 1, b: 1, a: 1}
-            letterStyle: {localId: 27}
+            letterStyle: {localId: 33}
           - __class: Letter
             name: !<str> ""
             guid: {a: 5196579361786550173, b: 10547325344988141958}
@@ -270,7 +318,7 @@ entities:
             anchor: {x: 0, y: 0}
             extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
             instanceColor: {r: 1, g: 1, b: 1, a: 1}
-            letterStyle: {localId: 27}
+            letterStyle: {localId: 33}
           - __class: Letter
             name: !<str> ""
             guid: {a: 4650393426575175947, b: 1325997829667825815}
@@ -282,7 +330,7 @@ entities:
             anchor: {x: 0, y: 0}
             extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
             instanceColor: {r: 1, g: 1, b: 1, a: 1}
-            letterStyle: {localId: 27}
+            letterStyle: {localId: 33}
           - __class: Letter
             name: !<str> ""
             guid: {a: 4739141568489852618, b: 11796915174527020215}
@@ -294,7 +342,7 @@ entities:
             anchor: {x: 0, y: 0}
             extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
             instanceColor: {r: 1, g: 1, b: 1, a: 1}
-            letterStyle: {localId: 27}
+            letterStyle: {localId: 33}
           - __class: Letter
             name: !<str> ""
             guid: {a: 5638939657326530982, b: 4889957277984046779}
@@ -306,7 +354,7 @@ entities:
             anchor: {x: 0, y: 0}
             extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
             instanceColor: {r: 1, g: 1, b: 1, a: 1}
-            letterStyle: {localId: 27}
+            letterStyle: {localId: 33}
           - __class: Letter
             name: !<str> ""
             guid: {a: 5393142223953274394, b: 4394718353657369770}
@@ -318,12 +366,12 @@ entities:
             anchor: {x: 0, y: 0}
             extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
             instanceColor: {r: 1, g: 1, b: 1, a: 1}
-            letterStyle: {localId: 27}
+            letterStyle: {localId: 33}
         str: !<str> LICK FRUIT
         richStr: !<str> LICK FRUIT
-        typeSettingParam: {localId: 31}
-        canvas: {localId: 32}
-        globalBackground: {localId: 33}
+        typeSettingParam: {localId: 37}
+        canvas: {localId: 38}
+        globalBackground: {localId: 39}
         textLocale:
           __class: TextLocale
           value: RTLLocale
@@ -368,8 +416,8 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 10}
-      - {localId: 84}
+      - {localId: 17}
+      - {localId: 82}
     layer: 0
   - __class: Entity
     name: !<str> GameplayScreen
@@ -377,7 +425,7 @@ entities:
     scene: {localId: 1}
     selfvisible: false
     components:
-      - {localId: 11}
+      - {localId: 18}
     layer: 0
   - __class: Entity
     name: !<str> TimerText
@@ -385,26 +433,17 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 20}
+      - {localId: 27}
       - {localId: 85}
     layer: 0
   - __class: Entity
-    name: !<str> LevelText
-    guid: {a: 4644059921418376142, b: 1924891227801109674}
-    scene: {localId: 1}
-    selfvisible: true
-    components:
-      - {localId: 21}
-      - {localId: 83}
-    layer: 0
-  - __class: Entity
-    name: !<str> GoalText
+    name: !<str> ScoreText
     guid: {a: 4773343076483487713, b: 11215599658778904753}
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 22}
-      - {localId: 86}
+      - {localId: 28}
+      - {localId: 84}
     layer: 0
   - __class: Entity
     name: !<str> FruitPool
@@ -412,7 +451,7 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 12}
+      - {localId: 19}
     layer: 0
   - __class: Entity
     name: !<str> Fruit1
@@ -420,12 +459,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 13}
+      - {localId: 20}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 5387338930586857052, b: 14884297568653106840}
         enabled: true
-        sortingOrder: 2
+        sortingOrder: 3
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -466,12 +505,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 14}
+      - {localId: 21}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 4923546986843992780, b: 10004912611321222313}
         enabled: true
-        sortingOrder: 3
+        sortingOrder: 4
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -512,12 +551,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 15}
+      - {localId: 22}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 4784739500306002428, b: 7761117332412694676}
         enabled: true
-        sortingOrder: 4
+        sortingOrder: 5
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -558,12 +597,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 16}
+      - {localId: 23}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 5465970947799765401, b: 2127835002229644453}
         enabled: true
-        sortingOrder: 5
+        sortingOrder: 6
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -604,12 +643,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 17}
+      - {localId: 24}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 5579075772689076497, b: 17736918267066286752}
         enabled: true
-        sortingOrder: 6
+        sortingOrder: 7
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -650,12 +689,12 @@ entities:
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 18}
+      - {localId: 25}
       - __class: ImageRenderer
         name: !<str> ""
         guid: {a: 5532443423414244514, b: 11428035061172022159}
         enabled: true
-        sortingOrder: 7
+        sortingOrder: 8
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -691,17 +730,70 @@ entities:
         reservedField: {x: -1, y: -1, z: -1, w: -1}
     layer: 0
   - __class: Entity
-    name: !<str> LickRing
-    guid: {a: 5426957778193736792, b: 8611214246850892424}
+    name: !<str> ResultScreen
+    guid: {a: 5614935784295698399, b: 13092761721064592831}
+    scene: {localId: 1}
+    selfvisible: false
+    components:
+      - {localId: 29}
+    layer: 0
+  - __class: Entity
+    name: !<str> WinnerText
+    guid: {a: 4863772389375332605, b: 8471876246044872108}
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 19}
-      - __class: ImageRenderer
+      - {localId: 30}
+      - {localId: 86}
+    layer: 0
+  - __class: Entity
+    name: !<str> FinalScoreText
+    guid: {a: 5141337610153712216, b: 4719462979036406917}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 31}
+      - {localId: 83}
+    layer: 0
+  - __class: Entity
+    name: !<str> AgainText
+    guid: {a: 5586350109357273994, b: 6113040025484357014}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 32}
+      - __class: Text
         name: !<str> ""
-        guid: {a: 5176818610746003082, b: 5444938467149287298}
+        guid: {a: 5091693127517766321, b: 9202289776058712504}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 4956347994709156696, b: 15216798013111153598}
+          properties:
+            __class: Map
+            _arcAngle: 0
+            _autoFontSizeMax: 96
+            _autoFontSizeMin: 24
+            _bendType: 0
+            _bloomOption: 0
+            _currAnimationType: 0
+            _glowHAngle: 0
+            _glowVAngle: 0
+            _horizontalAlignment: 1
+            _inAnimationAssetID: !<str> ""
+            _inner_input: !<str> Tongue out or tap to play again
+            _lineBreakType: 1
+            _loopAnimationAssetID: !<str> ""
+            _maxInputWords: 0
+            _outAnimationAssetID: !<str> ""
+            _tabType: 0
+            _textAdaptiveCanvasEnabled: false
+            _totalAnimationTime: 0
+            _userEditable: false
+            _verticalAlignment: 1
+            textLocale: 1
         enabled: true
-        sortingOrder: 8
+        sortingOrder: 14
         autoSortingOrder: true
         useFrustumCulling: true
         receiveShadow: true
@@ -709,9 +801,490 @@ entities:
           __class: LightProbeBlendMode
           value: OFF
         entirePingPong: false
-        texture: {localId: 1, path: 10bdf4e8-cda1-93d0-62d5-1e1eafdea28f--10bdf4e8-cda1-93d0-62d5-1e1eafdea28f.png}
+        activeTextStyle: {localId: 75}
+        letters:
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4839673185964600053, b: 16698631960346163084}
+            utf8: !<str> T
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5588480817772471750, b: 16933621680224308357}
+            utf8: !<str> o
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5079183674317033871, b: 16318725387663813561}
+            utf8: !<str> n
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5703856280742831284, b: 14641347603480988294}
+            utf8: !<str> g
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5113865970681705496, b: 14818052691721917586}
+            utf8: !<str> u
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5603413016223552208, b: 9644578196561255836}
+            utf8: !<str> e
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5706563050604569140, b: 1408425878653496709}
+            utf8: !<str> " "
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5014619334551013654, b: 2508186612735766953}
+            utf8: !<str> o
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5480278187088903255, b: 15129573544418972040}
+            utf8: !<str> u
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5238969582100657318, b: 14708328508486455729}
+            utf8: !<str> t
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5485384536574610689, b: 1054587910302780856}
+            utf8: !<str> " "
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5280277799946651214, b: 12445326317458948008}
+            utf8: !<str> o
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5248285432252927934, b: 6467601849878544812}
+            utf8: !<str> r
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5003310177700072511, b: 8395491637121972391}
+            utf8: !<str> " "
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5264497256069790877, b: 17437045435185198009}
+            utf8: !<str> t
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5143627668558155761, b: 9576030566169044100}
+            utf8: !<str> a
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4823886114512886794, b: 17017364815424026523}
+            utf8: !<str> p
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4906099105820274281, b: 4095039736932719766}
+            utf8: !<str> " "
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5202513090805971462, b: 14772006618087643834}
+            utf8: !<str> t
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5482879319148870534, b: 1329901128948200330}
+            utf8: !<str> o
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5679901675048259702, b: 4000705596113927867}
+            utf8: !<str> " "
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4942512863626819981, b: 11887322546819213210}
+            utf8: !<str> p
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5495438305147940938, b: 6840963075083356320}
+            utf8: !<str> l
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5129019809048573919, b: 9597511700100376996}
+            utf8: !<str> a
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4760911440209759944, b: 6357620400657377714}
+            utf8: !<str> y
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5190016274326670896, b: 18347345202890550195}
+            utf8: !<str> " "
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4645021289806982294, b: 16693013776385951929}
+            utf8: !<str> a
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5228630364737099374, b: 12897237920453465533}
+            utf8: !<str> g
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 5681604149028798193, b: 8639552187353958828}
+            utf8: !<str> a
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4792708521199737976, b: 15990853737428739487}
+            utf8: !<str> i
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+          - __class: Letter
+            name: !<str> ""
+            guid: {a: 4977745419919324554, b: 6409878862351227024}
+            utf8: !<str> n
+            initialPosition: {x: 0, y: 0}
+            position: {x: 0, y: 0}
+            rotate: {x: 0, y: 0, z: 0}
+            scale: {x: 1, y: 1}
+            anchor: {x: 0, y: 0}
+            extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+            instanceColor: {r: 1, g: 1, b: 1, a: 1}
+            letterStyle: {localId: 75}
+        str: !<str> Tongue out or tap to play again
+        richStr: !<str> Tongue out or tap to play again
+        typeSettingParam: {localId: 79}
+        canvas: {localId: 80}
+        globalBackground: {localId: 81}
+        textLocale:
+          __class: TextLocale
+          value: RTLLocale
+        textDirectionLevel:
+          __class: TextDirectionLevel
+          value: LTR
+        globalAlpha: 1
+        resolutionAdapt: true
+        outlineMaxWidth: 0.2000000029802322
+        fixFontSize: true
+        useOwnRenderer: true
+        bloomEnable: false
+        bloomPath: !<str> ""
+        bloomColorCustomized: false
+        bloomColor: {x: 1, y: 1, z: 1, w: 1}
+        bloomStrength: 1
+        bloomRange: 1
+        bloomDirX: 0.5
+        bloomDirY: 0.5
+        bloomBlurDegree: 1
+        bloomRtSize: {x: 1440, y: 2560}
+        bloomRtSizeCoeff: 0
+        bloomMaterialProperties:
+          __class: Map
+          blurscale: 1
+          blurscale1: 1
+          sizeScale: 2
+          u_Strength: 2
+          u_StrengthX: 1
+          u_StrengthY: 1
+          u_light: 1
+          v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+          v_color: {x: 1, y: 1, z: 1, w: 1}
+        vectorBackgroundEnabled: true
+        compatConfigs:
+          __class: Map
+          EnableBloomOptimization: false
+    layer: 0
+  - __class: Entity
+    name: !<str> GameManager
+    guid: {a: 5669198460337133393, b: 7228048264478219680}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 4}
+      - __class: DynamicComponent
+        name: !<str> ""
+        guid: {a: 5209669551599039506, b: 7323807064537183116}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5573863469518907097, b: 1864383768280720824}
+          properties:
+            __class: Map
+            fallSpeed: 300
+            finalText: {localId: 83}
+            fruitObjs:
+              - {localId: 20}
+              - {localId: 21}
+              - {localId: 22}
+              - {localId: 23}
+              - {localId: 24}
+              - {localId: 25}
+            fruitTex:
+              - {localId: 1, path: 49c5c5b5-eb97-875e-090c-ea4e341741be--49c5c5b5-eb97-875e-090c-ea4e341741be.png}
+              - {localId: 1, path: 0086e005-0b24-ff9d-a031-be1a09b400b2--0086e005-0b24-ff9d-a031-be1a09b400b2.png}
+              - {localId: 1, path: bdf78a24-e868-5ddd-35c0-8981b7df7587--bdf78a24-e868-5ddd-35c0-8981b7df7587.png}
+              - {localId: 1, path: cf459ff8-39b9-3e5b-4851-b1144513fd68--cf459ff8-39b9-3e5b-4851-b1144513fd68.png}
+              - {localId: 1, path: 8f81f98f-13e5-29cd-0fb3-ce61a2604da6--8f81f98f-13e5-29cd-0fb3-ce61a2604da6.png}
+            pepperTex: {localId: 1, path: 08d9968e-df78-32d9-435d-06f96106809d--08d9968e-df78-32d9-435d-06f96106809d.png}
+            playScreen: {localId: 18}
+            promptText: {localId: 82}
+            reach: 170
+            readyScreen: {localId: 15}
+            resultScreen: {localId: 29}
+            roundSec: 25
+            scoreText: {localId: 84}
+            timerText: {localId: 85}
+            tongueObj: {localId: 26}
+            winnerText: {localId: 86}
+        enabled: true
+        className: !<str> 10cec32b-095e-c2ab-e248-aaf6e4571aaf
+    layer: 0
+  - __class: Entity
+    name: !<str> Tongue
+    guid: {a: 5197838368347561715, b: 1689007210671398791}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 26}
+      - __class: ImageRenderer
+        name: !<str> ""
+        guid: {a: 5703194157781338605, b: 10021939611323614622}
+        enabled: true
+        sortingOrder: 9
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        texture: {localId: 1, path: ad0db67a-a97c-50d1-f083-f5a404c7dda2--ad0db67a-a97c-50d1-f083-f5a404c7dda2.png}
         opacity: 1
-        color: {r: 1, g: 0.45, b: 0.65, a: 1}
+        color: {r: 1, g: 1, b: 1, a: 1}
         size: {x: 10, y: 10}
         pivot: {x: 0.5, y: 0.5}
         flipX: false
@@ -737,86 +1310,206 @@ entities:
         reservedField: {x: -1, y: -1, z: -1, w: -1}
     layer: 0
   - __class: Entity
-    name: !<str> ResultScreen
-    guid: {a: 5614935784295698399, b: 13092761721064592831}
-    scene: {localId: 1}
-    selfvisible: false
-    components:
-      - {localId: 23}
-    layer: 0
-  - __class: Entity
-    name: !<str> WinnerText
-    guid: {a: 4863772389375332605, b: 8471876246044872108}
+    name: !<str> Face Mask Camera
+    guid: {a: 5319786343355579101, b: 6356678757724369811}
     scene: {localId: 1}
     selfvisible: true
     components:
-      - {localId: 24}
-      - {localId: 87}
-    layer: 0
-  - __class: Entity
-    name: !<str> FinalScoreText
-    guid: {a: 5141337610153712216, b: 4719462979036406917}
-    scene: {localId: 1}
-    selfvisible: true
-    components:
-      - {localId: 25}
-      - {localId: 88}
-    layer: 0
-  - __class: Entity
-    name: !<str> AgainText
-    guid: {a: 5586350109357273994, b: 6113040025484357014}
-    scene: {localId: 1}
-    selfvisible: true
-    components:
-      - {localId: 26}
-      - {localId: 89}
-    layer: 0
-  - __class: Entity
-    name: !<str> GameManager
-    guid: {a: 5669198460337133393, b: 7228048264478219680}
-    scene: {localId: 1}
-    selfvisible: true
-    components:
-      - {localId: 4}
-      - __class: DynamicComponent
+      - {localId: 8}
+      - __class: Camera
         name: !<str> ""
-        guid: {a: 5209669551599039506, b: 7323807064537183116}
+        guid: {a: 4709619380537564237, b: 10407888124473477283}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 0
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: STRICT_SORT_ORDER
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: CAMERA_CHANGED
+    layer: 0
+  - __class: Entity
+    name: !<str> Face Retouch
+    guid: {a: 5633181633007658160, b: 7355840996021878453}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 9}
+      - __class: DynamicComponent
+        name: !<str> FaceRetouch
+        guid: {a: 5289634695126405968, b: 325952005636951231}
         serializedProperty:
           __class: ScriptSerializedProperty
           name: !<str> ""
-          guid: {a: 5573863469518907097, b: 1864383768280720824}
+          guid: {a: 4981334862035108835, b: 17268522694136460417}
           properties:
             __class: Map
-            againText: {localId: 89}
-            fallSpeed: 320
-            finalText: {localId: 88}
-            fruitObjs:
-              - {localId: 13}
-              - {localId: 14}
-              - {localId: 15}
-              - {localId: 16}
-              - {localId: 17}
-              - {localId: 18}
-            fruitTex:
-              - {localId: 1, path: 49c5c5b5-eb97-875e-090c-ea4e341741be--49c5c5b5-eb97-875e-090c-ea4e341741be.png}
-              - {localId: 1, path: 0086e005-0b24-ff9d-a031-be1a09b400b2--0086e005-0b24-ff9d-a031-be1a09b400b2.png}
-              - {localId: 1, path: bdf78a24-e868-5ddd-35c0-8981b7df7587--bdf78a24-e868-5ddd-35c0-8981b7df7587.png}
-              - {localId: 1, path: cf459ff8-39b9-3e5b-4851-b1144513fd68--cf459ff8-39b9-3e5b-4851-b1144513fd68.png}
-              - {localId: 1, path: 8f81f98f-13e5-29cd-0fb3-ce61a2604da6--8f81f98f-13e5-29cd-0fb3-ce61a2604da6.png}
-            goalText: {localId: 86}
-            levelText: {localId: 83}
-            lickRadius: 150
-            pepperTex: {localId: 1, path: 08d9968e-df78-32d9-435d-06f96106809d--08d9968e-df78-32d9-435d-06f96106809d.png}
-            playScreen: {localId: 11}
-            promptText: {localId: 84}
-            readyScreen: {localId: 8}
-            resultScreen: {localId: 23}
-            ringObj: {localId: 19}
-            roundSec: 15
-            timerText: {localId: 85}
-            winnerText: {localId: 87}
+            algorithmNode: !<str> face_0
+            blendMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000597--00000000-0000-0000-0000-000000000597.material}
+            blitMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000592--00000000-0000-0000-0000-000000000592.material}
+            blurInnerMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000595--00000000-0000-0000-0000-000000000595.material}
+            blurOuterMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000596--00000000-0000-0000-0000-000000000596.material}
+            blurXMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000593--00000000-0000-0000-0000-000000000593.material}
+            blurYMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000594--00000000-0000-0000-0000-000000000594.material}
+            brightenTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000610--00000000-0000-0000-0000-000000000610.png}
+            darkCirclesIntensity: 0
+            eyeBrillianceIntensity: 0
+            faceIndexes:
+              - 0
+              - 1
+              - 2
+              - 3
+              - 4
+            faceMaskMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000590--00000000-0000-0000-0000-000000000590.material}
+            faceMaskTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000611--00000000-0000-0000-0000-000000000611.png}
+            faceMesh: {localId: 1, path: 00000000-0000-0000-0000-000000000620}
+            graphName: !<str> AlSubGraph_4d70456379830d1ef454007c
+            outputRenderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+            skinTextureIntensity: 0.5
+            smileLinesIntensity: 0
+            smoothMaterial: {localId: 1, path: 00000000-0000-0000-0000-000000000598--00000000-0000-0000-0000-000000000598.material}
         enabled: true
-        className: !<str> 10cec32b-095e-c2ab-e248-aaf6e4571aaf
+        className: !<str> FaceRetouch
+    layer: 0
+  - __class: Entity
+    name: !<str> LP19
+    guid: {a: 4905918235032617013, b: 2304686570796769666}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 10}
+    layer: 0
+  - __class: Entity
+    name: !<str> Lip Effect
+    guid: {a: 4827690929876455270, b: 1383802660782798473}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 11}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4996483702079052963, b: 7205701875155104389}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: 00000000-0000-0000-0000-000000000127--00000000-0000-0000-0000-000000000127.material}
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: false
+        receiveShadow: false
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: 00000000-0000-0000-0000-0000000000e9}
+        castShadow: false
+      - __class: EffectFaceMakeupFaceU
+        name: !<str> ""
+        guid: {a: 5612489436379973455, b: 11227369675536210828}
+        enabled: true
+        type:
+          __class: EffectFaceMakeupType
+          value: FACEU_LIPS_KEYPOINT
+        dynamicRenderChain: false
+        faceIds: [0, 1, 2, 3, 4]
+        facemakeupEntityName: !<str> Lip Effect
+        zPosition: 0
+        triggerLua: true
+        version: 1
+        sdkType: 2
+        useVideoTexture: false
+        useSegment: true
+        skipZeroOpacity: false
+        componentVersion: 3
+        maleOpacity: 1
+        femaleOpacity: 1
+        xoffset: 1
+        yoffset: 1
+    layer: 0
+  - __class: Entity
+    name: !<str> Lighten1_LUT
+    guid: {a: 4707933406850299326, b: 15619237096670159023}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 6}
+      - __class: Camera
+        name: !<str> ""
+        guid: {a: 5339598193763951818, b: 6642307481329552768}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 64, values: [1, 0]}
+        renderOrder: 1
+        type:
+          __class: CameraType
+          value: PERSPECTIVE
+        clearColor: {r: 0, g: 0, b: 0, a: 1}
+        clearType:
+          __class: CameraClearType
+          value: DEPTH
+        alwaysClear: true
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        fovType:
+          __class: CameraFovType
+          value: CUSTOM
+        orthoScale: 1
+        fitMode:
+          __class: CameraFitMode
+          value: NONE
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: 00000000-0000-0000-0000-000000000009}
+        isRootCamera: false
+        sortMethod:
+          __class: CameraSortMethod
+          value: STRICT_SORT_ORDER
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: NEVER
+      - __class: DynamicComponent
+        name: !<str> Filter
+        guid: {a: 5607610653883025156, b: 1034348711549345963}
+        serializedProperty:
+          __class: ScriptSerializedProperty
+          name: !<str> ""
+          guid: {a: 5448911648958480372, b: 18078121188103784855}
+          properties:
+            __class: Map
+            _lutTexture: {localId: 1, path: eca9e68b-984f-bba0-f11c-6868332e27c5--eca9e68b-984f-bba0-f11c-6868332e27c5.png}
+            brightness: 0
+            colorCorrEnabled: false
+            contrast: 0
+            exposure: 0
+            intensity: 0.5
+            lutEnabled: true
+            material: {localId: 1, path: 00000000-0000-0000-0000-0000000000d3--00000000-0000-0000-0000-0000000000d3.material}
+            missingLut: false
+            saturation: 0
+            temperature: 0
+            tint: 0
+        enabled: true
+        className: !<str> Filter
     layer: 0
 visible: true
 config:
@@ -834,6 +1527,13 @@ jsScriptSystems:
   - !<str> js/Graph/GraphSystem.js
   - !<str> js/JSAssetSystem.js
   - !<str> js/MultiLangSupport.js
+  - !<str> js/AmazingProEditor.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/AmazingProEditor.js
+  - !<str> js/IEJsEntrySystemScript.js
+  - !<str> js/FaceMaskControllerSystem.js
+  - !<str> js/AmazingProEditor.js
+  - !<str> js/IEJsEntrySystemScript.js
   - !<str> js/AmazingProEditor.js
   - !<str> js/IEJsEntrySystemScript.js
 enableMultiTouch: false
@@ -879,7 +1579,7 @@ mobility:
   value: Dynamic
 --- !Transform &5
 name: !<str> ""
-guid: {a: 4613051773330402527, b: 13077148892134875062}
+guid: {a: 5239805351977585321, b: 16970594581696365743}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
@@ -891,49 +1591,112 @@ mobility:
   value: Dynamic
 --- !Transform &6
 name: !<str> ""
-guid: {a: 5452462345213611796, b: 14852086807180589988}
+guid: {a: 4914770158360236927, b: 950020972758846628}
 enabled: true
 localPosition: {x: 0, y: 0, z: 40}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 5}
-children:
-  - {localId: 7}
 mobility:
   __class: Mobility
   value: Dynamic
---- !ScreenTransform &7
+--- !Transform &7
 name: !<str> ""
-guid: {a: 5638065497701248279, b: 386123622776333451}
+guid: {a: 5124951488335109239, b: 10563689097197308063}
 enabled: true
-localPosition: {x: 0, y: 0, z: -40}
+localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 6}
 children:
   - {localId: 8}
-  - {localId: 11}
-  - {localId: 23}
+  - {localId: 9}
+  - {localId: 10}
 mobility:
   __class: Mobility
   value: Dynamic
-anchoredPosition: {x: 0, y: 0}
-sizeDelta: {x: 720, y: 1280}
-pivot: {x: 0.5, y: 0.5}
-anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
-pixelsPerUnit: 32
-enablePivotMatrix: false
---- !ScreenTransform &8
+--- !Transform &8
 name: !<str> ""
-guid: {a: 4845417789590160441, b: 563527783217699209}
+guid: {a: 4996991218293796948, b: 1119185507960167100}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &9
+name: !<str> ""
+guid: {a: 4825032081379532274, b: 15615139884260288651}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &10
+name: !<str> ""
+guid: {a: 5053143359660542598, b: 16847121456399056517}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
 parent: {localId: 7}
 children:
-  - {localId: 9}
-  - {localId: 10}
+  - {localId: 11}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &11
+name: !<str> ""
+guid: {a: 5059826589386892670, b: 6519408648467750535}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 10}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &12
+name: !<str> ""
+guid: {a: 4613051773330402527, b: 13077148892134875062}
+enabled: true
+localPosition: {x: 0, y: 0, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 13}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &13
+name: !<str> ""
+guid: {a: 5452462345213611796, b: 14852086807180589988}
+enabled: true
+localPosition: {x: 0, y: 0, z: 40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 12}
+children:
+  - {localId: 14}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !ScreenTransform &14
+name: !<str> ""
+guid: {a: 5638065497701248279, b: 386123622776333451}
+enabled: true
+localPosition: {x: 0, y: 0, z: -40}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 13}
+children:
+  - {localId: 15}
+  - {localId: 18}
+  - {localId: 29}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -943,14 +1706,34 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &9
+--- !ScreenTransform &15
 name: !<str> ""
-guid: {a: 5126994585168656751, b: 4460150818147864475}
+guid: {a: 4845417789590160441, b: 563527783217699209}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 8}
+parent: {localId: 14}
+children:
+  - {localId: 16}
+  - {localId: 17}
+mobility:
+  __class: Mobility
+  value: Dynamic
+anchoredPosition: {x: 0, y: 0}
+sizeDelta: {x: 720, y: 1280}
+pivot: {x: 0.5, y: 0.5}
+anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+pixelsPerUnit: 32
+enablePivotMatrix: false
+--- !ScreenTransform &16
+name: !<str> ""
+guid: {a: 5126994585168656751, b: 4460150818147864475}
+enabled: true
+localPosition: {x: 0, y: 12.5, z: 0}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 15}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -960,14 +1743,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: true
---- !ScreenTransform &10
+--- !ScreenTransform &17
 name: !<str> ""
 guid: {a: 5078793302722447318, b: 10094047291589584533}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: 0, y: 7.8125, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 8}
+parent: {localId: 15}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -977,20 +1760,19 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: true
---- !ScreenTransform &11
+--- !ScreenTransform &18
 name: !<str> ""
 guid: {a: 5069974017432275224, b: 11628295050002842296}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 7}
+parent: {localId: 14}
 children:
-  - {localId: 12}
   - {localId: 19}
-  - {localId: 20}
-  - {localId: 21}
-  - {localId: 22}
+  - {localId: 26}
+  - {localId: 27}
+  - {localId: 28}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1000,21 +1782,21 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &12
+--- !ScreenTransform &19
 name: !<str> ""
 guid: {a: 5303619614888858994, b: 13267933377066975912}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 11}
+parent: {localId: 18}
 children:
-  - {localId: 13}
-  - {localId: 14}
-  - {localId: 15}
-  - {localId: 16}
-  - {localId: 17}
-  - {localId: 18}
+  - {localId: 20}
+  - {localId: 21}
+  - {localId: 22}
+  - {localId: 23}
+  - {localId: 24}
+  - {localId: 25}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1024,14 +1806,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &13
+--- !ScreenTransform &20
 name: !<str> ""
 guid: {a: 5186218570877778920, b: 17845652826018317742}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: -6.25, y: 11.875, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 12}
+parent: {localId: 19}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1041,14 +1823,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &14
+--- !ScreenTransform &21
 name: !<str> ""
 guid: {a: 5661317710146138178, b: 595503397543761311}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: 4.6875, y: 8.125, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 12}
+parent: {localId: 19}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1058,14 +1840,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &15
+--- !ScreenTransform &22
 name: !<str> ""
 guid: {a: 5554216052818056084, b: 203242386046671252}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: -2.8125, y: 3.75, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 12}
+parent: {localId: 19}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1075,14 +1857,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &16
+--- !ScreenTransform &23
 name: !<str> ""
 guid: {a: 4646592114196128132, b: 1960350720137438593}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: 7.1875, y: -0.625, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 12}
+parent: {localId: 19}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1092,14 +1874,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &17
+--- !ScreenTransform &24
 name: !<str> ""
 guid: {a: 4831028090885646498, b: 432432887676268455}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: -6.875, y: -4.6875, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 12}
+parent: {localId: 19}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1109,14 +1891,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &18
+--- !ScreenTransform &25
 name: !<str> ""
 guid: {a: 5556875783649997504, b: 12016810897929429948}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: 0, y: -8.125, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 12}
+parent: {localId: 19}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1126,31 +1908,31 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &19
+--- !ScreenTransform &26
 name: !<str> ""
-guid: {a: 4724680391782565941, b: 7973047412002817928}
+guid: {a: 5183283329807322516, b: 12293115176604967552}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: 0, y: -2.5, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 11}
+parent: {localId: 18}
 mobility:
   __class: Mobility
   value: Dynamic
 anchoredPosition: {x: 0, y: -80}
-sizeDelta: {x: 300, y: 300}
-pivot: {x: 0.5, y: 0.5}
+sizeDelta: {x: 80, y: 150}
+pivot: {x: 0.5, y: 0}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &20
+--- !ScreenTransform &27
 name: !<str> ""
 guid: {a: 5109110647087634916, b: 4057949195132404640}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: 0, y: 15.625, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 11}
+parent: {localId: 18}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1160,52 +1942,35 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: true
---- !ScreenTransform &21
-name: !<str> ""
-guid: {a: 4986463449279171798, b: 4444488244792190398}
-enabled: true
-localPosition: {x: 0, y: 0, z: 0}
-localScale: {x: 1, y: 1, z: 1}
-localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 11}
-mobility:
-  __class: Mobility
-  value: Dynamic
-anchoredPosition: {x: -240, y: 500}
-sizeDelta: {x: 220, y: 80}
-pivot: {x: 0.5, y: 0.5}
-anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
-pixelsPerUnit: 32
-enablePivotMatrix: true
---- !ScreenTransform &22
+--- !ScreenTransform &28
 name: !<str> ""
 guid: {a: 4764907479291636605, b: 2073612995431177146}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: 7.1875, y: 15.625, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 11}
+parent: {localId: 18}
 mobility:
   __class: Mobility
   value: Dynamic
-anchoredPosition: {x: 240, y: 500}
-sizeDelta: {x: 220, y: 80}
+anchoredPosition: {x: 230, y: 500}
+sizeDelta: {x: 260, y: 80}
 pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: true
---- !ScreenTransform &23
+--- !ScreenTransform &29
 name: !<str> ""
 guid: {a: 4881297159353703344, b: 13433644666912659898}
 enabled: true
 localPosition: {x: 0, y: 0, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 7}
+parent: {localId: 14}
 children:
-  - {localId: 24}
-  - {localId: 25}
-  - {localId: 26}
+  - {localId: 30}
+  - {localId: 31}
+  - {localId: 32}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1215,14 +1980,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: false
---- !ScreenTransform &24
+--- !ScreenTransform &30
 name: !<str> ""
 guid: {a: 5000525448920473349, b: 10784357247384296332}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: 0, y: 12.5, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 23}
+parent: {localId: 29}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1232,14 +1997,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: true
---- !ScreenTransform &25
+--- !ScreenTransform &31
 name: !<str> ""
 guid: {a: 5584916867017797288, b: 2060862427899398019}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: 0, y: 9.375, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 23}
+parent: {localId: 29}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1249,14 +2014,14 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: true
---- !ScreenTransform &26
+--- !ScreenTransform &32
 name: !<str> ""
 guid: {a: 5739001420942097372, b: 2129608502781484685}
 enabled: true
-localPosition: {x: 0, y: 0, z: 0}
+localPosition: {x: 0, y: 6.25, z: 0}
 localScale: {x: 1, y: 1, z: 1}
 localOrientation: {w: 1, x: 0, y: 0, z: 0}
-parent: {localId: 23}
+parent: {localId: 29}
 mobility:
   __class: Mobility
   value: Dynamic
@@ -1266,7 +2031,7 @@ pivot: {x: 0.5, y: 0.5}
 anchors: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
 pixelsPerUnit: 32
 enablePivotMatrix: true
---- !LetterStyle &27
+--- !LetterStyle &33
 name: !<str> ""
 guid: {a: 5027277693523460646, b: 15039952487702245801}
 version: 101
@@ -1284,18 +2049,18 @@ fontDecoration:
   value: NONE
 decorationWidth: 0.03999999910593033
 decorationOffset: 0.1500000059604645
-fill: {localId: 28}
+fill: {localId: 34}
 strokes:
-  - {localId: 29}
+  - {localId: 35}
 effectStyleId: !<str> ""
 effectStylePath: !<str> ""
 effectStyleParams: !<str> ""
 innerShadows:
-  - {localId: 30}
+  - {localId: 36}
 letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
 letterBgAlpha: 0
 selected: false
---- !LetterStyleLayer &28
+--- !LetterStyleLayer &34
 name: !<str> ""
 guid: {a: 4805136979074256622, b: 12423343255259287940}
 serializedProperty:
@@ -1346,7 +2111,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &29
+--- !LetterStyleLayer &35
 name: !<str> ""
 guid: {a: 4624520625869615301, b: 4589475921082843284}
 serializedProperty:
@@ -1390,7 +2155,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &30
+--- !LetterStyleLayer &36
 name: !<str> ""
 guid: {a: 4990400061597095691, b: 3739095660427141802}
 serializedProperty:
@@ -1441,7 +2206,7 @@ shadowDistance: 0.05000000074505806
 shadowAngle: -30
 shadowFeather: 0
 shadowDiffuse: -1
---- !TextTypeSettingParam &31
+--- !TextTypeSettingParam &37
 name: !<str> ""
 guid: {a: 4894277363489778567, b: 13585009872959191743}
 textAdaptiveCanvasEnabled: false
@@ -1494,7 +2259,7 @@ layoutMode:
   __class: LayoutMode
   value: FixedSize
 autoLayoutMaxHeight: -1
---- !TextCanvas &32
+--- !TextCanvas &38
 name: !<str> ""
 guid: {a: 4936907171922558646, b: 8287825619913754023}
 textRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
@@ -1515,7 +2280,7 @@ canvasStyle:
   __class: CanvasStyle
   value: BoundingBox
 pixelTextRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
---- !TextBackground &33
+--- !TextBackground &39
 name: !<str> ""
 guid: {a: 5285002523945838178, b: 7575635155791041949}
 enabled: true
@@ -1556,7 +2321,7 @@ gradientAngle: 90
 gradientStyle:
   __class: GradientStyle
   value: Linear
---- !LetterStyle &34
+--- !LetterStyle &40
 name: !<str> ""
 guid: {a: 4680119323033435296, b: 18353744565177169801}
 version: 101
@@ -1574,18 +2339,18 @@ fontDecoration:
   value: NONE
 decorationWidth: 0.03999999910593033
 decorationOffset: 0.1500000059604645
-fill: {localId: 35}
+fill: {localId: 41}
 strokes:
-  - {localId: 36}
+  - {localId: 42}
 effectStyleId: !<str> ""
 effectStylePath: !<str> ""
 effectStyleParams: !<str> ""
 innerShadows:
-  - {localId: 37}
+  - {localId: 43}
 letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
 letterBgAlpha: 0
 selected: false
---- !LetterStyleLayer &35
+--- !LetterStyleLayer &41
 name: !<str> ""
 guid: {a: 5051735984833487471, b: 12993314555198980248}
 serializedProperty:
@@ -1636,7 +2401,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &36
+--- !LetterStyleLayer &42
 name: !<str> ""
 guid: {a: 5001793686003120825, b: 637926323901921723}
 serializedProperty:
@@ -1680,7 +2445,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &37
+--- !LetterStyleLayer &43
 name: !<str> ""
 guid: {a: 4634049461908522726, b: 2232613560215969723}
 serializedProperty:
@@ -1731,7 +2496,7 @@ shadowDistance: 0.05000000074505806
 shadowAngle: -30
 shadowFeather: 0
 shadowDiffuse: -1
---- !TextTypeSettingParam &38
+--- !TextTypeSettingParam &44
 name: !<str> ""
 guid: {a: 4971498911606735378, b: 8006957024262667165}
 textAdaptiveCanvasEnabled: false
@@ -1784,7 +2549,7 @@ layoutMode:
   __class: LayoutMode
   value: FixedSize
 autoLayoutMaxHeight: -1
---- !TextCanvas &39
+--- !TextCanvas &45
 name: !<str> ""
 guid: {a: 4865737577685508315, b: 1878840745782118311}
 textRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
@@ -1805,7 +2570,7 @@ canvasStyle:
   __class: CanvasStyle
   value: BoundingBox
 pixelTextRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
---- !TextBackground &40
+--- !TextBackground &46
 name: !<str> ""
 guid: {a: 4989835169061122066, b: 13328398457980680890}
 enabled: true
@@ -1846,7 +2611,7 @@ gradientAngle: 90
 gradientStyle:
   __class: GradientStyle
   value: Linear
---- !LetterStyle &41
+--- !LetterStyle &47
 name: !<str> ""
 guid: {a: 4613822958956072711, b: 14270400995165437573}
 version: 101
@@ -1864,18 +2629,18 @@ fontDecoration:
   value: NONE
 decorationWidth: 0.03999999910593033
 decorationOffset: 0.1500000059604645
-fill: {localId: 42}
+fill: {localId: 48}
 strokes:
-  - {localId: 43}
+  - {localId: 49}
 effectStyleId: !<str> ""
 effectStylePath: !<str> ""
 effectStyleParams: !<str> ""
 innerShadows:
-  - {localId: 44}
+  - {localId: 50}
 letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
 letterBgAlpha: 0
 selected: false
---- !LetterStyleLayer &42
+--- !LetterStyleLayer &48
 name: !<str> ""
 guid: {a: 5721431039177268849, b: 16304517843781536701}
 serializedProperty:
@@ -1926,7 +2691,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &43
+--- !LetterStyleLayer &49
 name: !<str> ""
 guid: {a: 4963768629121750065, b: 11333987575115575717}
 serializedProperty:
@@ -1970,7 +2735,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &44
+--- !LetterStyleLayer &50
 name: !<str> ""
 guid: {a: 5659149126426838616, b: 932664979369439124}
 serializedProperty:
@@ -2021,7 +2786,7 @@ shadowDistance: 0.05000000074505806
 shadowAngle: -30
 shadowFeather: 0
 shadowDiffuse: -1
---- !TextTypeSettingParam &45
+--- !TextTypeSettingParam &51
 name: !<str> ""
 guid: {a: 4673564048633001561, b: 4228103162312724643}
 textAdaptiveCanvasEnabled: false
@@ -2074,7 +2839,7 @@ layoutMode:
   __class: LayoutMode
   value: FixedSize
 autoLayoutMaxHeight: -1
---- !TextCanvas &46
+--- !TextCanvas &52
 name: !<str> ""
 guid: {a: 5173175493581186057, b: 13143531784952990359}
 textRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
@@ -2095,7 +2860,7 @@ canvasStyle:
   __class: CanvasStyle
   value: BoundingBox
 pixelTextRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
---- !TextBackground &47
+--- !TextBackground &53
 name: !<str> ""
 guid: {a: 4802800408387182520, b: 5060280956614825128}
 enabled: true
@@ -2136,297 +2901,7 @@ gradientAngle: 90
 gradientStyle:
   __class: GradientStyle
   value: Linear
---- !LetterStyle &48
-name: !<str> ""
-guid: {a: 5743466534818646869, b: 15155830056284111270}
-version: 101
-fontId: !<str> ""
-fontfamily: !<str> font/Retro.ttf
-fontSize: 48
-fontPixelSize: 60
-fontStyle:
-  __class: FontStyle
-  value: NORMAL
-italicAngle: 10
-boldValue: 0.00800000037997961
-fontDecoration:
-  __class: FontDecorationType
-  value: NONE
-decorationWidth: 0.03999999910593033
-decorationOffset: 0.1500000059604645
-fill: {localId: 49}
-strokes:
-  - {localId: 50}
-effectStyleId: !<str> ""
-effectStylePath: !<str> ""
-effectStyleParams: !<str> ""
-innerShadows:
-  - {localId: 51}
-letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
-letterBgAlpha: 0
-selected: false
---- !LetterStyleLayer &49
-name: !<str> ""
-guid: {a: 5194570040998646558, b: 5872223815262454715}
-serializedProperty:
-  __class: ScriptSerializedProperty
-  name: !<str> ""
-  guid: {a: 5653614068119425639, b: 8033237649200370349}
-  properties:
-    __class: Map
-    gradientColor1: {r: 1, g: 1, b: 1, a: 1}
-    gradientColor2: {r: 1, g: 1, b: 1, a: 1}
-    gradientColor3: {r: 1, g: 1, b: 1, a: 1}
-type:
-  __class: LetterStyleLayerType
-  value: FILL
-enable: true
-alpha: 1
-renderType:
-  __class: LetterStyleLayerRenderType
-  value: SOLID
-color: {r: 1, g: 0.85, b: 0.3, a: 1}
-gradientColors:
-  - {r: 1, g: 1, b: 1, a: 1}
-  - {r: 1, g: 1, b: 1, a: 1}
-gradientPoints: [0, 1]
-gradientAngle: 90
-gradientMode:
-  __class: LetterStyleLayerGradientMode
-  value: ALL
-texturePath: !<str> ""
-textureFlipX: false
-textureFlipY: false
-textureScale: 1
-textureAlpha: 1
-textureAngle: 0
-textureRange: -1
-textureBlend:
-  __class: LetterStyleLayerTextureBlend
-  value: NONE
-textureStretchMode:
-  __class: ImageStretchMode
-  value: Fit
-textureOffsetX: 0
-textureOffsetY: 0
-texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001c--00000000-0000-0000-0000-00000000001c.png}
-textureNoPremultiply: true
-strokeWidth: 0.2000000029802322
-shadowDistance: 0
-shadowAngle: -45
-shadowFeather: -1
-shadowDiffuse: -1
---- !LetterStyleLayer &50
-name: !<str> ""
-guid: {a: 5169514838802566996, b: 11889167439234178743}
-serializedProperty:
-  __class: ScriptSerializedProperty
-  name: !<str> ""
-  guid: {a: 5718383825408366554, b: 8768907391966688676}
-  properties:
-    __class: Map
-    strokeWidthProxy: 0.1
-type:
-  __class: LetterStyleLayerType
-  value: STROKE
-enable: true
-alpha: 1
-renderType:
-  __class: LetterStyleLayerRenderType
-  value: SOLID
-color: {r: 0.16, g: 0.03, b: 0.22, a: 1}
-gradientAngle: 90
-gradientMode:
-  __class: LetterStyleLayerGradientMode
-  value: ALL
-texturePath: !<str> ""
-textureFlipX: false
-textureFlipY: false
-textureScale: 1
-textureAlpha: 1
-textureAngle: 0
-textureRange: 1
-textureBlend:
-  __class: LetterStyleLayerTextureBlend
-  value: NONE
-textureStretchMode:
-  __class: ImageStretchMode
-  value: Fit
-textureOffsetX: 0
-textureOffsetY: 0
-textureNoPremultiply: true
-strokeWidth: 0.0001800000027287751
-shadowDistance: 0
-shadowAngle: -45
-shadowFeather: -1
-shadowDiffuse: -1
---- !LetterStyleLayer &51
-name: !<str> ""
-guid: {a: 5662957349833108103, b: 9988512527323100587}
-serializedProperty:
-  __class: ScriptSerializedProperty
-  name: !<str> ""
-  guid: {a: 4701156050489103039, b: 1565014749541173165}
-  properties:
-    __class: Map
-    gradientColor1: {r: 0, g: 0, b: 0, a: 1}
-    gradientColor2: {r: 0, g: 0, b: 0, a: 1}
-    gradientColor3: {r: 0, g: 0, b: 0, a: 1}
-type:
-  __class: LetterStyleLayerType
-  value: INNER_SHADOW
-enable: false
-alpha: 0.8999999761581421
-renderType:
-  __class: LetterStyleLayerRenderType
-  value: SOLID
-color: {r: 0, g: 0, b: 0, a: 1}
-gradientColors:
-  - {r: 0, g: 0, b: 0, a: 1}
-  - {r: 0, g: 0, b: 0, a: 1}
-gradientPoints: [0, 1]
-gradientAngle: 90
-gradientMode:
-  __class: LetterStyleLayerGradientMode
-  value: ALL
-texturePath: !<str> ""
-textureFlipX: false
-textureFlipY: false
-textureScale: 1
-textureAlpha: 1
-textureAngle: 0
-textureRange: -1
-textureBlend:
-  __class: LetterStyleLayerTextureBlend
-  value: NONE
-textureStretchMode:
-  __class: ImageStretchMode
-  value: Fit
-textureOffsetX: 0
-textureOffsetY: 0
-texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-textureNoPremultiply: true
-strokeWidth: 0.2000000029802322
-shadowDistance: 0.05000000074505806
-shadowAngle: -30
-shadowFeather: 0
-shadowDiffuse: -1
---- !TextTypeSettingParam &52
-name: !<str> ""
-guid: {a: 5355376901932756732, b: 17849194765125003184}
-textAdaptiveCanvasEnabled: false
-autoAdaptDpiEnabled: false
-horizontalPadding: 0
-verticalPadding: 0
-letterSpacing: 0
-lineSpacing: 0
-paragraphSpacing: 0
-paragraphIndent: 0
-isFirstParaIndentEnabled: true
-wordWrapWidth: 15000
-wordWrapHeight: 15000
-canvasWHFixed: {x: 14400, y: 25600}
-typeSettingKind:
-  __class: TypesettingKind
-  value: HORIZONTAL
-typeSettingDirect:
-  __class: TypesettingDirect
-  value: LEFT2RIGHT
-typeSettingAlign:
-  __class: TypesettingAlign
-  value: CENTER
-typeSettingAlignVertical:
-  __class: TypesettingAlignVertical
-  value: CENTER
-lineBreakType:
-  __class: LineBreakType
-  value: AUTO_LINEBREAK
-enablePathTypeSetting: false
-mergingIntoOneLine: true
-arcCurveAngle: 0
-closestLineSpacing: false
-isWordWrappingEnabled: true
-autoWrapByWord: false
-wrappingEnabled: true
-autoFontSizeMax: 1000
-autoFontSizeMin: -1
-numberOfLines: 0
-containerSize: {x: 14400, y: 25600}
-wrapMode:
-  __class: WrappingMode
-  value: Wrap
-subWrapMode:
-  __class: WrappingMode
-  value: Wrap
-targetFontSize: inf
-widthFitMinFontSize: -1
-layoutMode:
-  __class: LayoutMode
-  value: FixedSize
-autoLayoutMaxHeight: -1
---- !TextCanvas &53
-name: !<str> ""
-guid: {a: 4982382039619038073, b: 12261195602797093516}
-textRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
-canvasEnabled: false
-canvasColor: {x: 0, y: 0, z: 0, w: 1}
-canvasRoundCornerEnabled: false
-canvasWrappText: false
-canvasRoundRadius: 0
-canvasRoundRadiusScale: 0
-canvasCustomizedEnabled: false
-canvasWHCustomized: {x: 0, y: 0}
-canvasOffsetCustomized: {x: 0, y: 0}
-renderToRT: false
-renderToRTSizeMode: 0
-RTMeshRect: {x: 0, y: 0, w: 0, h: 0}
-targetRTExtraSize: {x: 0, y: 0}
-canvasStyle:
-  __class: CanvasStyle
-  value: BoundingBox
-pixelTextRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
---- !TextBackground &54
-name: !<str> ""
-guid: {a: 5446012695658193885, b: 17341294154190405010}
-enabled: true
-startIndex: 0
-endIndex: 0
-loop: false
-loopGap: 0
-renderType:
-  __class: TextBackgroundRenderType
-  value: SOLID
-color: {r: 0, g: 0, b: 0, a: 1}
-alpha: 1
-scale: 1
-rotation: 0
-expandX: 0
-expandY: 0
-offsetX: 0
-offsetY: 0
-roundness: 0
-texturePath: !<str> ""
-textureFlipX: false
-textureFlipY: false
-texture: {localId: 1, path: 00000000-0000-0000-0000-00000000001d--00000000-0000-0000-0000-00000000001d.png}
-textureScale: 1
-textureAlpha: 1
-textureAngle: 0
-textureStretchMode:
-  __class: ImageStretchMode
-  value: Fit
-textureOffsetX: 0
-textureOffsetY: 0
-extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-gradientColors:
-  - {r: 0, g: 0, b: 0, a: 1}
-  - {r: 0, g: 0, b: 0, a: 1}
-gradientPoints: [0, 1]
-gradientAngle: 90
-gradientStyle:
-  __class: GradientStyle
-  value: Linear
---- !LetterStyle &55
+--- !LetterStyle &54
 name: !<str> ""
 guid: {a: 5485946297839309929, b: 6634635983833000869}
 version: 101
@@ -2444,18 +2919,18 @@ fontDecoration:
   value: NONE
 decorationWidth: 0.03999999910593033
 decorationOffset: 0.1500000059604645
-fill: {localId: 56}
+fill: {localId: 55}
 strokes:
-  - {localId: 57}
+  - {localId: 56}
 effectStyleId: !<str> ""
 effectStylePath: !<str> ""
 effectStyleParams: !<str> ""
 innerShadows:
-  - {localId: 58}
+  - {localId: 57}
 letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
 letterBgAlpha: 0
 selected: false
---- !LetterStyleLayer &56
+--- !LetterStyleLayer &55
 name: !<str> ""
 guid: {a: 5096680304258372571, b: 14569025124519335587}
 serializedProperty:
@@ -2506,7 +2981,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &57
+--- !LetterStyleLayer &56
 name: !<str> ""
 guid: {a: 5388743553444281390, b: 9461231013729088657}
 serializedProperty:
@@ -2550,7 +3025,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &58
+--- !LetterStyleLayer &57
 name: !<str> ""
 guid: {a: 4673965469233472891, b: 11728003086275263154}
 serializedProperty:
@@ -2601,7 +3076,7 @@ shadowDistance: 0.05000000074505806
 shadowAngle: -30
 shadowFeather: 0
 shadowDiffuse: -1
---- !TextTypeSettingParam &59
+--- !TextTypeSettingParam &58
 name: !<str> ""
 guid: {a: 4638923012803584121, b: 18342892709785198753}
 textAdaptiveCanvasEnabled: false
@@ -2654,7 +3129,7 @@ layoutMode:
   __class: LayoutMode
   value: FixedSize
 autoLayoutMaxHeight: -1
---- !TextCanvas &60
+--- !TextCanvas &59
 name: !<str> ""
 guid: {a: 5409421950355768665, b: 18371147773777693826}
 textRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
@@ -2675,7 +3150,7 @@ canvasStyle:
   __class: CanvasStyle
   value: BoundingBox
 pixelTextRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
---- !TextBackground &61
+--- !TextBackground &60
 name: !<str> ""
 guid: {a: 5361953699546666732, b: 7457637815265793670}
 enabled: true
@@ -2716,7 +3191,7 @@ gradientAngle: 90
 gradientStyle:
   __class: GradientStyle
   value: Linear
---- !LetterStyle &62
+--- !LetterStyle &61
 name: !<str> ""
 guid: {a: 5061713544341112388, b: 14421490350273432967}
 version: 101
@@ -2734,18 +3209,18 @@ fontDecoration:
   value: NONE
 decorationWidth: 0.03999999910593033
 decorationOffset: 0.1500000059604645
-fill: {localId: 63}
+fill: {localId: 62}
 strokes:
-  - {localId: 64}
+  - {localId: 63}
 effectStyleId: !<str> ""
 effectStylePath: !<str> ""
 effectStyleParams: !<str> ""
 innerShadows:
-  - {localId: 65}
+  - {localId: 64}
 letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
 letterBgAlpha: 0
 selected: false
---- !LetterStyleLayer &63
+--- !LetterStyleLayer &62
 name: !<str> ""
 guid: {a: 5655841140927817742, b: 8214211504702176167}
 serializedProperty:
@@ -2796,7 +3271,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &64
+--- !LetterStyleLayer &63
 name: !<str> ""
 guid: {a: 4796069625018660438, b: 1450136508984223408}
 serializedProperty:
@@ -2840,7 +3315,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &65
+--- !LetterStyleLayer &64
 name: !<str> ""
 guid: {a: 5114254835978336827, b: 16347423188180974265}
 serializedProperty:
@@ -2891,7 +3366,7 @@ shadowDistance: 0.05000000074505806
 shadowAngle: -30
 shadowFeather: 0
 shadowDiffuse: -1
---- !TextTypeSettingParam &66
+--- !TextTypeSettingParam &65
 name: !<str> ""
 guid: {a: 4919669718266888795, b: 464372432931743667}
 textAdaptiveCanvasEnabled: false
@@ -2944,7 +3419,7 @@ layoutMode:
   __class: LayoutMode
   value: FixedSize
 autoLayoutMaxHeight: -1
---- !TextCanvas &67
+--- !TextCanvas &66
 name: !<str> ""
 guid: {a: 4750835886247995790, b: 16908449526644056973}
 textRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
@@ -2965,7 +3440,7 @@ canvasStyle:
   __class: CanvasStyle
   value: BoundingBox
 pixelTextRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
---- !TextBackground &68
+--- !TextBackground &67
 name: !<str> ""
 guid: {a: 4712715026999170471, b: 66671427020033418}
 enabled: true
@@ -3006,7 +3481,7 @@ gradientAngle: 90
 gradientStyle:
   __class: GradientStyle
   value: Linear
---- !LetterStyle &69
+--- !LetterStyle &68
 name: !<str> ""
 guid: {a: 5755763720867425649, b: 17548315514445201577}
 version: 101
@@ -3024,18 +3499,18 @@ fontDecoration:
   value: NONE
 decorationWidth: 0.03999999910593033
 decorationOffset: 0.1500000059604645
-fill: {localId: 70}
+fill: {localId: 69}
 strokes:
-  - {localId: 71}
+  - {localId: 70}
 effectStyleId: !<str> ""
 effectStylePath: !<str> ""
 effectStyleParams: !<str> ""
 innerShadows:
-  - {localId: 72}
+  - {localId: 71}
 letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
 letterBgAlpha: 0
 selected: false
---- !LetterStyleLayer &70
+--- !LetterStyleLayer &69
 name: !<str> ""
 guid: {a: 5247257381771602770, b: 14809663658126263958}
 serializedProperty:
@@ -3086,7 +3561,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &71
+--- !LetterStyleLayer &70
 name: !<str> ""
 guid: {a: 4613416995374140639, b: 3198116825179905162}
 serializedProperty:
@@ -3130,7 +3605,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &72
+--- !LetterStyleLayer &71
 name: !<str> ""
 guid: {a: 5155680501671129158, b: 11868867440719959456}
 serializedProperty:
@@ -3181,7 +3656,7 @@ shadowDistance: 0.05000000074505806
 shadowAngle: -30
 shadowFeather: 0
 shadowDiffuse: -1
---- !TextTypeSettingParam &73
+--- !TextTypeSettingParam &72
 name: !<str> ""
 guid: {a: 5008342751337385787, b: 7748364443609009068}
 textAdaptiveCanvasEnabled: false
@@ -3234,7 +3709,7 @@ layoutMode:
   __class: LayoutMode
   value: FixedSize
 autoLayoutMaxHeight: -1
---- !TextCanvas &74
+--- !TextCanvas &73
 name: !<str> ""
 guid: {a: 4839416034212943634, b: 9527454966041212601}
 textRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
@@ -3255,7 +3730,7 @@ canvasStyle:
   __class: CanvasStyle
   value: BoundingBox
 pixelTextRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
---- !TextBackground &75
+--- !TextBackground &74
 name: !<str> ""
 guid: {a: 5742957467944257266, b: 11526331416736430252}
 enabled: true
@@ -3296,7 +3771,7 @@ gradientAngle: 90
 gradientStyle:
   __class: GradientStyle
   value: Linear
---- !LetterStyle &76
+--- !LetterStyle &75
 name: !<str> ""
 guid: {a: 5089746220202533905, b: 6477267404059288722}
 version: 101
@@ -3314,18 +3789,18 @@ fontDecoration:
   value: NONE
 decorationWidth: 0.03999999910593033
 decorationOffset: 0.1500000059604645
-fill: {localId: 77}
+fill: {localId: 76}
 strokes:
-  - {localId: 78}
+  - {localId: 77}
 effectStyleId: !<str> ""
 effectStylePath: !<str> ""
 effectStyleParams: !<str> ""
 innerShadows:
-  - {localId: 79}
+  - {localId: 78}
 letterBgColorRGBA: {r: 0, g: 0, b: 0, a: 1}
 letterBgAlpha: 0
 selected: false
---- !LetterStyleLayer &77
+--- !LetterStyleLayer &76
 name: !<str> ""
 guid: {a: 4667735275999953059, b: 10831732476950987655}
 serializedProperty:
@@ -3376,7 +3851,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &78
+--- !LetterStyleLayer &77
 name: !<str> ""
 guid: {a: 4647003962724630076, b: 1178688185315854229}
 serializedProperty:
@@ -3420,7 +3895,7 @@ shadowDistance: 0
 shadowAngle: -45
 shadowFeather: -1
 shadowDiffuse: -1
---- !LetterStyleLayer &79
+--- !LetterStyleLayer &78
 name: !<str> ""
 guid: {a: 4821494869372732501, b: 15933988887520977061}
 serializedProperty:
@@ -3471,7 +3946,7 @@ shadowDistance: 0.05000000074505806
 shadowAngle: -30
 shadowFeather: 0
 shadowDiffuse: -1
---- !TextTypeSettingParam &80
+--- !TextTypeSettingParam &79
 name: !<str> ""
 guid: {a: 5183519414220373322, b: 7574526885846726824}
 textAdaptiveCanvasEnabled: false
@@ -3524,7 +3999,7 @@ layoutMode:
   __class: LayoutMode
   value: FixedSize
 autoLayoutMaxHeight: -1
---- !TextCanvas &81
+--- !TextCanvas &80
 name: !<str> ""
 guid: {a: 5131785530086028817, b: 13782618624962739117}
 textRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
@@ -3545,7 +4020,7 @@ canvasStyle:
   __class: CanvasStyle
   value: BoundingBox
 pixelTextRect: {x: -7200, y: -674.64, w: 14400, h: 1349.28}
---- !TextBackground &82
+--- !TextBackground &81
 name: !<str> ""
 guid: {a: 5355415438746362658, b: 15072365532625038732}
 enabled: true
@@ -3586,13 +4061,13 @@ gradientAngle: 90
 gradientStyle:
   __class: GradientStyle
   value: Linear
---- !Text &83
+--- !Text &82
 name: !<str> ""
-guid: {a: 5413225460624625235, b: 4711036993195878062}
+guid: {a: 5575087662171259092, b: 13221080698274194609}
 serializedProperty:
   __class: ScriptSerializedProperty
   name: !<str> ""
-  guid: {a: 5464771414045495847, b: 8685188330366325934}
+  guid: {a: 4680254334135108432, b: 15686832293203901066}
   properties:
     __class: Map
     _arcAngle: 0
@@ -3605,7 +4080,7 @@ serializedProperty:
     _glowVAngle: 0
     _horizontalAlignment: 1
     _inAnimationAssetID: !<str> ""
-    _inner_input: !<str> Lv 1
+    _inner_input: !<str> "Eat as many fruits as you can\nin 25 seconds\nStick your tongue out to start"
     _lineBreakType: 1
     _loopAnimationAssetID: !<str> ""
     _maxInputWords: 0
@@ -3617,7 +4092,7 @@ serializedProperty:
     _verticalAlignment: 1
     textLocale: 1
 enabled: true
-sortingOrder: 10
+sortingOrder: 2
 autoSortingOrder: true
 useFrustumCulling: true
 receiveShadow: true
@@ -3625,12 +4100,12 @@ lightProbeBlendMode:
   __class: LightProbeBlendMode
   value: OFF
 entirePingPong: false
-activeTextStyle: {localId: 48}
+activeTextStyle: {localId: 40}
 letters:
   - __class: Letter
     name: !<str> ""
-    guid: {a: 5506882728735066230, b: 3429983682857154746}
-    utf8: !<str> L
+    guid: {a: 5012180621560606146, b: 7628968150155135909}
+    utf8: !<str> E
     initialPosition: {x: 0, y: 0}
     position: {x: 0, y: 0}
     rotate: {x: 0, y: 0, z: 0}
@@ -3638,11 +4113,11 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 48}
+    letterStyle: {localId: 40}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 5238467812730330652, b: 17477512689563834274}
-    utf8: !<str> v
+    guid: {a: 4761470124599893358, b: 4268124276026853822}
+    utf8: !<str> a
     initialPosition: {x: 0, y: 0}
     position: {x: 0, y: 0}
     rotate: {x: 0, y: 0, z: 0}
@@ -3650,10 +4125,22 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 48}
+    letterStyle: {localId: 40}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 5025287641800581930, b: 1083236040655418046}
+    guid: {a: 5629716979517437154, b: 391080764758224562}
+    utf8: !<str> t
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5041633947511955564, b: 2884113548219106229}
     utf8: !<str> " "
     initialPosition: {x: 0, y: 0}
     position: {x: 0, y: 0}
@@ -3662,10 +4149,945 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 48}
+    letterStyle: {localId: 40}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 4936062484409456828, b: 1391184030094671501}
+    guid: {a: 5063120031341422565, b: 9023447524879163805}
+    utf8: !<str> a
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5763128514464804879, b: 9441629120590894486}
+    utf8: !<str> s
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5425309933498645828, b: 7039536768753403034}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5589369826117897393, b: 16152732529756025004}
+    utf8: !<str> m
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5146553012188485504, b: 4760297544087548850}
+    utf8: !<str> a
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4938811069683879753, b: 4496681716227018382}
+    utf8: !<str> n
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5053125126319691736, b: 10125194774056882589}
+    utf8: !<str> y
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4984442978300462329, b: 4343272014694870450}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5037850844305228481, b: 9138582587952800384}
+    utf8: !<str> f
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4772924198868365466, b: 7461355620814285229}
+    utf8: !<str> r
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4811778233587210923, b: 549580449813454979}
+    utf8: !<str> u
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4741585597949175905, b: 6706210833280047014}
+    utf8: !<str> i
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5502845950230609228, b: 4562500198626124684}
+    utf8: !<str> t
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5182958668348588120, b: 8493933947670884285}
+    utf8: !<str> s
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5538740784048897476, b: 10416456987629787540}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5172955654262911761, b: 4393086731520849799}
+    utf8: !<str> a
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5656741497101308570, b: 3814195895440610744}
+    utf8: !<str> s
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5649583466453587770, b: 6496099832307730601}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4975782147608077592, b: 15991893334023076249}
+    utf8: !<str> y
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5584823885703469711, b: 1111787521560479367}
+    utf8: !<str> o
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5161212750763379533, b: 17936080029592615051}
+    utf8: !<str> u
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5603545147279588077, b: 7417671696080862893}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4740714157221150476, b: 397771894946639244}
+    utf8: !<str> c
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5241888659637555695, b: 15930815031624678053}
+    utf8: !<str> a
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4727553483954388432, b: 16361458167474836124}
+    utf8: !<str> n
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4843670187833166016, b: 14799657066663607437}
+    utf8: !<str> "\n"
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5144164151090054799, b: 14080212674958944918}
+    utf8: !<str> i
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5590971113594713730, b: 11480391820569689734}
+    utf8: !<str> n
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4908876966177392178, b: 5911768737972194200}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4909657093959134531, b: 18073534787302217405}
+    utf8: !<str> 2
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4618012547124142605, b: 4180197322040428460}
+    utf8: !<str> 5
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5669897034767082155, b: 12317755242197595559}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5161093836046121505, b: 18214765191375313040}
+    utf8: !<str> s
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4641179916469333510, b: 14896785480504666769}
+    utf8: !<str> e
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4956377474906078004, b: 5106833552736144546}
+    utf8: !<str> c
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5646377679509271069, b: 17532585206455041704}
+    utf8: !<str> o
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4656848562197232232, b: 3841166316947414966}
+    utf8: !<str> n
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4763849460651401417, b: 17916268666346309300}
+    utf8: !<str> d
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5693581780890498016, b: 12294163970420833201}
+    utf8: !<str> s
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5251158158730983845, b: 17717494215046476692}
+    utf8: !<str> "\n"
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5664445576060105559, b: 12092844785412985008}
+    utf8: !<str> S
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5334891769564952950, b: 7541585518997332629}
+    utf8: !<str> t
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5403721233522394985, b: 4919741825751635356}
+    utf8: !<str> i
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5287498734481366285, b: 10984521890675561906}
+    utf8: !<str> c
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4864874659515178934, b: 4516518142004939154}
+    utf8: !<str> k
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4931291914365447095, b: 9170902463752567435}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5335962164774510575, b: 16649089788024107401}
+    utf8: !<str> y
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5493104990946492978, b: 4059952973316336544}
+    utf8: !<str> o
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5273320536543618364, b: 13294102352222356898}
+    utf8: !<str> u
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5448785295720716529, b: 11739525119025651633}
+    utf8: !<str> r
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5358202867820886748, b: 145209409869349284}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5311737574410062178, b: 1332642814256488625}
+    utf8: !<str> t
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4906754218487445740, b: 1190454814299549615}
+    utf8: !<str> o
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5169692357418033305, b: 14947209869198748333}
+    utf8: !<str> n
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5358297785208033615, b: 4518274656964274606}
+    utf8: !<str> g
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5738659013660329773, b: 12251645022506376837}
+    utf8: !<str> u
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5078754528879707353, b: 11160480095251362996}
+    utf8: !<str> e
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5143609250664244598, b: 12136769008122295685}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5238559287634833870, b: 4575559796590172044}
+    utf8: !<str> o
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5217374684225275810, b: 9475302642486794663}
+    utf8: !<str> u
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5482781676099258712, b: 1467145052475514804}
+    utf8: !<str> t
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5438293170981057429, b: 18445521420525315469}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4699261684608764090, b: 7251301078045760950}
+    utf8: !<str> t
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5576685914542722808, b: 463242415758830005}
+    utf8: !<str> o
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5554145525353595458, b: 11079815482454031253}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4708551909589866532, b: 1356699814591961511}
+    utf8: !<str> s
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5030898881261930047, b: 16094826014033326764}
+    utf8: !<str> t
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4795853470465998587, b: 9049209144685768361}
+    utf8: !<str> a
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5671073175596149704, b: 153272276893637803}
+    utf8: !<str> r
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4725747596124253201, b: 8241292050582005388}
+    utf8: !<str> t
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 40}
+str: !<str> "Eat as many fruits as you can\nin 25 seconds\nStick your tongue out to start"
+richStr: !<str> "Eat as many fruits as you can\nin 25 seconds\nStick your tongue out to start"
+typeSettingParam: {localId: 44}
+canvas: {localId: 45}
+globalBackground: {localId: 46}
+textLocale:
+  __class: TextLocale
+  value: RTLLocale
+textDirectionLevel:
+  __class: TextDirectionLevel
+  value: LTR
+globalAlpha: 1
+resolutionAdapt: true
+outlineMaxWidth: 0.2000000029802322
+fixFontSize: true
+useOwnRenderer: true
+bloomEnable: false
+bloomPath: !<str> ""
+bloomColorCustomized: false
+bloomColor: {x: 1, y: 1, z: 1, w: 1}
+bloomStrength: 1
+bloomRange: 1
+bloomDirX: 0.5
+bloomDirY: 0.5
+bloomBlurDegree: 1
+bloomRtSize: {x: 1440, y: 2560}
+bloomRtSizeCoeff: 0
+bloomMaterialProperties:
+  __class: Map
+  blurscale: 1
+  blurscale1: 1
+  sizeScale: 2
+  u_Strength: 2
+  u_StrengthX: 1
+  u_StrengthY: 1
+  u_light: 1
+  v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
+  v_color: {x: 1, y: 1, z: 1, w: 1}
+vectorBackgroundEnabled: true
+compatConfigs:
+  __class: Map
+  EnableBloomOptimization: false
+--- !Text &83
+name: !<str> ""
+guid: {a: 5139918547540273889, b: 13503587855170495127}
+serializedProperty:
+  __class: ScriptSerializedProperty
+  name: !<str> ""
+  guid: {a: 4945038684027993598, b: 1030670264517296523}
+  properties:
+    __class: Map
+    _arcAngle: 0
+    _autoFontSizeMax: 96
+    _autoFontSizeMin: 24
+    _bendType: 0
+    _bloomOption: 0
+    _currAnimationType: 0
+    _glowHAngle: 0
+    _glowVAngle: 0
+    _horizontalAlignment: 1
+    _inAnimationAssetID: !<str> ""
+    _inner_input: !<str> P1  7   -   P2  5
+    _lineBreakType: 1
+    _loopAnimationAssetID: !<str> ""
+    _maxInputWords: 0
+    _outAnimationAssetID: !<str> ""
+    _tabType: 0
+    _textAdaptiveCanvasEnabled: false
+    _totalAnimationTime: 0
+    _userEditable: false
+    _verticalAlignment: 1
+    textLocale: 1
+enabled: true
+sortingOrder: 13
+autoSortingOrder: true
+useFrustumCulling: true
+receiveShadow: true
+lightProbeBlendMode:
+  __class: LightProbeBlendMode
+  value: OFF
+entirePingPong: false
+activeTextStyle: {localId: 68}
+letters:
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5483995930002595433, b: 14259961917174278016}
+    utf8: !<str> P
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5330316407603862987, b: 4014809900352309909}
     utf8: !<str> 1
     initialPosition: {x: 0, y: 0}
     position: {x: 0, y: 0}
@@ -3674,12 +5096,192 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 48}
-str: !<str> Lv 1
-richStr: !<str> Lv 1
-typeSettingParam: {localId: 52}
-canvas: {localId: 53}
-globalBackground: {localId: 54}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5668428789197529102, b: 17820396671019960206}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4829121520550989155, b: 4070895157443818656}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5277498670960119847, b: 4991754538609309867}
+    utf8: !<str> 7
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5219475011059529636, b: 4024713223236781215}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5195030209067156734, b: 2494923877405856686}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5012846162412088480, b: 18270131197277131437}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4698631465000883910, b: 5550084333564423318}
+    utf8: !<str> "-"
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5698474591181077396, b: 17350300128877358479}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5137379222758601259, b: 9048299933190160307}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4855366335812848104, b: 3422268874184052138}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5057664432621457559, b: 16280870799101724855}
+    utf8: !<str> P
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5274874165706723118, b: 431281497440422076}
+    utf8: !<str> 2
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4697441113568208131, b: 14535820847653966780}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5065834220291427753, b: 65132902231838860}
+    utf8: !<str> " "
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 5085399039704208594, b: 15346830706068168350}
+    utf8: !<str> 5
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 68}
+str: !<str> P1  7   -   P2  5
+richStr: !<str> P1  7   -   P2  5
+typeSettingParam: {localId: 72}
+canvas: {localId: 73}
+globalBackground: {localId: 74}
 textLocale:
   __class: TextLocale
   value: RTLLocale
@@ -3719,11 +5321,11 @@ compatConfigs:
   EnableBloomOptimization: false
 --- !Text &84
 name: !<str> ""
-guid: {a: 5575087662171259092, b: 13221080698274194609}
+guid: {a: 5622851344220472115, b: 497159772204830624}
 serializedProperty:
   __class: ScriptSerializedProperty
   name: !<str> ""
-  guid: {a: 4680254334135108432, b: 15686832293203901066}
+  guid: {a: 5058325714909374755, b: 5478237499059667128}
   properties:
     __class: Map
     _arcAngle: 0
@@ -3736,7 +5338,7 @@ serializedProperty:
     _glowVAngle: 0
     _horizontalAlignment: 1
     _inAnimationAssetID: !<str> ""
-    _inner_input: !<str> "Level 1\nEat 5 fruits in 15 s\nStick your tongue out to start"
+    _inner_input: !<str> Ate 0
     _lineBreakType: 1
     _loopAnimationAssetID: !<str> ""
     _maxInputWords: 0
@@ -3748,7 +5350,7 @@ serializedProperty:
     _verticalAlignment: 1
     textLocale: 1
 enabled: true
-sortingOrder: 1
+sortingOrder: 11
 autoSortingOrder: true
 useFrustumCulling: true
 receiveShadow: true
@@ -3756,12 +5358,12 @@ lightProbeBlendMode:
   __class: LightProbeBlendMode
   value: OFF
 entirePingPong: false
-activeTextStyle: {localId: 34}
+activeTextStyle: {localId: 54}
 letters:
   - __class: Letter
     name: !<str> ""
-    guid: {a: 4747288627052149992, b: 3400611576066339734}
-    utf8: !<str> L
+    guid: {a: 4906962640005973396, b: 18016983659922134453}
+    utf8: !<str> A
     initialPosition: {x: 0, y: 0}
     position: {x: 0, y: 0}
     rotate: {x: 0, y: 0, z: 0}
@@ -3769,10 +5371,22 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
+    letterStyle: {localId: 54}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 4981598931796605676, b: 4875038915661329303}
+    guid: {a: 4950663456803183474, b: 11452500609606624184}
+    utf8: !<str> t
+    initialPosition: {x: 0, y: 0}
+    position: {x: 0, y: 0}
+    rotate: {x: 0, y: 0, z: 0}
+    scale: {x: 1, y: 1}
+    anchor: {x: 0, y: 0}
+    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
+    instanceColor: {r: 1, g: 1, b: 1, a: 1}
+    letterStyle: {localId: 54}
+  - __class: Letter
+    name: !<str> ""
+    guid: {a: 4886663117513727928, b: 17151643400296437128}
     utf8: !<str> e
     initialPosition: {x: 0, y: 0}
     position: {x: 0, y: 0}
@@ -3781,46 +5395,10 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
+    letterStyle: {localId: 54}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 5631829407674818947, b: 15838129567423297937}
-    utf8: !<str> v
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5488981433990202975, b: 8202428916966745764}
-    utf8: !<str> e
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4705518187048818431, b: 13761078659309087402}
-    utf8: !<str> l
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4915459574274206112, b: 6735377475639302071}
+    guid: {a: 4770392603534777337, b: 14358918538343281321}
     utf8: !<str> " "
     initialPosition: {x: 0, y: 0}
     position: {x: 0, y: 0}
@@ -3829,11 +5407,11 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
+    letterStyle: {localId: 54}
   - __class: Letter
     name: !<str> ""
-    guid: {a: 5688029706278366488, b: 16296202878601716908}
-    utf8: !<str> 1
+    guid: {a: 5061685293912125463, b: 2810833209475784634}
+    utf8: !<str> 0
     initialPosition: {x: 0, y: 0}
     position: {x: 0, y: 0}
     rotate: {x: 0, y: 0, z: 0}
@@ -3841,636 +5419,12 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5085093273310752113, b: 6014632662083412894}
-    utf8: !<str> "\n"
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4737132199330059638, b: 8338199955688780211}
-    utf8: !<str> E
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5636564989327717201, b: 1737101619767184809}
-    utf8: !<str> a
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5250102192555734205, b: 8213119030716324487}
-    utf8: !<str> t
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4619522948351222299, b: 16208507769845575840}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4665544308244668076, b: 1867236716655761582}
-    utf8: !<str> 5
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5646845602195053223, b: 1869093465076259490}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5239299383192782713, b: 5793988534992522880}
-    utf8: !<str> f
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5180446279952597020, b: 18417101445258494101}
-    utf8: !<str> r
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5679585714216159166, b: 12463782658441935250}
-    utf8: !<str> u
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4815376142305302741, b: 16377653532217160596}
-    utf8: !<str> i
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5627970310604708265, b: 9746546496859802246}
-    utf8: !<str> t
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5199658606660911627, b: 293137580885572233}
-    utf8: !<str> s
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5439124942076726857, b: 17714460768371394706}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5610580534685624080, b: 4619535860877977256}
-    utf8: !<str> i
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4966321680502825628, b: 16276344755877218992}
-    utf8: !<str> n
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5139016634216759101, b: 9320670588258417847}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4717774390458081698, b: 1969834580889257642}
-    utf8: !<str> 1
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4917512837386192391, b: 2360005019857814153}
-    utf8: !<str> 5
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4636981951264573599, b: 3029568028462866842}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5617875020449854939, b: 17903773622176792448}
-    utf8: !<str> s
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4673524323004965142, b: 17811056039871836320}
-    utf8: !<str> "\n"
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4711144886434294911, b: 9168064434914464670}
-    utf8: !<str> S
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4892631369337889535, b: 12373123312507825300}
-    utf8: !<str> t
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5756222073855439993, b: 5149371394983097744}
-    utf8: !<str> i
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5179349140097232762, b: 16602042099963744176}
-    utf8: !<str> c
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5423040345967785419, b: 9162818771877373865}
-    utf8: !<str> k
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4759819109125750247, b: 12108246134891431063}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4821632894970190720, b: 15571082796938899334}
-    utf8: !<str> y
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4674978466866585688, b: 3314286353307144325}
-    utf8: !<str> o
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5604442800803370143, b: 10450295115562896271}
-    utf8: !<str> u
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4703581258812573596, b: 3863452361668937088}
-    utf8: !<str> r
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5283913854802516733, b: 6789319902373933215}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5682425547393346650, b: 10925784984004592552}
-    utf8: !<str> t
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4650197782713164660, b: 17542195878505462434}
-    utf8: !<str> o
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5474617839381076474, b: 10481242831697169025}
-    utf8: !<str> n
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4997930686107319932, b: 7883193117141048976}
-    utf8: !<str> g
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5549147798551750170, b: 13257860415516174271}
-    utf8: !<str> u
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5172111794723444677, b: 1750309877377173167}
-    utf8: !<str> e
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5554248427592416397, b: 5371864557595959435}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5407445958522693662, b: 2401925607790319752}
-    utf8: !<str> o
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5600447183928283006, b: 13066386898588929206}
-    utf8: !<str> u
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5594172292232497106, b: 3934841317522961539}
-    utf8: !<str> t
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4757197132110797625, b: 11372977610004717753}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4771434457185883144, b: 9963088419347373218}
-    utf8: !<str> t
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5250775439749457534, b: 9367875553764369814}
-    utf8: !<str> o
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5509683678525160766, b: 11698699555083141308}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5614923408918677550, b: 4414750018315037370}
-    utf8: !<str> s
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5638811442955435392, b: 11400723211846680733}
-    utf8: !<str> t
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4643064376460101403, b: 884219832275621003}
-    utf8: !<str> a
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4667668663634850317, b: 9159259534359285940}
-    utf8: !<str> r
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4723291263319946486, b: 17151816066664051855}
-    utf8: !<str> t
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 34}
-str: !<str> "Level 1\nEat 5 fruits in 15 s\nStick your tongue out to start"
-richStr: !<str> "Level 1\nEat 5 fruits in 15 s\nStick your tongue out to start"
-typeSettingParam: {localId: 38}
-canvas: {localId: 39}
-globalBackground: {localId: 40}
+    letterStyle: {localId: 54}
+str: !<str> Ate 0
+richStr: !<str> Ate 0
+typeSettingParam: {localId: 58}
+canvas: {localId: 59}
+globalBackground: {localId: 60}
 textLocale:
   __class: TextLocale
   value: RTLLocale
@@ -4539,7 +5493,7 @@ serializedProperty:
     _verticalAlignment: 1
     textLocale: 1
 enabled: true
-sortingOrder: 9
+sortingOrder: 10
 autoSortingOrder: true
 useFrustumCulling: true
 receiveShadow: true
@@ -4547,7 +5501,7 @@ lightProbeBlendMode:
   __class: LightProbeBlendMode
   value: OFF
 entirePingPong: false
-activeTextStyle: {localId: 41}
+activeTextStyle: {localId: 47}
 letters:
   - __class: Letter
     name: !<str> ""
@@ -4560,7 +5514,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 41}
+    letterStyle: {localId: 47}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5518106110420773133, b: 13908035734191678860}
@@ -4572,12 +5526,12 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 41}
+    letterStyle: {localId: 47}
 str: !<str> 15
 richStr: !<str> 15
-typeSettingParam: {localId: 45}
-canvas: {localId: 46}
-globalBackground: {localId: 47}
+typeSettingParam: {localId: 51}
+canvas: {localId: 52}
+globalBackground: {localId: 53}
 textLocale:
   __class: TextLocale
   value: RTLLocale
@@ -4617,149 +5571,6 @@ compatConfigs:
   EnableBloomOptimization: false
 --- !Text &86
 name: !<str> ""
-guid: {a: 5622851344220472115, b: 497159772204830624}
-serializedProperty:
-  __class: ScriptSerializedProperty
-  name: !<str> ""
-  guid: {a: 5058325714909374755, b: 5478237499059667128}
-  properties:
-    __class: Map
-    _arcAngle: 0
-    _autoFontSizeMax: 96
-    _autoFontSizeMin: 24
-    _bendType: 0
-    _bloomOption: 0
-    _currAnimationType: 0
-    _glowHAngle: 0
-    _glowVAngle: 0
-    _horizontalAlignment: 1
-    _inAnimationAssetID: !<str> ""
-    _inner_input: !<str> 0 / 5
-    _lineBreakType: 1
-    _loopAnimationAssetID: !<str> ""
-    _maxInputWords: 0
-    _outAnimationAssetID: !<str> ""
-    _tabType: 0
-    _textAdaptiveCanvasEnabled: false
-    _totalAnimationTime: 0
-    _userEditable: false
-    _verticalAlignment: 1
-    textLocale: 1
-enabled: true
-sortingOrder: 11
-autoSortingOrder: true
-useFrustumCulling: true
-receiveShadow: true
-lightProbeBlendMode:
-  __class: LightProbeBlendMode
-  value: OFF
-entirePingPong: false
-activeTextStyle: {localId: 55}
-letters:
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4677827190244997567, b: 11469536339642498694}
-    utf8: !<str> 0
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 55}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4790942098114386821, b: 12179583553411345817}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 55}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5281722119004548204, b: 15149665396992104094}
-    utf8: !<str> /
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 55}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5025806471796916970, b: 3040657260565855367}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 55}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5231861303422938295, b: 7912456628035940283}
-    utf8: !<str> 5
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 55}
-str: !<str> 0 / 5
-richStr: !<str> 0 / 5
-typeSettingParam: {localId: 59}
-canvas: {localId: 60}
-globalBackground: {localId: 61}
-textLocale:
-  __class: TextLocale
-  value: RTLLocale
-textDirectionLevel:
-  __class: TextDirectionLevel
-  value: LTR
-globalAlpha: 1
-resolutionAdapt: true
-outlineMaxWidth: 0.2000000029802322
-fixFontSize: true
-useOwnRenderer: true
-bloomEnable: false
-bloomPath: !<str> ""
-bloomColorCustomized: false
-bloomColor: {x: 1, y: 1, z: 1, w: 1}
-bloomStrength: 1
-bloomRange: 1
-bloomDirX: 0.5
-bloomDirY: 0.5
-bloomBlurDegree: 1
-bloomRtSize: {x: 1440, y: 2560}
-bloomRtSizeCoeff: 0
-bloomMaterialProperties:
-  __class: Map
-  blurscale: 1
-  blurscale1: 1
-  sizeScale: 2
-  u_Strength: 2
-  u_StrengthX: 1
-  u_StrengthY: 1
-  u_light: 1
-  v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
-  v_color: {x: 1, y: 1, z: 1, w: 1}
-vectorBackgroundEnabled: true
-compatConfigs:
-  __class: Map
-  EnableBloomOptimization: false
---- !Text &87
-name: !<str> ""
 guid: {a: 5410508739716830786, b: 11384889651194527878}
 serializedProperty:
   __class: ScriptSerializedProperty
@@ -4797,7 +5608,7 @@ lightProbeBlendMode:
   __class: LightProbeBlendMode
   value: OFF
 entirePingPong: false
-activeTextStyle: {localId: 62}
+activeTextStyle: {localId: 61}
 letters:
   - __class: Letter
     name: !<str> ""
@@ -4810,7 +5621,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5662687012277559063, b: 4870981238731052447}
@@ -4822,7 +5633,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5623620411616090399, b: 17543297242599936697}
@@ -4834,7 +5645,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 4987057845372991553, b: 16365832152511040956}
@@ -4846,7 +5657,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5216666420910953468, b: 4694875849995256976}
@@ -4858,7 +5669,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5506183522188298727, b: 7993698016634564762}
@@ -4870,7 +5681,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5188809937383569480, b: 15266729520560904383}
@@ -4882,7 +5693,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5560151613240787361, b: 2029207513435728784}
@@ -4894,7 +5705,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5146382213792939709, b: 11030790874839775679}
@@ -4906,7 +5717,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5114024702776949718, b: 1840567568575424154}
@@ -4918,7 +5729,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5557631273247366952, b: 10230227731880435358}
@@ -4930,7 +5741,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 4786466082011822374, b: 17948416147416802729}
@@ -4942,7 +5753,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5085915586089183938, b: 9619016564454293414}
@@ -4954,7 +5765,7 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
   - __class: Letter
     name: !<str> ""
     guid: {a: 5279208338892297407, b: 8491284153038447805}
@@ -4966,586 +5777,12 @@ letters:
     anchor: {x: 0, y: 0}
     extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
     instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 62}
+    letterStyle: {localId: 61}
 str: !<str> Player 1 wins!
 richStr: !<str> Player 1 wins!
-typeSettingParam: {localId: 66}
-canvas: {localId: 67}
-globalBackground: {localId: 68}
-textLocale:
-  __class: TextLocale
-  value: RTLLocale
-textDirectionLevel:
-  __class: TextDirectionLevel
-  value: LTR
-globalAlpha: 1
-resolutionAdapt: true
-outlineMaxWidth: 0.2000000029802322
-fixFontSize: true
-useOwnRenderer: true
-bloomEnable: false
-bloomPath: !<str> ""
-bloomColorCustomized: false
-bloomColor: {x: 1, y: 1, z: 1, w: 1}
-bloomStrength: 1
-bloomRange: 1
-bloomDirX: 0.5
-bloomDirY: 0.5
-bloomBlurDegree: 1
-bloomRtSize: {x: 1440, y: 2560}
-bloomRtSizeCoeff: 0
-bloomMaterialProperties:
-  __class: Map
-  blurscale: 1
-  blurscale1: 1
-  sizeScale: 2
-  u_Strength: 2
-  u_StrengthX: 1
-  u_StrengthY: 1
-  u_light: 1
-  v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
-  v_color: {x: 1, y: 1, z: 1, w: 1}
-vectorBackgroundEnabled: true
-compatConfigs:
-  __class: Map
-  EnableBloomOptimization: false
---- !Text &88
-name: !<str> ""
-guid: {a: 5139918547540273889, b: 13503587855170495127}
-serializedProperty:
-  __class: ScriptSerializedProperty
-  name: !<str> ""
-  guid: {a: 4945038684027993598, b: 1030670264517296523}
-  properties:
-    __class: Map
-    _arcAngle: 0
-    _autoFontSizeMax: 96
-    _autoFontSizeMin: 24
-    _bendType: 0
-    _bloomOption: 0
-    _currAnimationType: 0
-    _glowHAngle: 0
-    _glowVAngle: 0
-    _horizontalAlignment: 1
-    _inAnimationAssetID: !<str> ""
-    _inner_input: !<str> P1  7   -   P2  5
-    _lineBreakType: 1
-    _loopAnimationAssetID: !<str> ""
-    _maxInputWords: 0
-    _outAnimationAssetID: !<str> ""
-    _tabType: 0
-    _textAdaptiveCanvasEnabled: false
-    _totalAnimationTime: 0
-    _userEditable: false
-    _verticalAlignment: 1
-    textLocale: 1
-enabled: true
-sortingOrder: 13
-autoSortingOrder: true
-useFrustumCulling: true
-receiveShadow: true
-lightProbeBlendMode:
-  __class: LightProbeBlendMode
-  value: OFF
-entirePingPong: false
-activeTextStyle: {localId: 69}
-letters:
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5483995930002595433, b: 14259961917174278016}
-    utf8: !<str> P
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5330316407603862987, b: 4014809900352309909}
-    utf8: !<str> 1
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5668428789197529102, b: 17820396671019960206}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4829121520550989155, b: 4070895157443818656}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5277498670960119847, b: 4991754538609309867}
-    utf8: !<str> 7
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5219475011059529636, b: 4024713223236781215}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5195030209067156734, b: 2494923877405856686}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5012846162412088480, b: 18270131197277131437}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4698631465000883910, b: 5550084333564423318}
-    utf8: !<str> "-"
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5698474591181077396, b: 17350300128877358479}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5137379222758601259, b: 9048299933190160307}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4855366335812848104, b: 3422268874184052138}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5057664432621457559, b: 16280870799101724855}
-    utf8: !<str> P
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5274874165706723118, b: 431281497440422076}
-    utf8: !<str> 2
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4697441113568208131, b: 14535820847653966780}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5065834220291427753, b: 65132902231838860}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5085399039704208594, b: 15346830706068168350}
-    utf8: !<str> 5
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 69}
-str: !<str> P1  7   -   P2  5
-richStr: !<str> P1  7   -   P2  5
-typeSettingParam: {localId: 73}
-canvas: {localId: 74}
-globalBackground: {localId: 75}
-textLocale:
-  __class: TextLocale
-  value: RTLLocale
-textDirectionLevel:
-  __class: TextDirectionLevel
-  value: LTR
-globalAlpha: 1
-resolutionAdapt: true
-outlineMaxWidth: 0.2000000029802322
-fixFontSize: true
-useOwnRenderer: true
-bloomEnable: false
-bloomPath: !<str> ""
-bloomColorCustomized: false
-bloomColor: {x: 1, y: 1, z: 1, w: 1}
-bloomStrength: 1
-bloomRange: 1
-bloomDirX: 0.5
-bloomDirY: 0.5
-bloomBlurDegree: 1
-bloomRtSize: {x: 1440, y: 2560}
-bloomRtSizeCoeff: 0
-bloomMaterialProperties:
-  __class: Map
-  blurscale: 1
-  blurscale1: 1
-  sizeScale: 2
-  u_Strength: 2
-  u_StrengthX: 1
-  u_StrengthY: 1
-  u_light: 1
-  v_bloomPara: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
-  v_color: {x: 1, y: 1, z: 1, w: 1}
-vectorBackgroundEnabled: true
-compatConfigs:
-  __class: Map
-  EnableBloomOptimization: false
---- !Text &89
-name: !<str> ""
-guid: {a: 5091693127517766321, b: 9202289776058712504}
-serializedProperty:
-  __class: ScriptSerializedProperty
-  name: !<str> ""
-  guid: {a: 4956347994709156696, b: 15216798013111153598}
-  properties:
-    __class: Map
-    _arcAngle: 0
-    _autoFontSizeMax: 96
-    _autoFontSizeMin: 24
-    _bendType: 0
-    _bloomOption: 0
-    _currAnimationType: 0
-    _glowHAngle: 0
-    _glowVAngle: 0
-    _horizontalAlignment: 1
-    _inAnimationAssetID: !<str> ""
-    _inner_input: !<str> Tap to play again
-    _lineBreakType: 1
-    _loopAnimationAssetID: !<str> ""
-    _maxInputWords: 0
-    _outAnimationAssetID: !<str> ""
-    _tabType: 0
-    _textAdaptiveCanvasEnabled: false
-    _totalAnimationTime: 0
-    _userEditable: false
-    _verticalAlignment: 1
-    textLocale: 1
-enabled: true
-sortingOrder: 14
-autoSortingOrder: true
-useFrustumCulling: true
-receiveShadow: true
-lightProbeBlendMode:
-  __class: LightProbeBlendMode
-  value: OFF
-entirePingPong: false
-activeTextStyle: {localId: 76}
-letters:
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4799431161574519832, b: 7728704838008144256}
-    utf8: !<str> T
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5025036093911982344, b: 9723332511250323354}
-    utf8: !<str> a
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5154131814493704986, b: 10552331912553262773}
-    utf8: !<str> p
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4941805140319211114, b: 11541257972875573136}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4740428661047004573, b: 17427040235250915486}
-    utf8: !<str> t
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5161833912069944495, b: 5694887278798747036}
-    utf8: !<str> o
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5509054654730489414, b: 752668250784134293}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4857467139750943299, b: 3157770475124574087}
-    utf8: !<str> p
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5384617119282014570, b: 2092706937197804473}
-    utf8: !<str> l
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5108475213261796420, b: 5744394319566088115}
-    utf8: !<str> a
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5498709843158390665, b: 6580110527102608002}
-    utf8: !<str> y
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5438198410906035200, b: 3065659599474345136}
-    utf8: !<str> " "
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5320903294180753388, b: 12593155695430411908}
-    utf8: !<str> a
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5108820988957599549, b: 4540164043978068897}
-    utf8: !<str> g
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 5297546816866312810, b: 16956041816928394635}
-    utf8: !<str> a
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4643403273364461488, b: 3033940913546148031}
-    utf8: !<str> i
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-  - __class: Letter
-    name: !<str> ""
-    guid: {a: 4808037118514138424, b: 2333744704870326149}
-    utf8: !<str> n
-    initialPosition: {x: 0, y: 0}
-    position: {x: 0, y: 0}
-    rotate: {x: 0, y: 0, z: 0}
-    scale: {x: 1, y: 1}
-    anchor: {x: 0, y: 0}
-    extraMatrix: {__class: Matrix4x4f, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]}
-    instanceColor: {r: 1, g: 1, b: 1, a: 1}
-    letterStyle: {localId: 76}
-str: !<str> Tap to play again
-richStr: !<str> Tap to play again
-typeSettingParam: {localId: 80}
-canvas: {localId: 81}
-globalBackground: {localId: 82}
+typeSettingParam: {localId: 65}
+canvas: {localId: 66}
+globalBackground: {localId: 67}
 textLocale:
   __class: TextLocale
   value: RTLLocale
